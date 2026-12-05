@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:51:59Z",
+  "updated_at": "2026-12-05T20:07:14Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -34,17 +34,17 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50768834",
-      "score": 442,
-      "comments": 182,
-      "author": "maplet",
-      "published": "2026-12-05T00:32:42Z",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "discuss_url": "https://news.ycombinator.com/item?id=50775641",
+      "score": 445,
+      "comments": 377,
+      "author": "aghuang",
+      "published": "2026-12-05T17:22:31Z",
       "bullets": [
-        "Proactive agents like Dot use OpenAI APIs and background tasks to synthesize knowledge and uncover insights without direct user prompting.",
-        "Persistent memory systems and graph-based context retrieval enable autonomous cross-referencing of historical user data with external information.",
-        "Signals an industry shift from synchronous prompt-response chatbots toward asynchronous, autonomous agentic discovery and proactive background workflows."
+        "OpenAI and Anthropic clarify frontier LLMs cannot break core mathematical encryption primitives like RSA, ECC, or AES.",
+        "Security evaluations emphasize model utility in finding implementation bugs and side channels rather than theoretical algorithmic cryptanalysis.",
+        "Both labs commit to coordinated disclosure frameworks and joint evaluations to monitor automated vulnerability discovery capabilities."
       ]
     },
     {
@@ -54,31 +54,31 @@
       "title": "What are you doing this weekend?",
       "url": "https://lobste.rs/s/igmf3e",
       "discuss_url": "https://lobste.rs/s/igmf3e",
-      "score": 16,
-      "comments": 36,
+      "score": 17,
+      "comments": 50,
       "author": "caius",
       "published": "2026-12-04T09:15:28Z",
       "bullets": [
-        "Lobsters developer thread focuses on peer feedback for weekend side projects, experimental tooling, and open-source contributions.",
-        "Engineers share informal progress across systems programming, homelab infrastructure, self-hosting, and language experimentation.",
-        "Community norms explicitly validate taking complete technical downtime to counter engineering burnout and sustain long-term productivity."
+        "Lobsters developers use recurring threads to solicit technical feedback, architecture reviews, and troubleshooting for personal weekend side-projects.",
+        "Discussions typically center on systems programming, self-hosted infrastructure, compiler development, and experimental projects in languages like Rust and Zig.",
+        "Community check-ins provide visibility into grassroots developer tooling, hobbyist hardware hacks, and emerging non-commercial engineering patterns."
       ]
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "Post-Quantum GitHub SSH",
-      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-      "discuss_url": "https://lobste.rs/s/xibh7v",
-      "score": 65,
-      "comments": 13,
-      "author": "pmbauer",
-      "published": "2026-12-04T20:34:00Z",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "discuss_url": "https://lobste.rs/s/zr7ndo",
+      "score": 48,
+      "comments": 10,
+      "author": "mtlynch",
+      "published": "2026-12-05T13:59:52Z",
       "bullets": [
-        "GitHub introduced post-quantum hybrid key exchange for SSH traffic to safeguard code transport against harvest-now-decrypt-later attacks.",
-        "Connections leverage hybrid KEX algorithms combining ML-KEM or Streamlined NTRU Prime (sntrup761) with classical X25519 ECDH.",
-        "Engineers need modern OpenSSH clients (OpenSSH 9+) to negotiate post-quantum sessions; existing RSA and Ed25519 identity keys remain supported."
+        "Secondary-market routers risk pre-installed mesh VPN daemons like Tailscale, granting sellers persistent, NAT-traversing remote access to local networks.",
+        "Sellers can exploit order shipping metadata to pre-provision targeted overlay network identities, tailoring backdoors to specific buyers.",
+        "Always perform complete firmware re-flashing from vendor recovery media and audit running daemons before deploying used networking hardware."
       ]
     },
     {
@@ -88,31 +88,31 @@
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "discuss_url": "https://news.ycombinator.com/item?id=50760520",
-      "score": 588,
-      "comments": 326,
+      "score": 610,
+      "comments": 346,
       "author": "sheep1165",
       "published": "2026-12-04T13:35:38Z",
       "bullets": [
-        "GCP billing alert delays of 10 hours demonstrate that native budget notifications cannot serve as real-time cost-control circuit breakers.",
-        "Costly AI workloads require automated, programmatic quota caps and Pub/Sub-triggered resource termination rather than relying on delayed email thresholds.",
-        "Google Cloud routed a $76K runaway charge to collections despite platform alerting lag, highlighting financial liability risks in cloud governance."
+        "GCP billing alerts lack real-time guarantees, lagging up to 10+ hours and risking catastrophic runaway cloud infrastructure expenses.",
+        "Never rely solely on budget notifications; implement automated project-disabling Cloud Functions or strict quota limits to halt runaway spend.",
+        "Google escalated an unpaid $76K overage balance to collections agencies despite documented platform monitoring and alerting latency failures."
       ]
     },
     {
       "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "discuss_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "discuss_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "score": null,
       "comments": null,
-      "author": "Cyrus Farivar",
-      "published": "2026-12-04T22:52:03Z",
+      "author": "Jason Parham, wired.com",
+      "published": "2026-12-05T12:00:40Z",
       "bullets": [
-        "California mandates large firms provide human customer service within 15 minutes or schedule callbacks starting in 2027.",
-        "Engineering teams must implement compliant human-in-the-loop fallback paths and queue telemetry into automated AI support pipelines.",
-        "Deployments relying entirely on autonomous LLM agents will require architectural redesigns to support deterministic handoffs to live staff."
+        "Research revealed 25% of TikTok's algorithmic recommendations to teens violated the platform's own internal safety policies.",
+        "Engagement-driven recommendation models routinely bypass automated safety filters, funneling vulnerable demographics into harmful feedback loops.",
+        "The findings intensify regulatory scrutiny under child safety frameworks and the EU Digital Services Act regarding algorithmic accountability."
       ]
     }
   ],
@@ -121,13 +121,37 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "discuss_url": "https://news.ycombinator.com/item?id=50775641",
+      "score": 445,
+      "comments": 377,
+      "author": "aghuang",
+      "published": "2026-12-05T17:22:31Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc/",
       "discuss_url": "https://news.ycombinator.com/item?id=50768834",
-      "score": 442,
-      "comments": 182,
+      "score": 787,
+      "comments": 403,
       "author": "maplet",
       "published": "2026-12-05T00:32:42Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "discuss_url": "https://news.ycombinator.com/item?id=50769342",
+      "score": 251,
+      "comments": 155,
+      "author": "xhevahir",
+      "published": "2026-12-05T01:56:13Z"
     },
     {
       "source": "hackernews",
@@ -136,10 +160,22 @@
       "title": "Claude still falls for old jailbreak exploits",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "discuss_url": "https://news.ycombinator.com/item?id=50764475",
-      "score": 342,
-      "comments": 192,
+      "score": 396,
+      "comments": 234,
       "author": "speckx",
       "published": "2026-12-04T18:03:19Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50767519",
+      "score": 238,
+      "comments": 51,
+      "author": "shinryuu",
+      "published": "2026-12-04T22:01:24Z"
     },
     {
       "source": "hackernews",
@@ -148,8 +184,8 @@
       "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
       "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
       "discuss_url": "https://news.ycombinator.com/item?id=50760716",
-      "score": 258,
-      "comments": 147,
+      "score": 267,
+      "comments": 150,
       "author": "jcolot",
       "published": "2026-12-04T13:52:04Z"
     },
@@ -160,8 +196,8 @@
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
       "discuss_url": "https://news.ycombinator.com/item?id=50756365",
-      "score": 362,
-      "comments": 332,
+      "score": 366,
+      "comments": 344,
       "author": "ryan_j_naughton",
       "published": "2026-12-04T04:14:12Z"
     },
@@ -172,8 +208,8 @@
       "title": "Personal Finance in Claude",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
       "discuss_url": "https://news.ycombinator.com/item?id=50754549",
-      "score": 209,
-      "comments": 207,
+      "score": 212,
+      "comments": 211,
       "author": "alwillis",
       "published": "2026-12-04T00:23:05Z"
     },
@@ -226,50 +262,14 @@
       "published": "2026-12-04T15:30:06Z"
     },
     {
-      "source": "rss",
-      "subsource": "huggingface.co",
-      "category": "ai",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "discuss_url": "https://huggingface.co/blog/qwen4",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published": "2026-12-04T00:00:00Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "huggingface.co",
-      "category": "ai",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "discuss_url": "https://huggingface.co/blog/allenai/molmo3",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published": "2026-12-03T15:55:32Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "huggingface.co",
-      "category": "ai",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "discuss_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published": "2026-12-03T05:01:31Z"
-    },
-    {
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
       "title": "What are you doing this weekend?",
       "url": "https://lobste.rs/s/igmf3e",
       "discuss_url": "https://lobste.rs/s/igmf3e",
-      "score": 16,
-      "comments": 36,
+      "score": 17,
+      "comments": 50,
       "author": "caius",
       "published": "2026-12-04T09:15:28Z"
     },
@@ -409,11 +409,23 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "discuss_url": "https://lobste.rs/s/zr7ndo",
+      "score": 48,
+      "comments": 10,
+      "author": "mtlynch",
+      "published": "2026-12-05T13:59:52Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
       "title": "Post-Quantum GitHub SSH",
       "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
       "discuss_url": "https://lobste.rs/s/xibh7v",
-      "score": 65,
-      "comments": 13,
+      "score": 103,
+      "comments": 20,
       "author": "pmbauer",
       "published": "2026-12-04T20:34:00Z"
     },
@@ -424,8 +436,8 @@
       "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
       "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
       "discuss_url": "https://lobste.rs/s/3uef4o",
-      "score": 4,
-      "comments": 5,
+      "score": 11,
+      "comments": 15,
       "author": "WilhelmVonWeiner",
       "published": "2026-12-04T21:30:04Z"
     },
@@ -436,8 +448,8 @@
       "title": "A Statement on Replacing Ed25519, and on Quantum-Secure polyproto",
       "url": "https://polyproto.org/blog/2026/12/04/pqc-situation",
       "discuss_url": "https://lobste.rs/s/uir4sf",
-      "score": 5,
-      "comments": 1,
+      "score": 11,
+      "comments": 3,
       "author": "FedericoSchonborn",
       "published": "2026-12-04T21:51:50Z"
     },
@@ -448,8 +460,8 @@
       "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "discuss_url": "https://lobste.rs/s/ysw16u",
-      "score": 187,
-      "comments": 120,
+      "score": 190,
+      "comments": 122,
       "author": "boramalper",
       "published": "2026-12-02T16:29:47Z"
     },
@@ -460,22 +472,10 @@
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "discuss_url": "https://lobste.rs/s/mvjmqo",
-      "score": 88,
-      "comments": 10,
+      "score": 90,
+      "comments": 15,
       "author": "giffengrabber",
       "published": "2026-12-02T22:25:01Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "age and post-quantum cryptography",
-      "url": "https://age-encryption.org/pq-warning",
-      "discuss_url": "https://lobste.rs/s/r3jksp",
-      "score": 71,
-      "comments": 7,
-      "author": "asymmetric",
-      "published": "2026-12-01T14:56:05Z"
     },
     {
       "source": "lobsters",
@@ -505,49 +505,49 @@
       "source": "rss",
       "subsource": "thehackernews.com",
       "category": "security",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "discuss_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "discuss_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
       "score": null,
       "comments": null,
       "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-05T05:51:09Z"
+      "published": "2026-12-05T18:12:30Z"
     },
     {
       "source": "rss",
       "subsource": "thehackernews.com",
       "category": "security",
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "discuss_url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "discuss_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
       "score": null,
       "comments": null,
       "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-04T16:16:11Z"
+      "published": "2026-12-05T17:28:53Z"
     },
     {
       "source": "rss",
       "subsource": "thehackernews.com",
       "category": "security",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "discuss_url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "discuss_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
       "score": null,
       "comments": null,
       "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-04T12:02:04Z"
+      "published": "2026-12-05T11:17:01Z"
     },
     {
       "source": "rss",
       "subsource": "thehackernews.com",
       "category": "security",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "discuss_url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "discuss_url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
       "score": null,
       "comments": null,
       "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-04T11:36:14Z"
+      "published": "2026-12-05T11:16:48Z"
     },
     {
       "source": "hackernews",
@@ -556,22 +556,10 @@
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "discuss_url": "https://news.ycombinator.com/item?id=50760520",
-      "score": 588,
-      "comments": 326,
+      "score": 610,
+      "comments": 346,
       "author": "sheep1165",
       "published": "2026-12-04T13:35:38Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "devops",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50744609",
-      "score": 913,
-      "comments": 459,
-      "author": "jupenur",
-      "published": "2026-12-03T12:26:38Z"
     },
     {
       "source": "rss",
@@ -584,6 +572,18 @@
       "comments": null,
       "author": "aws@amazon.com",
       "published": "2026-12-04T22:55:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-04T21:43:00Z"
     },
     {
       "source": "rss",
@@ -692,6 +692,18 @@
       "comments": null,
       "author": "aws@amazon.com",
       "published": "2026-12-02T08:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "discuss_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "score": null,
+      "comments": null,
+      "author": "Jason Parham, wired.com",
+      "published": "2026-12-05T12:00:40Z"
     },
     {
       "source": "rss",
@@ -824,18 +836,6 @@
       "comments": null,
       "author": "Stephen Clark",
       "published": "2026-12-04T16:16:49Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "An unprecedented El Niño is making a bad climate situation worse",
-      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-      "discuss_url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-      "score": null,
-      "comments": null,
-      "author": "Georgina Gustin, Inside Climate News",
-      "published": "2026-12-04T14:59:01Z"
     }
   ]
 }
