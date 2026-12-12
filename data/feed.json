@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:31:40Z",
+  "updated_at": "2026-12-12T21:48:48Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -37,31 +37,31 @@
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "discuss_url": "https://news.ycombinator.com/item?id=50857431",
-      "score": 1282,
-      "comments": 722,
+      "score": 1709,
+      "comments": 957,
       "author": "sfkgtbor",
       "published": "2026-12-11T18:57:48Z",
       "bullets": [
-        "Artificial Analysis benchmarks frontier multimodal performance, evaluating real-time conversational latency and token generation speed across next-gen LLM architectures.",
-        "Heightened community scrutiny highlights escalating competition between Google's real-time multimodal Astra initiative and OpenAI's frontier release roadmap.",
-        "Engineers and practitioners prioritize sub-second audio-to-audio latency, tool invocation reliability, and inference cost scaling for interactive agent deployments."
+        "Artificial Analysis surfaced benchmark metrics for 'GPT-6.3 Astra', highlighting frontier multimodal reasoning performance and high-throughput inference speeds.",
+        "Discussions center on whether the model represents a frontier architecture leak, an evaluation artifact, or competitive parity targeting Google's Astra ecosystem.",
+        "AI engineers should monitor verified eval suites, latency benchmarks, and API token pricing before considering architectural integration or migrations."
       ]
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "Portable Markdown – a PDF alternative",
-      "url": "https://portablemarkdown.com",
-      "discuss_url": "https://lobste.rs/s/jqbcwk",
-      "score": 7,
-      "comments": 5,
-      "author": "gesposito",
-      "published": "2026-12-11T21:33:11Z",
+      "title": "Advent of NT 4",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "discuss_url": "https://lobste.rs/s/rqretg",
+      "score": 4,
+      "comments": 0,
+      "author": "indigo",
+      "published": "2026-12-12T19:49:52Z",
       "bullets": [
-        "Packages plain text Markdown, media assets, and CSS into self-contained archives, providing an editable, lightweight substitute for static PDFs.",
-        "Leverages web standards and CSS for responsive rendering across devices, avoiding rigid fixed-page layouts and heavy PDF parsing engines.",
-        "Preserves Git-friendly diffs and text-based automation while eliminating external asset link rot common to multi-file document setups."
+        "Focuses on Windows NT 4.0 architecture, covering its kernel design, hardware abstraction layer (HAL), and legacy Win32 systems programming.",
+        "Highlights NT 4.0's controversial architectural shift moving the USER and GDI graphics subsystems into kernel-mode win32k.sys for graphics performance.",
+        "Explores retro-engineering implications, comparing historic preemptive multitasking and monolithic-microkernel hybrid tradeoffs to modern OS design patterns."
       ]
     },
     {
@@ -71,48 +71,48 @@
       "title": "HashiCorp hasn't updated about the breach since 44 hours",
       "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
       "discuss_url": "https://news.ycombinator.com/item?id=50852885",
-      "score": 386,
-      "comments": 134,
+      "score": 399,
+      "comments": 137,
       "author": "frostbyte64",
       "published": "2026-12-11T13:44:03Z",
       "bullets": [
-        "Uncommunicated vendor breaches heighten supply-chain risk for organizations relying on critical infrastructure tooling like HashiCorp Vault, Terraform, and Consul.",
-        "Prolonged communication gaps stall enterprise incident response, delaying necessary revocation of potentially compromised API tokens, secrets, and signing keys.",
-        "Security teams should proactively audit HashiCorp artifact integrity, monitor CI/CD access logs, and rotate sensitive credentials immediately."
+        "HashiCorp's 44-hour disclosure silence hampers incident scoping for organizations relying on Vault, Terraform, and cloud infrastructure pipelines.",
+        "Security teams must proactively audit API tokens, service accounts, and CI/CD integrations tied to HashiCorp managed and self-hosted environments.",
+        "Extended vendor communication gaps elevate supply-chain risk, prompting immediate credential rotation and heightened monitoring of deployment artifacts."
       ]
     },
     {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
+      "source": "rss",
+      "subsource": "aws.amazon.com",
       "category": "devops",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50836021",
-      "score": 1197,
-      "comments": 727,
-      "author": "janee",
-      "published": "2026-12-10T10:10:33Z",
+      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-11T18:54:00Z",
       "bullets": [
-        "Cloudflare withdrew local BGP Anycast announcements for 1.1.1.1, refusing to implement Belgian court-ordered DNS-level blocking mandates.",
-        "Belgian workloads using 1.1.1.1 reroute to cross-border PoPs in Paris or Frankfurt, degrading DNS lookup latency and reliability.",
-        "DevOps teams running infrastructure in Belgium should audit resolver configs and configure multi-provider DNS fallbacks to prevent request timeouts."
+        "GPT-6.3 Astra is now generally available via Amazon Bedrock APIs and console, succeeding the previous GPT-6.2 Astra model.",
+        "Teams can secure, monitor, and audit model invocations using native AWS IAM, CloudWatch, and governance controls.",
+        "Enhanced reasoning and token efficiency reduce task costs and iterations across automated coding, engineering, and CI/CD pipelines."
       ]
     },
     {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
+      "source": "rss",
+      "subsource": "arstechnica.com",
       "category": "industry",
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50836838",
-      "score": 464,
-      "comments": 441,
-      "author": "ftchd",
-      "published": "2026-12-10T11:40:19Z",
+      "title": "For sale: Custom space program, ready to launch",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "discuss_url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "score": null,
+      "comments": null,
+      "author": "Sarah Scoles, Undark Magazine",
+      "published": "2026-12-12T12:11:14Z",
       "bullets": [
-        "The targeted valuation rivals OpenAI, testing public market demand for frontier AI labs operating outside the US tech ecosystem.",
-        "The move leverages momentum from DeepSeek's cost-efficient, open-weight V3 and R1 models, which disrupted western commercial AI pricing.",
-        "An early filing secures massive independent liquidity amid escalating US export restrictions on advanced Nvidia AI accelerator hardware."
+        "Commercial providers deliver turnkey launch, satellite, and ground segments, allowing emerging nations to bypass decades of sovereign aerospace R&D.",
+        "Off-the-shelf Earth observation and communication constellations commoditize intelligence and defense capabilities previously reserved for major global powers.",
+        "Privatized space-as-a-service disrupts legacy aerospace procurement, shifting focus from costly domestic rocket development to rapid commercial payload integration."
       ]
     }
   ],
@@ -124,8 +124,8 @@
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "discuss_url": "https://news.ycombinator.com/item?id=50857431",
-      "score": 1282,
-      "comments": 722,
+      "score": 1709,
+      "comments": 957,
       "author": "sfkgtbor",
       "published": "2026-12-11T18:57:48Z"
     },
@@ -136,8 +136,8 @@
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
       "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "discuss_url": "https://news.ycombinator.com/item?id=50859326",
-      "score": 342,
-      "comments": 145,
+      "score": 492,
+      "comments": 225,
       "author": "waximabbax",
       "published": "2026-12-11T21:12:51Z"
     },
@@ -148,8 +148,8 @@
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "discuss_url": "https://news.ycombinator.com/item?id=50852005",
-      "score": 1904,
-      "comments": 921,
+      "score": 2070,
+      "comments": 1001,
       "author": "theorchid",
       "published": "2026-12-11T12:28:05Z"
     },
@@ -160,8 +160,8 @@
       "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
       "url": "https://twitter.com/jcenters/status/2131159012800626885",
       "discuss_url": "https://news.ycombinator.com/item?id=50855390",
-      "score": 402,
-      "comments": 293,
+      "score": 502,
+      "comments": 352,
       "author": "tosh",
       "published": "2026-12-11T16:36:22Z"
     },
@@ -172,8 +172,8 @@
       "title": "OpenFace – A permanent archive for open-source AI models",
       "url": "https://openface.co/",
       "discuss_url": "https://news.ycombinator.com/item?id=50850418",
-      "score": 940,
-      "comments": 180,
+      "score": 979,
+      "comments": 183,
       "author": "RachelF",
       "published": "2026-12-11T08:57:01Z"
     },
@@ -184,10 +184,22 @@
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "discuss_url": "https://news.ycombinator.com/item?id=50847856",
-      "score": 939,
-      "comments": 482,
+      "score": 968,
+      "comments": 498,
       "author": "toss1",
       "published": "2026-12-11T02:39:54Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "discuss_url": "https://news.ycombinator.com/item?id=50855968",
+      "score": 222,
+      "comments": 42,
+      "author": "mrkn1",
+      "published": "2026-12-11T17:12:56Z"
     },
     {
       "source": "hackernews",
@@ -196,34 +208,10 @@
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "url": "https://twitter.com/echinaceous/status/2130878499208724658",
       "discuss_url": "https://news.ycombinator.com/item?id=50847550",
-      "score": 522,
-      "comments": 280,
+      "score": 532,
+      "comments": 292,
       "author": "hackthemack",
       "published": "2026-12-11T01:58:35Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50841026",
-      "score": 582,
-      "comments": 294,
-      "author": "acossta",
-      "published": "2026-12-10T17:17:34Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50835309",
-      "score": 211,
-      "comments": 94,
-      "author": "romania1",
-      "published": "2026-12-10T08:34:00Z"
     },
     {
       "source": "lobsters",
@@ -232,22 +220,10 @@
       "title": "A Statement from Cryptography Researchers",
       "url": "https://cryptography-letter.ai/",
       "discuss_url": "https://lobste.rs/s/qtl2h5",
-      "score": 23,
-      "comments": 0,
+      "score": 42,
+      "comments": 4,
       "author": "connorboyle",
       "published": "2026-12-11T17:05:35Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "discuss_url": "https://lobste.rs/s/apni1v",
-      "score": 3,
-      "comments": 0,
-      "author": "ndr",
-      "published": "2026-12-12T00:40:38Z"
     },
     {
       "source": "lobsters",
@@ -262,16 +238,40 @@
       "published": "2026-12-09T03:39:36Z"
     },
     {
+      "source": "rss",
+      "subsource": "huggingface.co",
+      "category": "ai",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "discuss_url": "https://huggingface.co/blog/training-swarms-part-2",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published": "2026-12-11T00:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "huggingface.co",
+      "category": "ai",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "discuss_url": "https://huggingface.co/blog/hf-s3ream",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published": "2026-12-11T00:00:00Z"
+    },
+    {
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "Portable Markdown – a PDF alternative",
-      "url": "https://portablemarkdown.com",
-      "discuss_url": "https://lobste.rs/s/jqbcwk",
-      "score": 7,
-      "comments": 5,
-      "author": "gesposito",
-      "published": "2026-12-11T21:33:11Z"
+      "title": "Advent of NT 4",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "discuss_url": "https://lobste.rs/s/rqretg",
+      "score": 4,
+      "comments": 0,
+      "author": "indigo",
+      "published": "2026-12-12T19:49:52Z"
     },
     {
       "source": "lobsters",
@@ -281,7 +281,7 @@
       "url": "https://lobste.rs/s/ckfnrp",
       "discuss_url": "https://lobste.rs/s/ckfnrp",
       "score": 15,
-      "comments": 32,
+      "comments": 48,
       "author": "caius",
       "published": "2026-12-11T09:42:29Z"
     },
@@ -301,6 +301,18 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
+      "title": "Virtual Memory in Practice",
+      "url": "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/",
+      "discuss_url": "https://lobste.rs/s/a209xq",
+      "score": 4,
+      "comments": 0,
+      "author": "sph",
+      "published": "2026-12-12T09:02:44Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/programming",
+      "category": "engineering",
       "title": "We can have it all: Updates on text rendering in R",
       "url": "https://opensource.posit.co/blog/2026-12-10_text-rendering-updates/",
       "discuss_url": "https://lobste.rs/s/fcline",
@@ -308,18 +320,6 @@
       "comments": 0,
       "author": "Sietsebb",
       "published": "2026-12-12T01:01:12Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
-      "title": "From Sequential to Parallel Maximum Subarray Sum",
-      "url": "https://liljedue.dk/blog/maximum-subarray-sum/",
-      "discuss_url": "https://lobste.rs/s/slm5p9",
-      "score": 7,
-      "comments": 1,
-      "author": "athas",
-      "published": "2026-12-08T12:55:39Z"
     },
     {
       "source": "lobsters",
@@ -412,22 +412,10 @@
       "title": "HashiCorp hasn't updated about the breach since 44 hours",
       "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
       "discuss_url": "https://news.ycombinator.com/item?id=50852885",
-      "score": 386,
-      "comments": 134,
+      "score": 399,
+      "comments": 137,
       "author": "frostbyte64",
       "published": "2026-12-11T13:44:03Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "security",
-      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-      "discuss_url": "https://news.ycombinator.com/item?id=50842801",
-      "score": 383,
-      "comments": 239,
-      "author": "u1hcw9nx",
-      "published": "2026-12-10T19:17:07Z"
     },
     {
       "source": "lobsters",
@@ -436,8 +424,8 @@
       "title": "Sony's Camera BootROM Backdoor",
       "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
       "discuss_url": "https://lobste.rs/s/ziszxd",
-      "score": 15,
-      "comments": 4,
+      "score": 21,
+      "comments": 5,
       "author": "retr0id",
       "published": "2026-12-11T16:46:39Z"
     },
@@ -448,7 +436,7 @@
       "title": "GitLab Pushes a Prompt Injection to Every Instance",
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "discuss_url": "https://lobste.rs/s/ujrfur",
-      "score": 33,
+      "score": 39,
       "comments": 10,
       "author": "dhruvp",
       "published": "2026-12-11T04:04:41Z"
@@ -461,7 +449,7 @@
       "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
       "discuss_url": "https://lobste.rs/s/dybvkn",
       "score": 73,
-      "comments": 16,
+      "comments": 17,
       "author": "hanno",
       "published": "2026-12-10T13:45:45Z"
     },
@@ -472,7 +460,7 @@
       "title": "Unpatched critical vulnerabilities in orjson",
       "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
       "discuss_url": "https://lobste.rs/s/ovxbaa",
-      "score": 55,
+      "score": 57,
       "comments": 19,
       "author": "jo3_l",
       "published": "2026-12-10T15:16:49Z"
@@ -484,10 +472,22 @@
       "title": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
       "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
       "discuss_url": "https://lobste.rs/s/bxl8wi",
-      "score": 76,
-      "comments": 2,
+      "score": 83,
+      "comments": 3,
       "author": "unlobito",
       "published": "2026-12-10T19:51:39Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "What is your personal infosec setup?",
+      "url": "https://lobste.rs/s/l9iu1f",
+      "discuss_url": "https://lobste.rs/s/l9iu1f",
+      "score": 51,
+      "comments": 87,
+      "author": "dhruvp",
+      "published": "2026-12-09T10:38:00Z"
     },
     {
       "source": "lobsters",
@@ -496,7 +496,7 @@
       "title": "Breaking HDCP 2.x - Keys in the Firmware",
       "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
       "discuss_url": "https://lobste.rs/s/tzufw2",
-      "score": 12,
+      "score": 14,
       "comments": 3,
       "author": "videah",
       "published": "2026-12-11T06:28:21Z"
@@ -508,7 +508,7 @@
       "title": "Update on the May 2026 GitHub security incident",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
       "discuss_url": "https://lobste.rs/s/myzano",
-      "score": 8,
+      "score": 9,
       "comments": 2,
       "author": "nobe4",
       "published": "2026-12-11T08:28:11Z"
@@ -517,22 +517,10 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "What is your personal infosec setup?",
-      "url": "https://lobste.rs/s/l9iu1f",
-      "discuss_url": "https://lobste.rs/s/l9iu1f",
-      "score": 50,
-      "comments": 85,
-      "author": "dhruvp",
-      "published": "2026-12-09T10:38:00Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
       "title": "Why UUIDs won't protect your secrets",
       "url": "https://alexsci.com/blog/uuids-and-idor/",
       "discuss_url": "https://lobste.rs/s/ficuzz",
-      "score": 22,
+      "score": 25,
       "comments": 5,
       "author": "gavinmorrow",
       "published": "2026-12-09T22:17:42Z"
@@ -550,28 +538,16 @@
       "published": "2026-12-10T16:16:55Z"
     },
     {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "devops",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50836021",
-      "score": 1197,
-      "comments": 727,
-      "author": "janee",
-      "published": "2026-12-10T10:10:33Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "devops",
-      "title": "Grafana introduces open-weight models for Observability",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50843120",
-      "score": 349,
-      "comments": 28,
-      "author": "shorez",
-      "published": "2026-12-10T19:37:37Z"
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+      "url": "https://www.slcyber.io/research/nemesiis-writeup",
+      "discuss_url": "https://lobste.rs/s/dqqbh4",
+      "score": 19,
+      "comments": 6,
+      "author": "buherator",
+      "published": "2026-12-09T08:15:30Z"
     },
     {
       "source": "rss",
@@ -694,16 +670,52 @@
       "published": "2026-12-10T19:52:00Z"
     },
     {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "AWS Quick is now available in the Europe (Paris) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-10T19:46:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-10T19:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
       "category": "industry",
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50836838",
-      "score": 464,
-      "comments": 441,
-      "author": "ftchd",
-      "published": "2026-12-10T11:40:19Z"
+      "title": "For sale: Custom space program, ready to launch",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "discuss_url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "score": null,
+      "comments": null,
+      "author": "Sarah Scoles, Undark Magazine",
+      "published": "2026-12-12T12:11:14Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "discuss_url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "score": null,
+      "comments": null,
+      "author": "Robert Pearlman",
+      "published": "2026-12-12T11:00:57Z"
     },
     {
       "source": "rss",
@@ -824,18 +836,6 @@
       "comments": null,
       "author": "Jonathan M. Gitlin",
       "published": "2026-12-11T18:13:47Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-      "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-      "discuss_url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-      "score": null,
-      "comments": null,
-      "author": "Jennifer Ouellette",
-      "published": "2026-12-11T16:25:10Z"
     }
   ]
 }
