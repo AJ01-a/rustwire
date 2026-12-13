@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:48:48Z",
+  "updated_at": "2026-12-13T12:28:00Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -34,17 +34,17 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50857431",
-      "score": 1709,
-      "comments": 957,
-      "author": "sfkgtbor",
-      "published": "2026-12-11T18:57:48Z",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "discuss_url": "https://news.ycombinator.com/item?id=50869544",
+      "score": 181,
+      "comments": 154,
+      "author": "serdemozkan",
+      "published": "2026-12-12T21:00:02Z",
       "bullets": [
-        "Artificial Analysis surfaced benchmark metrics for 'GPT-6.3 Astra', highlighting frontier multimodal reasoning performance and high-throughput inference speeds.",
-        "Discussions center on whether the model represents a frontier architecture leak, an evaluation artifact, or competitive parity targeting Google's Astra ecosystem.",
-        "AI engineers should monitor verified eval suites, latency benchmarks, and API token pricing before considering architectural integration or migrations."
+        "Decelerating growth highlights unsustainable inference unit economics on Azure infrastructure despite massive compute investments in frontier model training.",
+        "Enterprises are increasingly curbing API costs by replacing proprietary GPT-4 endpoints with open-weight alternatives like Llama 3 and targeted SLMs.",
+        "Revenue stagnation could accelerate aggressive monetization schemes, alter API pricing tiers, or constrain capacity for resource-intensive reasoning models like o1."
       ]
     },
     {
@@ -54,14 +54,14 @@
       "title": "Advent of NT 4",
       "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
       "discuss_url": "https://lobste.rs/s/rqretg",
-      "score": 4,
-      "comments": 0,
+      "score": 13,
+      "comments": 1,
       "author": "indigo",
       "published": "2026-12-12T19:49:52Z",
       "bullets": [
-        "Focuses on Windows NT 4.0 architecture, covering its kernel design, hardware abstraction layer (HAL), and legacy Win32 systems programming.",
-        "Highlights NT 4.0's controversial architectural shift moving the USER and GDI graphics subsystems into kernel-mode win32k.sys for graphics performance.",
-        "Explores retro-engineering implications, comparing historic preemptive multitasking and monolithic-microkernel hybrid tradeoffs to modern OS design patterns."
+        "Explores Windows NT 4.0 architecture, focusing on retro-development, win32k.sys kernel-mode graphics transitions, and legacy Win32 API programming.",
+        "Covers building and running C/C++ software on legacy NT 4 environments across historical targets like x86 and DEC Alpha.",
+        "Highlights virtualization and debugging workflows using emulators like 86Box or QEMU to inspect vintage Windows NT kernel subsystems."
       ]
     },
     {
@@ -71,14 +71,14 @@
       "title": "HashiCorp hasn't updated about the breach since 44 hours",
       "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
       "discuss_url": "https://news.ycombinator.com/item?id=50852885",
-      "score": 399,
-      "comments": 137,
+      "score": 405,
+      "comments": 140,
       "author": "frostbyte64",
       "published": "2026-12-11T13:44:03Z",
       "bullets": [
-        "HashiCorp's 44-hour disclosure silence hampers incident scoping for organizations relying on Vault, Terraform, and cloud infrastructure pipelines.",
-        "Security teams must proactively audit API tokens, service accounts, and CI/CD integrations tied to HashiCorp managed and self-hosted environments.",
-        "Extended vendor communication gaps elevate supply-chain risk, prompting immediate credential rotation and heightened monitoring of deployment artifacts."
+        "Extended disclosure silences delay enterprise mitigation, heightening supply chain risks across core infrastructure tooling like Terraform, Vault, and Consul.",
+        "DevSecOps teams should independently verify binary checksums, audit GPG code-signing signatures, and monitor CI/CD pipelines for tampered providers.",
+        "SecOps must treat HashiCorp integrations with zero trust, actively auditing access logs and rotating exposed machine tokens and credentials."
       ]
     },
     {
@@ -93,26 +93,26 @@
       "author": "aws@amazon.com",
       "published": "2026-12-11T18:54:00Z",
       "bullets": [
-        "GPT-6.3 Astra is now generally available via Amazon Bedrock APIs and console, succeeding the previous GPT-6.2 Astra model.",
-        "Teams can secure, monitor, and audit model invocations using native AWS IAM, CloudWatch, and governance controls.",
-        "Enhanced reasoning and token efficiency reduce task costs and iterations across automated coding, engineering, and CI/CD pipelines."
+        "Deploy OpenAI's GPT-6.3 Astra via Amazon Bedrock APIs, leveraging standard regional endpoints and Bedrock inference profiles.",
+        "Enforce enterprise governance using native AWS IAM access controls, CloudWatch monitoring, and invocation audit logging for model workloads.",
+        "Improves context retention and token efficiency for automated codebase investigation and complex engineering pipelines, lowering cost per task."
       ]
     },
     {
       "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
-      "title": "For sale: Custom space program, ready to launch",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "discuss_url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "discuss_url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
       "score": null,
       "comments": null,
-      "author": "Sarah Scoles, Undark Magazine",
-      "published": "2026-12-12T12:11:14Z",
+      "author": "Amisha Kumar, Inside Climate News",
+      "published": "2026-12-13T12:05:14Z",
       "bullets": [
-        "Commercial providers deliver turnkey launch, satellite, and ground segments, allowing emerging nations to bypass decades of sovereign aerospace R&D.",
-        "Off-the-shelf Earth observation and communication constellations commoditize intelligence and defense capabilities previously reserved for major global powers.",
-        "Privatized space-as-a-service disrupts legacy aerospace procurement, shifting focus from costly domestic rocket development to rapid commercial payload integration."
+        "Predictive biosurveillance models combine satellite climate data with epidemiological telemetry to forecast vector-borne disease surges months in advance.",
+        "Record climate anomalies accelerate demand for automated forecasting infrastructure over reactive, lagging clinical disease-reporting systems.",
+        "Public health platforms increasingly deploy machine learning pipelines correlating meteorological shifts with disease vectors to optimize proactive resource allocation."
       ]
     }
   ],
@@ -121,25 +121,25 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50857431",
-      "score": 1709,
-      "comments": 957,
-      "author": "sfkgtbor",
-      "published": "2026-12-11T18:57:48Z"
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "discuss_url": "https://news.ycombinator.com/item?id=50869544",
+      "score": 181,
+      "comments": 154,
+      "author": "serdemozkan",
+      "published": "2026-12-12T21:00:02Z"
     },
     {
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "discuss_url": "https://news.ycombinator.com/item?id=50859326",
-      "score": 492,
-      "comments": 225,
-      "author": "waximabbax",
-      "published": "2026-12-11T21:12:51Z"
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50857431",
+      "score": 1730,
+      "comments": 981,
+      "author": "sfkgtbor",
+      "published": "2026-12-11T18:57:48Z"
     },
     {
       "source": "hackernews",
@@ -148,10 +148,22 @@
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "discuss_url": "https://news.ycombinator.com/item?id=50852005",
-      "score": 2070,
-      "comments": 1001,
+      "score": 2087,
+      "comments": 1006,
       "author": "theorchid",
       "published": "2026-12-11T12:28:05Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "discuss_url": "https://news.ycombinator.com/item?id=50859326",
+      "score": 512,
+      "comments": 236,
+      "author": "waximabbax",
+      "published": "2026-12-11T21:12:51Z"
     },
     {
       "source": "hackernews",
@@ -160,34 +172,10 @@
       "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
       "url": "https://twitter.com/jcenters/status/2131159012800626885",
       "discuss_url": "https://news.ycombinator.com/item?id=50855390",
-      "score": 502,
-      "comments": 352,
+      "score": 519,
+      "comments": 356,
       "author": "tosh",
       "published": "2026-12-11T16:36:22Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50850418",
-      "score": 979,
-      "comments": 183,
-      "author": "RachelF",
-      "published": "2026-12-11T08:57:01Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "discuss_url": "https://news.ycombinator.com/item?id=50847856",
-      "score": 968,
-      "comments": 498,
-      "author": "toss1",
-      "published": "2026-12-11T02:39:54Z"
     },
     {
       "source": "hackernews",
@@ -196,22 +184,10 @@
       "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "url": "https://arxiv.org/abs/2509.24372",
       "discuss_url": "https://news.ycombinator.com/item?id=50855968",
-      "score": 222,
+      "score": 223,
       "comments": 42,
       "author": "mrkn1",
       "published": "2026-12-11T17:12:56Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "discuss_url": "https://news.ycombinator.com/item?id=50847550",
-      "score": 532,
-      "comments": 292,
-      "author": "hackthemack",
-      "published": "2026-12-11T01:58:35Z"
     },
     {
       "source": "lobsters",
@@ -220,22 +196,10 @@
       "title": "A Statement from Cryptography Researchers",
       "url": "https://cryptography-letter.ai/",
       "discuss_url": "https://lobste.rs/s/qtl2h5",
-      "score": 42,
+      "score": 47,
       "comments": 4,
       "author": "connorboyle",
       "published": "2026-12-11T17:05:35Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "discuss_url": "https://lobste.rs/s/fibogi",
-      "score": 19,
-      "comments": 0,
-      "author": "runxiyu",
-      "published": "2026-12-09T03:39:36Z"
     },
     {
       "source": "rss",
@@ -262,14 +226,50 @@
       "published": "2026-12-11T00:00:00Z"
     },
     {
+      "source": "rss",
+      "subsource": "huggingface.co",
+      "category": "ai",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "discuss_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published": "2026-12-10T19:15:09Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "huggingface.co",
+      "category": "ai",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "discuss_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published": "2026-12-10T15:05:52Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "huggingface.co",
+      "category": "ai",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "discuss_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published": "2026-12-10T09:18:08Z"
+    },
+    {
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
       "title": "Advent of NT 4",
       "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
       "discuss_url": "https://lobste.rs/s/rqretg",
-      "score": 4,
-      "comments": 0,
+      "score": 13,
+      "comments": 1,
       "author": "indigo",
       "published": "2026-12-12T19:49:52Z"
     },
@@ -313,18 +313,6 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "We can have it all: Updates on text rendering in R",
-      "url": "https://opensource.posit.co/blog/2026-12-10_text-rendering-updates/",
-      "discuss_url": "https://lobste.rs/s/fcline",
-      "score": 1,
-      "comments": 0,
-      "author": "Sietsebb",
-      "published": "2026-12-12T01:01:12Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
       "title": "Dynamicland at Eyeo (2018)",
       "url": "https://dynamicland.org/2018/Dynamicland_at_Eyeo/",
       "discuss_url": "https://lobste.rs/s/dles2i",
@@ -332,6 +320,18 @@
       "comments": 1,
       "author": "calvin",
       "published": "2026-12-09T21:15:59Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/programming",
+      "category": "engineering",
+      "title": "We can have it all: Updates on text rendering in R",
+      "url": "https://opensource.posit.co/blog/2026-12-10_text-rendering-updates/",
+      "discuss_url": "https://lobste.rs/s/fcline",
+      "score": 1,
+      "comments": 0,
+      "author": "Sietsebb",
+      "published": "2026-12-12T01:01:12Z"
     },
     {
       "source": "rss",
@@ -412,10 +412,22 @@
       "title": "HashiCorp hasn't updated about the breach since 44 hours",
       "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
       "discuss_url": "https://news.ycombinator.com/item?id=50852885",
-      "score": 399,
-      "comments": 137,
+      "score": 405,
+      "comments": 140,
       "author": "frostbyte64",
       "published": "2026-12-11T13:44:03Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "discuss_url": "https://lobste.rs/s/jcu79h",
+      "score": 3,
+      "comments": 0,
+      "author": "freddyb",
+      "published": "2026-12-13T07:51:39Z"
     },
     {
       "source": "lobsters",
@@ -424,8 +436,8 @@
       "title": "Sony's Camera BootROM Backdoor",
       "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
       "discuss_url": "https://lobste.rs/s/ziszxd",
-      "score": 21,
-      "comments": 5,
+      "score": 25,
+      "comments": 6,
       "author": "retr0id",
       "published": "2026-12-11T16:46:39Z"
     },
@@ -436,7 +448,7 @@
       "title": "GitLab Pushes a Prompt Injection to Every Instance",
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "discuss_url": "https://lobste.rs/s/ujrfur",
-      "score": 39,
+      "score": 40,
       "comments": 10,
       "author": "dhruvp",
       "published": "2026-12-11T04:04:41Z"
@@ -460,7 +472,7 @@
       "title": "Unpatched critical vulnerabilities in orjson",
       "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
       "discuss_url": "https://lobste.rs/s/ovxbaa",
-      "score": 57,
+      "score": 59,
       "comments": 19,
       "author": "jo3_l",
       "published": "2026-12-10T15:16:49Z"
@@ -469,25 +481,25 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "discuss_url": "https://lobste.rs/s/bxl8wi",
-      "score": 83,
-      "comments": 3,
-      "author": "unlobito",
-      "published": "2026-12-10T19:51:39Z"
+      "title": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
+      "url": "https://subjective.work/blog/saenguine/en.html",
+      "discuss_url": "https://lobste.rs/s/enevyf",
+      "score": 4,
+      "comments": 0,
+      "author": "refi64",
+      "published": "2026-12-12T23:29:40Z"
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "What is your personal infosec setup?",
-      "url": "https://lobste.rs/s/l9iu1f",
-      "discuss_url": "https://lobste.rs/s/l9iu1f",
-      "score": 51,
-      "comments": 87,
-      "author": "dhruvp",
-      "published": "2026-12-09T10:38:00Z"
+      "title": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "discuss_url": "https://lobste.rs/s/bxl8wi",
+      "score": 87,
+      "comments": 3,
+      "author": "unlobito",
+      "published": "2026-12-10T19:51:39Z"
     },
     {
       "source": "lobsters",
@@ -505,6 +517,18 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
+      "title": "Why UUIDs won't protect your secrets",
+      "url": "https://alexsci.com/blog/uuids-and-idor/",
+      "discuss_url": "https://lobste.rs/s/ficuzz",
+      "score": 27,
+      "comments": 5,
+      "author": "gavinmorrow",
+      "published": "2026-12-09T22:17:42Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
       "title": "Update on the May 2026 GitHub security incident",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
       "discuss_url": "https://lobste.rs/s/myzano",
@@ -517,37 +541,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "Why UUIDs won't protect your secrets",
-      "url": "https://alexsci.com/blog/uuids-and-idor/",
-      "discuss_url": "https://lobste.rs/s/ficuzz",
-      "score": 25,
-      "comments": 5,
-      "author": "gavinmorrow",
-      "published": "2026-12-09T22:17:42Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
       "title": "CertCheck: Firefox extension to quickly identify websites using ECC P-256",
       "url": "https://addons.mozilla.org/en-US/firefox/addon/certchecker/",
       "discuss_url": "https://lobste.rs/s/eed84d",
-      "score": 4,
+      "score": 5,
       "comments": 10,
       "author": "cameron",
       "published": "2026-12-10T16:16:55Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
-      "url": "https://www.slcyber.io/research/nemesiis-writeup",
-      "discuss_url": "https://lobste.rs/s/dqqbh4",
-      "score": 19,
-      "comments": 6,
-      "author": "buherator",
-      "published": "2026-12-09T08:15:30Z"
     },
     {
       "source": "rss",
@@ -697,6 +697,18 @@
       "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "discuss_url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "score": null,
+      "comments": null,
+      "author": "Amisha Kumar, Inside Climate News",
+      "published": "2026-12-13T12:05:14Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
+      "category": "industry",
       "title": "For sale: Custom space program, ready to launch",
       "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
       "discuss_url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
@@ -824,18 +836,6 @@
       "comments": null,
       "author": "Scharon Harding",
       "published": "2026-12-11T18:41:06Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
-      "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-      "discuss_url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-      "score": null,
-      "comments": null,
-      "author": "Jonathan M. Gitlin",
-      "published": "2026-12-11T18:13:47Z"
     }
   ]
 }
