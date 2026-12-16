@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:53:50Z",
+  "updated_at": "2026-12-16T17:04:05Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -34,17 +34,17 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50911482",
-      "score": 318,
-      "comments": 93,
-      "author": "ravenical",
-      "published": "2026-12-15T22:07:20Z",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50921547",
+      "score": 149,
+      "comments": 71,
+      "author": "acossta",
+      "published": "2026-12-16T16:03:28Z",
       "bullets": [
-        "Artificial Analysis benchmarks Google Gemini 2 models, evaluating reasoning quality, token latency, and cost-efficiency tradeoffs against frontier competitors.",
-        "Gemini 2.0 Flash delivers significantly faster throughput and lower per-token pricing than OpenAI GPT-4o and Claude 3.5 Sonnet.",
-        "Independent testing highlights competitive quality-to-cost ratios, optimizing Gemini 2 for high-throughput enterprise applications and real-time agentic workflows."
+        "Discussions highlight a high-tier Google model positioned above Gemini Ultra for demanding enterprise reasoning and long-context processing workloads.",
+        "Engineers evaluate dedicated TPU infrastructure allocations, inference cost escalations, and strict latency SLAs compared to existing 1.5 Pro offerings.",
+        "Community sentiment remains skeptical of expanding LLM branding tiers without verified third-party benchmark evaluations or transparent parameter counts."
       ]
     },
     {
@@ -54,14 +54,14 @@
       "title": "Better Software Conference 2026",
       "url": "https://bettersoftwareconference.com",
       "discuss_url": "https://lobste.rs/s/0cbxbg",
-      "score": 10,
-      "comments": 5,
+      "score": 15,
+      "comments": 6,
       "author": "makishimu",
       "published": "2026-12-15T14:28:57Z",
       "bullets": [
-        "Focuses on software quality, robust testing patterns, and architectural resilience over rapid, technical-debt-laden feature shipping.",
-        "Covers advances in developer tooling, automated CI/CD pipelines, and reproducible builds to modernize legacy codebases.",
-        "Emphasizes practical case studies in API design, observability integration, and maintainability across distributed engineering teams."
+        "Focuses on software craftsmanship, systems architecture, and actionable patterns to improve code reliability and reduce technical debt.",
+        "Highlights advancements in automated testing, continuous delivery pipelines, and quality assurance strategies across distributed systems.",
+        "Prioritizes pragmatic developer tooling, maintainable API design, and engineering methodologies to scale engineering team velocity."
       ]
     },
     {
@@ -71,48 +71,48 @@
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
       "discuss_url": "https://news.ycombinator.com/item?id=50906571",
-      "score": 1972,
-      "comments": 1024,
+      "score": 2423,
+      "comments": 1212,
       "author": "edent",
       "published": "2026-12-15T16:03:32Z",
       "bullets": [
-        "Public exploit code exposes iOS fleets to unpatched zero-day risks, elevating mobile attack surface prior to an Apple mitigation.",
-        "Illustrates systemic friction within Apple's vulnerability disclosure program, driving security researchers away from coordinated disclosure toward immediate public release.",
-        "Security teams should monitor fleet telemetry via MDM and prepare rapid patch staging for an inevitable emergency iOS update."
+        "Public exploit code exposes unpatched Apple mobile subsystems, bypassing sandbox restrictions or leaking sensitive user data to third-party apps.",
+        "Vendor communication failures prompted full disclosure, circumventing standard 90-day coordinated disclosure timelines and leaving enterprise fleets immediately exposed.",
+        "Security teams must audit mobile device management (MDM) profiles, restrict untrusted app installations, and prepare for emergency iOS updates."
       ]
     },
     {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
+      "source": "lobsters",
+      "subsource": "lobste.rs/devops",
       "category": "devops",
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "url": "https://status.hashicorp.com",
-      "discuss_url": "https://news.ycombinator.com/item?id=50889233",
-      "score": 716,
-      "comments": 440,
-      "author": "Atreiden",
-      "published": "2026-12-14T12:58:59Z",
+      "title": "I Already Had OpenSSH",
+      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+      "discuss_url": "https://lobste.rs/s/ag8brs",
+      "score": 46,
+      "comments": 9,
+      "author": "diktomat",
+      "published": "2026-12-15T09:23:00Z",
       "bullets": [
-        "Multi-day HCP Terraform outages block automated CI/CD delivery pipelines, remote plan/apply runs, and centralized infrastructure provisioning.",
-        "Dependency on SaaS-managed state backends and locking mechanisms prevents emergency production updates and breaks GitOps deployment workflows.",
-        "DevOps teams must maintain break-glass plans, such as decoupled S3/DynamoDB backends, enabling local execution during third-party SaaS outages."
+        "Modern access tools often replicate built-in OpenSSH features like certificate authorities, ProxyJump bastions, and native FIDO2 hardware key authentication.",
+        "OpenSSH natively handles dynamic SOCKS proxies, port forwarding, and TUN/TAP Layer 3 VPNs without additional overlay network agents.",
+        "Relying on standard OpenSSH configurations eliminates third-party agent sprawl, minimizing maintenance overhead and daemon dependencies across Linux server fleets."
       ]
     },
     {
       "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "discuss_url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "discuss_url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
       "score": null,
       "comments": null,
-      "author": "Beth Mole",
-      "published": "2026-12-15T23:33:33Z",
+      "author": "Joe Leahy",
+      "published": "2026-12-16T15:14:56Z",
       "bullets": [
-        "The newly approved $800 liquid biopsy screens for multiple cancers simultaneously but lacks proven clinical data reducing overall mortality.",
-        "Clinicians warn that false-positive results trigger costly, invasive diagnostic cascades, while false negatives risk causing patients to bypass standard screenings.",
-        "The approval signals relaxed FDA evidentiary thresholds for commercial diagnostics, complicating payer reimbursement and clinical deployment strategies."
+        "Trump reportedly offered expanded US semiconductor exports to China, signaling a potential policy shift in bilateral trade discussions.",
+        "Nvidia remains under scrutiny as US-China negotiations intersect with regulatory oversight of high-performance semiconductor and AI chip shipments.",
+        "Hardware and AI teams must track evolving trade controls, as shifting export policies directly impact enterprise GPU supply chains."
       ]
     }
   ],
@@ -121,13 +121,37 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50921547",
+      "score": 149,
+      "comments": 71,
+      "author": "acossta",
+      "published": "2026-12-16T16:03:28Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "discuss_url": "https://news.ycombinator.com/item?id=50911482",
-      "score": 318,
-      "comments": 93,
+      "score": 551,
+      "comments": 163,
       "author": "ravenical",
       "published": "2026-12-15T22:07:20Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50913660",
+      "score": 182,
+      "comments": 97,
+      "author": "fzliu",
+      "published": "2026-12-16T01:42:12Z"
     },
     {
       "source": "hackernews",
@@ -136,8 +160,8 @@
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
       "discuss_url": "https://news.ycombinator.com/item?id=50905666",
-      "score": 379,
-      "comments": 133,
+      "score": 498,
+      "comments": 183,
       "author": "technics256",
       "published": "2026-12-15T14:53:47Z"
     },
@@ -148,8 +172,8 @@
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "discuss_url": "https://news.ycombinator.com/item?id=50906767",
-      "score": 186,
-      "comments": 110,
+      "score": 242,
+      "comments": 123,
       "author": "jo3_l",
       "published": "2026-12-15T16:19:24Z"
     },
@@ -160,8 +184,8 @@
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "discuss_url": "https://news.ycombinator.com/item?id=50899404",
-      "score": 910,
-      "comments": 434,
+      "score": 931,
+      "comments": 449,
       "author": "bigwheels",
       "published": "2026-12-15T00:41:50Z"
     },
@@ -172,8 +196,8 @@
       "title": "Gemini Agent",
       "url": "https://gemini.google/overview/agent/",
       "discuss_url": "https://news.ycombinator.com/item?id=50893169",
-      "score": 625,
-      "comments": 319,
+      "score": 630,
+      "comments": 324,
       "author": "asdfologist",
       "published": "2026-12-14T17:12:31Z"
     },
@@ -184,34 +208,34 @@
       "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
       "discuss_url": "https://news.ycombinator.com/item?id=50899093",
-      "score": 147,
-      "comments": 138,
+      "score": 152,
+      "comments": 140,
       "author": "slopinthebag",
       "published": "2026-12-15T00:05:28Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "LLM Memory Calculator",
-      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50891904",
-      "score": 157,
-      "comments": 30,
-      "author": "sonabinu",
-      "published": "2026-12-14T16:01:18Z"
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/ai",
       "category": "ai",
-      "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
-      "url": "https://www.namtao.com/it-s-not-wasted-data",
-      "discuss_url": "https://lobste.rs/s/wpcr2x",
-      "score": 6,
+      "title": "Rewriting Paperback in Rust, mostly by hand",
+      "url": "https://quin.fyi/posts/paperback-rust.html",
+      "discuss_url": "https://lobste.rs/s/vctghw",
+      "score": 5,
+      "comments": 1,
+      "author": "Quin",
+      "published": "2026-12-16T11:11:30Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/ai",
+      "category": "ai",
+      "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+      "url": "https://hexagonmath.org/pdf/2612.02490v1",
+      "discuss_url": "https://lobste.rs/s/e4plbx",
+      "score": 3,
       "comments": 0,
-      "author": "florianhartung",
-      "published": "2026-12-15T22:02:29Z"
+      "author": "nk_kolja",
+      "published": "2026-12-16T12:11:31Z"
     },
     {
       "source": "lobsters",
@@ -220,7 +244,7 @@
       "title": "A Language For Nobody",
       "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
       "discuss_url": "https://lobste.rs/s/byrvks",
-      "score": 71,
+      "score": 73,
       "comments": 19,
       "author": "arcatan",
       "published": "2026-12-14T06:21:04Z"
@@ -232,34 +256,10 @@
       "title": "horb of the mivvel",
       "url": "https://dn42.burble.com/additional/horb/",
       "discuss_url": "https://lobste.rs/s/bbxemn",
-      "score": 53,
+      "score": 54,
       "comments": 7,
       "author": "henkjan",
       "published": "2026-12-14T09:48:46Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
-      "url": "https://modus-lisp.github.io/",
-      "discuss_url": "https://lobste.rs/s/nzfy9w",
-      "score": 0,
-      "comments": 1,
-      "author": "r31r06",
-      "published": "2026-12-15T22:52:29Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "huggingface.co",
-      "category": "ai",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "discuss_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published": "2026-12-15T18:00:53Z"
     },
     {
       "source": "lobsters",
@@ -268,8 +268,8 @@
       "title": "Better Software Conference 2026",
       "url": "https://bettersoftwareconference.com",
       "discuss_url": "https://lobste.rs/s/0cbxbg",
-      "score": 10,
-      "comments": 5,
+      "score": 15,
+      "comments": 6,
       "author": "makishimu",
       "published": "2026-12-15T14:28:57Z"
     },
@@ -296,18 +296,6 @@
       "comments": 3,
       "author": "indigo",
       "published": "2026-12-12T19:49:52Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
-      "title": "Virtual Memory in Practice",
-      "url": "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/",
-      "discuss_url": "https://lobste.rs/s/a209xq",
-      "score": 1,
-      "comments": 0,
-      "author": "sph",
-      "published": "2026-12-12T09:02:44Z"
     },
     {
       "source": "rss",
@@ -406,14 +394,26 @@
       "published": "2026-12-11T08:40:00Z"
     },
     {
+      "source": "rss",
+      "subsource": "stackoverflow.blog",
+      "category": "engineering",
+      "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
+      "url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
+      "discuss_url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
+      "score": null,
+      "comments": null,
+      "author": "Phoebe Sajor",
+      "published": "2026-12-10T18:00:00Z"
+    },
+    {
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "security",
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
       "discuss_url": "https://news.ycombinator.com/item?id=50906571",
-      "score": 1972,
-      "comments": 1024,
+      "score": 2423,
+      "comments": 1212,
       "author": "edent",
       "published": "2026-12-15T16:03:32Z"
     },
@@ -424,8 +424,8 @@
       "title": "PSA: Upcoming changes to default text format in Qt",
       "url": "https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt",
       "discuss_url": "https://lobste.rs/s/esouei",
-      "score": 16,
-      "comments": 1,
+      "score": 21,
+      "comments": 4,
       "author": "rcalixte",
       "published": "2026-12-15T13:58:30Z"
     },
@@ -433,25 +433,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
-      "url": "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html",
-      "discuss_url": "https://lobste.rs/s/imjpeu",
-      "score": 3,
+      "title": "Fund for Project Maintainers to Make Security Patches",
+      "url": "https://www.herodevs.com/sustainability-fund",
+      "discuss_url": "https://lobste.rs/s/9pq9yh",
+      "score": 1,
       "comments": 0,
-      "author": "labria",
-      "published": "2026-12-16T01:24:12Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
-      "discuss_url": "https://lobste.rs/s/noud6m",
-      "score": 11,
-      "comments": 8,
-      "author": "herabit",
-      "published": "2026-12-14T23:01:42Z"
+      "author": "alemi",
+      "published": "2026-12-16T15:15:11Z"
     },
     {
       "source": "lobsters",
@@ -461,9 +449,33 @@
       "url": "https://taggart-tech.com/edge/",
       "discuss_url": "https://lobste.rs/s/6rpqex",
       "score": 16,
-      "comments": 4,
+      "comments": 6,
       "author": "calvin",
       "published": "2026-12-14T22:52:24Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
+      "discuss_url": "https://lobste.rs/s/noud6m",
+      "score": 12,
+      "comments": 8,
+      "author": "herabit",
+      "published": "2026-12-14T23:01:42Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
+      "url": "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html",
+      "discuss_url": "https://lobste.rs/s/imjpeu",
+      "score": 4,
+      "comments": 0,
+      "author": "labria",
+      "published": "2026-12-16T01:24:12Z"
     },
     {
       "source": "lobsters",
@@ -517,49 +529,25 @@
       "source": "rss",
       "subsource": "thehackernews.com",
       "category": "security",
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "discuss_url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "discuss_url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
       "score": null,
       "comments": null,
       "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-15T16:22:43Z"
+      "published": "2026-12-16T15:16:11Z"
     },
     {
       "source": "rss",
       "subsource": "thehackernews.com",
       "category": "security",
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "discuss_url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "discuss_url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "score": null,
       "comments": null,
       "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-15T16:10:25Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "thehackernews.com",
-      "category": "security",
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "discuss_url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "score": null,
-      "comments": null,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-15T14:27:17Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "devops",
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "url": "https://status.hashicorp.com",
-      "discuss_url": "https://news.ycombinator.com/item?id=50889233",
-      "score": 716,
-      "comments": 440,
-      "author": "Atreiden",
-      "published": "2026-12-14T12:58:59Z"
+      "published": "2026-12-16T12:54:08Z"
     },
     {
       "source": "lobsters",
@@ -568,8 +556,8 @@
       "title": "I Already Had OpenSSH",
       "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
       "discuss_url": "https://lobste.rs/s/ag8brs",
-      "score": 38,
-      "comments": 6,
+      "score": 46,
+      "comments": 9,
       "author": "diktomat",
       "published": "2026-12-15T09:23:00Z"
     },
@@ -695,6 +683,54 @@
     },
     {
       "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-15T08:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "discuss_url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "score": null,
+      "comments": null,
+      "author": "Joe Leahy",
+      "published": "2026-12-16T15:14:56Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "discuss_url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "score": null,
+      "comments": null,
+      "author": "Eric Berger",
+      "published": "2026-12-16T14:43:16Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "discuss_url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "score": null,
+      "comments": null,
+      "author": "Cyrus Farivar",
+      "published": "2026-12-16T12:15:53Z"
+    },
+    {
+      "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
       "title": "FDA approves unproven blood test for multiple cancers; experts wary",
@@ -800,42 +836,6 @@
       "comments": null,
       "author": "Jennifer Ouellette",
       "published": "2026-12-15T14:32:10Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "discuss_url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "score": null,
-      "comments": null,
-      "author": "Lee Hutchinson",
-      "published": "2026-12-15T13:30:27Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "discuss_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "score": null,
-      "comments": null,
-      "author": "Dan Goodin",
-      "published": "2026-12-14T21:38:06Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "discuss_url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "score": null,
-      "comments": null,
-      "author": "Eric Berger",
-      "published": "2026-12-14T21:28:02Z"
     }
   ]
 }
