@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:04:05Z",
+  "updated_at": "2026-12-17T00:01:10Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -34,17 +34,17 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50921547",
-      "score": 149,
-      "comments": 71,
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50925298",
+      "score": 197,
+      "comments": 81,
       "author": "acossta",
-      "published": "2026-12-16T16:03:28Z",
+      "published": "2026-12-16T20:07:25Z",
       "bullets": [
-        "Discussions highlight a high-tier Google model positioned above Gemini Ultra for demanding enterprise reasoning and long-context processing workloads.",
-        "Engineers evaluate dedicated TPU infrastructure allocations, inference cost escalations, and strict latency SLAs compared to existing 1.5 Pro offerings.",
-        "Community sentiment remains skeptical of expanding LLM branding tiers without verified third-party benchmark evaluations or transparent parameter counts."
+        "Google introduces low-latency, full-duplex models designed for bidirectional speech streaming with native support for real-time human interruptions.",
+        "The Duplex architecture bypasses traditional STT-LLM-TTS cascades, prioritizing continuous native audio-in/audio-out processing for concurrent listening and speaking.",
+        "Directly targets real-time conversational agent deployment, competing with OpenAI's Realtime API and Advanced Voice Mode capabilities."
       ]
     },
     {
@@ -54,31 +54,31 @@
       "title": "Better Software Conference 2026",
       "url": "https://bettersoftwareconference.com",
       "discuss_url": "https://lobste.rs/s/0cbxbg",
-      "score": 15,
+      "score": 17,
       "comments": 6,
       "author": "makishimu",
       "published": "2026-12-15T14:28:57Z",
       "bullets": [
-        "Focuses on software craftsmanship, systems architecture, and actionable patterns to improve code reliability and reduce technical debt.",
-        "Highlights advancements in automated testing, continuous delivery pipelines, and quality assurance strategies across distributed systems.",
-        "Prioritizes pragmatic developer tooling, maintainable API design, and engineering methodologies to scale engineering team velocity."
+        "Focuses on modern SDLC practices, test automation, software architecture, and elevating systemic code quality across distributed systems.",
+        "Core tracks address technical debt mitigation, continuous delivery pipelines, and resilient microservices engineering for production-scale environments.",
+        "Community discussions emphasize developer tooling evolution, reliability engineering (SRE), and craftsmanship standards for future engineering roadmaps."
       ]
     },
     {
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "security",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "discuss_url": "https://news.ycombinator.com/item?id=50906571",
-      "score": 2423,
-      "comments": 1212,
-      "author": "edent",
-      "published": "2026-12-15T16:03:32Z",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50923985",
+      "score": 220,
+      "comments": 64,
+      "author": "wondersky",
+      "published": "2026-12-16T18:45:47Z",
       "bullets": [
-        "Public exploit code exposes unpatched Apple mobile subsystems, bypassing sandbox restrictions or leaking sensitive user data to third-party apps.",
-        "Vendor communication failures prompted full disclosure, circumventing standard 90-day coordinated disclosure timelines and leaving enterprise fleets immediately exposed.",
-        "Security teams must audit mobile device management (MDM) profiles, restrict untrusted app installations, and prepare for emergency iOS updates."
+        "Threat actors accessed Redis Cloud infrastructure, exfiltrating 8.4 MB across 26 customer database snapshots and backup storage artifacts.",
+        "Redis snapshots frequently hold volatile credentials, session tokens, and cached PII, necessitating immediate secret rotation for affected instances.",
+        "Security teams must audit managed DB backup access controls, restrict cloud storage permissions, and verify zero unauthorized external data egress."
       ]
     },
     {
@@ -88,31 +88,31 @@
       "title": "I Already Had OpenSSH",
       "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
       "discuss_url": "https://lobste.rs/s/ag8brs",
-      "score": 46,
+      "score": 48,
       "comments": 9,
       "author": "diktomat",
       "published": "2026-12-15T09:23:00Z",
       "bullets": [
-        "Modern access tools often replicate built-in OpenSSH features like certificate authorities, ProxyJump bastions, and native FIDO2 hardware key authentication.",
-        "OpenSSH natively handles dynamic SOCKS proxies, port forwarding, and TUN/TAP Layer 3 VPNs without additional overlay network agents.",
-        "Relying on standard OpenSSH configurations eliminates third-party agent sprawl, minimizing maintenance overhead and daemon dependencies across Linux server fleets."
+        "Native OpenSSH features like ProxyJump, SSH certificates, and FIDO2 keys often eliminate the need for complex third-party access tools.",
+        "Relying on built-in OpenSSH capabilities reduces vendor lock-in, attack surfaces, and agent management overhead across enterprise server fleets.",
+        "Teams frequently over-engineer remote access using tools like Tailscale or Teleport when standard OpenSSH configurations fulfill core connectivity needs."
       ]
     },
     {
       "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "discuss_url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "discuss_url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
       "score": null,
       "comments": null,
-      "author": "Joe Leahy",
-      "published": "2026-12-16T15:14:56Z",
+      "author": "Scharon Harding",
+      "published": "2026-12-16T19:46:55Z",
       "bullets": [
-        "Trump reportedly offered expanded US semiconductor exports to China, signaling a potential policy shift in bilateral trade discussions.",
-        "Nvidia remains under scrutiny as US-China negotiations intersect with regulatory oversight of high-performance semiconductor and AI chip shipments.",
-        "Hardware and AI teams must track evolving trade controls, as shifting export policies directly impact enterprise GPU supply chains."
+        "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+        "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+        "Submitted by Scharon Harding on arstechnica.com."
       ]
     }
   ],
@@ -121,13 +121,49 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50925298",
+      "score": 197,
+      "comments": 81,
+      "author": "acossta",
+      "published": "2026-12-16T20:07:25Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "discuss_url": "https://news.ycombinator.com/item?id=50921547",
-      "score": 149,
-      "comments": 71,
+      "score": 618,
+      "comments": 295,
       "author": "acossta",
       "published": "2026-12-16T16:03:28Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "discuss_url": "https://news.ycombinator.com/item?id=50922254",
+      "score": 205,
+      "comments": 82,
+      "author": "danvdb",
+      "published": "2026-12-16T16:53:55Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "discuss_url": "https://news.ycombinator.com/item?id=50920909",
+      "score": 408,
+      "comments": 106,
+      "author": "alfanick",
+      "published": "2026-12-16T15:19:06Z"
     },
     {
       "source": "hackernews",
@@ -136,8 +172,8 @@
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "discuss_url": "https://news.ycombinator.com/item?id=50911482",
-      "score": 551,
-      "comments": 163,
+      "score": 606,
+      "comments": 179,
       "author": "ravenical",
       "published": "2026-12-15T22:07:20Z"
     },
@@ -148,8 +184,8 @@
       "title": "Way faster lossless compression with LLMs",
       "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "discuss_url": "https://news.ycombinator.com/item?id=50913660",
-      "score": 182,
-      "comments": 97,
+      "score": 190,
+      "comments": 101,
       "author": "fzliu",
       "published": "2026-12-16T01:42:12Z"
     },
@@ -160,8 +196,8 @@
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
       "discuss_url": "https://news.ycombinator.com/item?id=50905666",
-      "score": 498,
-      "comments": 183,
+      "score": 514,
+      "comments": 198,
       "author": "technics256",
       "published": "2026-12-15T14:53:47Z"
     },
@@ -172,8 +208,8 @@
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "discuss_url": "https://news.ycombinator.com/item?id=50906767",
-      "score": 242,
-      "comments": 123,
+      "score": 245,
+      "comments": 127,
       "author": "jo3_l",
       "published": "2026-12-15T16:19:24Z"
     },
@@ -184,22 +220,22 @@
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "discuss_url": "https://news.ycombinator.com/item?id=50899404",
-      "score": 931,
-      "comments": 449,
+      "score": 942,
+      "comments": 453,
       "author": "bigwheels",
       "published": "2026-12-15T00:41:50Z"
     },
     {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
+      "source": "lobsters",
+      "subsource": "lobste.rs/ai",
       "category": "ai",
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50893169",
-      "score": 630,
-      "comments": 324,
-      "author": "asdfologist",
-      "published": "2026-12-14T17:12:31Z"
+      "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+      "url": "https://hexagonmath.org/pdf/2612.02490v1",
+      "discuss_url": "https://lobste.rs/s/e4plbx",
+      "score": 12,
+      "comments": 3,
+      "author": "nk_kolja",
+      "published": "2026-12-16T12:11:31Z"
     },
     {
       "source": "hackernews",
@@ -217,49 +253,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/ai",
       "category": "ai",
-      "title": "Rewriting Paperback in Rust, mostly by hand",
-      "url": "https://quin.fyi/posts/paperback-rust.html",
-      "discuss_url": "https://lobste.rs/s/vctghw",
-      "score": 5,
-      "comments": 1,
-      "author": "Quin",
-      "published": "2026-12-16T11:11:30Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
-      "url": "https://hexagonmath.org/pdf/2612.02490v1",
-      "discuss_url": "https://lobste.rs/s/e4plbx",
-      "score": 3,
-      "comments": 0,
-      "author": "nk_kolja",
-      "published": "2026-12-16T12:11:31Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
       "title": "A Language For Nobody",
       "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
       "discuss_url": "https://lobste.rs/s/byrvks",
-      "score": 73,
+      "score": 74,
       "comments": 19,
       "author": "arcatan",
       "published": "2026-12-14T06:21:04Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "horb of the mivvel",
-      "url": "https://dn42.burble.com/additional/horb/",
-      "discuss_url": "https://lobste.rs/s/bbxemn",
-      "score": 54,
-      "comments": 7,
-      "author": "henkjan",
-      "published": "2026-12-14T09:48:46Z"
     },
     {
       "source": "lobsters",
@@ -268,7 +268,7 @@
       "title": "Better Software Conference 2026",
       "url": "https://bettersoftwareconference.com",
       "discuss_url": "https://lobste.rs/s/0cbxbg",
-      "score": 15,
+      "score": 17,
       "comments": 6,
       "author": "makishimu",
       "published": "2026-12-15T14:28:57Z"
@@ -289,13 +289,25 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "Advent of NT 4",
-      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "discuss_url": "https://lobste.rs/s/rqretg",
-      "score": 37,
-      "comments": 3,
-      "author": "indigo",
-      "published": "2026-12-12T19:49:52Z"
+      "title": "Termina: a lightweight Warp-style terminal",
+      "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+      "discuss_url": "https://lobste.rs/s/nn74rz",
+      "score": 1,
+      "comments": 0,
+      "author": "avi_e",
+      "published": "2026-12-16T20:35:15Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "github.blog",
+      "category": "engineering",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "discuss_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "score": null,
+      "comments": null,
+      "author": "Kay Venkatrajan",
+      "published": "2026-12-16T17:31:44Z"
     },
     {
       "source": "rss",
@@ -320,30 +332,6 @@
       "comments": null,
       "author": "Jakub Oleksy",
       "published": "2026-12-10T01:36:41Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "github.blog",
-      "category": "engineering",
-      "title": "Creative coding from algoraves to quantum computing",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "discuss_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "score": null,
-      "comments": null,
-      "author": "GPS",
-      "published": "2026-12-09T18:29:37Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "github.blog",
-      "category": "engineering",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "discuss_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "score": null,
-      "comments": null,
-      "author": "Shilpa Kumari",
-      "published": "2026-12-09T17:01:50Z"
     },
     {
       "source": "rss",
@@ -409,13 +397,61 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "security",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50923985",
+      "score": 220,
+      "comments": 64,
+      "author": "wondersky",
+      "published": "2026-12-16T18:45:47Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "security",
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
       "discuss_url": "https://news.ycombinator.com/item?id=50906571",
-      "score": 2423,
-      "comments": 1212,
+      "score": 2477,
+      "comments": 1251,
       "author": "edent",
       "published": "2026-12-15T16:03:32Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "Own Your Phone initiative",
+      "url": "https://www.ownyourphone.org/",
+      "discuss_url": "https://lobste.rs/s/m1joiz",
+      "score": 33,
+      "comments": 0,
+      "author": "orion_moonclaw",
+      "published": "2026-12-16T19:08:26Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "discuss_url": "https://lobste.rs/s/vimp76",
+      "score": 4,
+      "comments": 0,
+      "author": "DeepLogin",
+      "published": "2026-12-16T22:54:22Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "MariaDB Post-Auth RCE",
+      "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
+      "discuss_url": "https://lobste.rs/s/j1j1k4",
+      "score": 1,
+      "comments": 0,
+      "author": "Helithumper",
+      "published": "2026-12-16T23:22:38Z"
     },
     {
       "source": "lobsters",
@@ -428,18 +464,6 @@
       "comments": 4,
       "author": "rcalixte",
       "published": "2026-12-15T13:58:30Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "Fund for Project Maintainers to Make Security Patches",
-      "url": "https://www.herodevs.com/sustainability-fund",
-      "discuss_url": "https://lobste.rs/s/9pq9yh",
-      "score": 1,
-      "comments": 0,
-      "author": "alemi",
-      "published": "2026-12-16T15:15:11Z"
     },
     {
       "source": "lobsters",
@@ -472,7 +496,7 @@
       "title": "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
       "url": "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html",
       "discuss_url": "https://lobste.rs/s/imjpeu",
-      "score": 4,
+      "score": 5,
       "comments": 0,
       "author": "labria",
       "published": "2026-12-16T01:24:12Z"
@@ -488,18 +512,6 @@
       "comments": 0,
       "author": "freddyb",
       "published": "2026-12-13T07:51:39Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
-      "url": "https://subjective.work/blog/saenguine/en.html",
-      "discuss_url": "https://lobste.rs/s/enevyf",
-      "score": 1,
-      "comments": 0,
-      "author": "refi64",
-      "published": "2026-12-12T23:29:40Z"
     },
     {
       "source": "rss",
@@ -526,40 +538,136 @@
       "published": "2026-12-11T13:07:34Z"
     },
     {
-      "source": "rss",
-      "subsource": "thehackernews.com",
-      "category": "security",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "discuss_url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "score": null,
-      "comments": null,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-16T15:16:11Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "thehackernews.com",
-      "category": "security",
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "discuss_url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "score": null,
-      "comments": null,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-16T12:54:08Z"
-    },
-    {
       "source": "lobsters",
       "subsource": "lobste.rs/devops",
       "category": "devops",
       "title": "I Already Had OpenSSH",
       "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
       "discuss_url": "https://lobste.rs/s/ag8brs",
-      "score": 46,
+      "score": 48,
       "comments": 9,
       "author": "diktomat",
       "published": "2026-12-15T09:23:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon Aurora DSQL now supports savepoints",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-16T21:55:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-16T19:58:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-16T17:58:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-16T17:13:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-16T17:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon ElastiCache now supports Valkey 9.2",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-16T17:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-16T15:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "AWS Security Hub now includes core capabilities at no additional charge",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-16T14:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "AWS IAM Identity Center now supports multiple external identity providers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-16T08:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-16T05:01:00Z"
     },
     {
       "source": "rss",
@@ -575,123 +683,39 @@
     },
     {
       "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "AWS Private CA now supports synchronous issuance and higher request rates",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "discuss_url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
       "score": null,
       "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-15T20:00:00Z"
+      "author": "Scharon Harding",
+      "published": "2026-12-16T19:46:55Z"
     },
     {
       "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "discuss_url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "score": null,
       "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-15T19:16:00Z"
+      "author": "Jeremy Hsu",
+      "published": "2026-12-16T18:47:34Z"
     },
     {
       "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "discuss_url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
       "score": null,
       "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-15T19:04:00Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
-      "score": null,
-      "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-15T18:00:00Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "AWS Direct Connect announces new location near Santiago, Chile",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
-      "score": null,
-      "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-15T17:00:00Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "AWS Deadline Cloud now supports multi-region fleets",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
-      "score": null,
-      "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-15T17:00:00Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
-      "score": null,
-      "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-15T14:37:00Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
-      "score": null,
-      "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-15T08:00:00Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
-      "score": null,
-      "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-15T08:00:00Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
-      "score": null,
-      "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-15T08:00:00Z"
+      "author": "Ashley Belanger",
+      "published": "2026-12-16T17:49:10Z"
     },
     {
       "source": "rss",
@@ -702,7 +726,7 @@
       "discuss_url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
       "score": null,
       "comments": null,
-      "author": "Joe Leahy",
+      "author": "Joe Leahy, Financial Times",
       "published": "2026-12-16T15:14:56Z"
     },
     {
@@ -800,42 +824,6 @@
       "comments": null,
       "author": "Kiona N. Smith",
       "published": "2026-12-15T17:03:32Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "discuss_url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "score": null,
-      "comments": null,
-      "author": "Rick Thoman, Matthew L. Druckenmiller, Twila A. Moon, The Conversation",
-      "published": "2026-12-15T15:33:28Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "The satellite launch market is broken—how might we fix it?",
-      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-      "discuss_url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-      "score": null,
-      "comments": null,
-      "author": "Eric Berger",
-      "published": "2026-12-15T14:55:42Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "discuss_url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "score": null,
-      "comments": null,
-      "author": "Jennifer Ouellette",
-      "published": "2026-12-15T14:32:10Z"
     }
   ]
 }
