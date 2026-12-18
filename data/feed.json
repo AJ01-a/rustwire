@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:41:46Z",
+  "updated_at": "2026-12-18T12:24:12Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -37,14 +37,14 @@
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
       "discuss_url": "https://news.ycombinator.com/item?id=50938868",
-      "score": 536,
-      "comments": 316,
+      "score": 611,
+      "comments": 360,
       "author": "acossta",
       "published": "2026-12-17T17:05:34Z",
       "bullets": [
-        "Explores technical hypotheses surrounding Anthropic's Claude architectures, including MoE routing, latent representations, and test-time compute scaling dynamics.",
-        "Evaluates model reasoning limits across complex software engineering, benchmarked against SWE-bench, and autonomous multi-step tool-use workflows.",
-        "Assesses safety bounds under Constitutional AI, focusing on mechanistic interpretability, model steering, and mitigation of agentic failure modes."
+        "Explores Anthropic Claude’s architectural paradigms, analyzing synthetic data pipelines, reinforcement learning from AI feedback (RLAIF), and reasoning-scaling hypotheses.",
+        "Evaluates interpretability findings and internal representation structures, questioning how dictionary learning reveals monosemantic feature activation across model scales.",
+        "Debates Claude 3.5 Sonnet’s agentic coding dominance, frontier safety guardrails, and the limits of purely transformer-based autoregressive scaling."
       ]
     },
     {
@@ -54,14 +54,14 @@
       "title": "Advent of Kludge",
       "url": "https://aoeu.us/advent-of-kludge/",
       "discuss_url": "https://lobste.rs/s/exmgsj",
-      "score": 5,
-      "comments": 2,
+      "score": 11,
+      "comments": 4,
       "author": "aoeu",
       "published": "2026-12-17T21:36:31Z",
       "bullets": [
-        "Parodies Advent of Code by embracing intentionally hacky, duct-tape engineering patterns instead of mathematically optimal algorithms.",
-        "Prioritizes brute-force heuristics, shell piping, and unprincipled workarounds that mirror tight-deadline, real-world production triage.",
-        "Serves as an exercise in pragmatism, highlighting how quick kludges often outdeliver over-engineered architectures under severe constraints."
+        "Parodies Advent of Code by prioritizing intentionally hacky, unconventional workarounds over clean, idiomatic architectural design.",
+        "Explores esoteric language quirks, shell script abuse, and runtime edge cases to solve daily algorithmic puzzles.",
+        "Emphasizes pragmatic constraint satisfaction and boundary-pushing over production readiness to test developers' deep semantic understanding."
       ]
     },
     {
@@ -71,14 +71,14 @@
       "title": "Keycloak authentication bypass/account takeover vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "discuss_url": "https://news.ycombinator.com/item?id=50942394",
-      "score": 312,
-      "comments": 88,
+      "score": 394,
+      "comments": 122,
       "author": "mahmoudimus",
       "published": "2026-12-17T20:44:55Z",
       "bullets": [
-        "Severe flaw in Keycloak identity and access management enables remote attackers to bypass authentication and achieve full account takeover.",
-        "Targets enterprise Single Sign-On (SSO) and OIDC deployments, potentially compromising linked downstream services and federated identity controls.",
-        "Administrators should immediately audit Keycloak instances, apply latest upstream security releases, and inspect authentication logs for unauthorized session creation."
+        "CERT-EU disclosed a critical vulnerability in Keycloak enabling unauthenticated attackers to bypass identity controls and achieve full account takeover.",
+        "The flaw severely impacts organizations relying on Keycloak for centralized OAuth 2.0, OpenID Connect, and SAML 2.0 authentication flows.",
+        "Security teams must audit IAM session logs for unauthorized token generation and apply the latest vendor patches across all Keycloak deployments."
       ]
     },
     {
@@ -93,9 +93,9 @@
       "author": "diktomat",
       "published": "2026-12-15T09:23:00Z",
       "bullets": [
-        "I Already Had OpenSSH",
-        "Trending on lobste.rs/devops — 48 points, 9 comments.",
-        "Submitted by diktomat on lobste.rs/devops."
+        "Native OpenSSH capabilities like ProxyJump, dynamic SOCKS tunneling, and multiplexing often eliminate the need for complex VPNs or overlay networks.",
+        "OpenSSH Certificate Authorities deliver scalable, short-lived access management without requiring third-party identity-aware proxies, proprietary daemons, or manual authorized_keys distribution.",
+        "Leveraging existing, battle-tested SSH infrastructure minimizes operational overhead and external vendor lock-in compared to adopting dedicated zero-trust remote access platforms."
       ]
     },
     {
@@ -110,9 +110,9 @@
       "author": "Scharon Harding",
       "published": "2026-12-17T21:45:45Z",
       "bullets": [
-        "OpenAI halted plans to launch a dedicated smart speaker this year, pausing its first major consumer AI hardware debut.",
-        "Leadership is re-evaluating the device to target B2B and enterprise workflows instead of competing directly with consumer smart speakers.",
-        "The shift highlights monetization hurdles for standalone generative AI hardware against entrenched incumbents like Amazon Alexa and Google Assistant."
+        "OpenAI canceled launch plans for its first-party smart speaker this year, pivoting focus toward enterprise applications and B2B workflow integration.",
+        "The delay underscores poor economics in consumer voice hardware, redirecting capital to high-margin API delivery and core model R&D.",
+        "Broader hardware initiatives, including collaborations with Jony Ive, face lengthened timelines as OpenAI reevaluates clear business utility."
       ]
     }
   ],
@@ -124,8 +124,8 @@
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
       "discuss_url": "https://news.ycombinator.com/item?id=50938868",
-      "score": 536,
-      "comments": 316,
+      "score": 611,
+      "comments": 360,
       "author": "acossta",
       "published": "2026-12-17T17:05:34Z"
     },
@@ -136,8 +136,8 @@
       "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
       "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "discuss_url": "https://news.ycombinator.com/item?id=50938539",
-      "score": 420,
-      "comments": 187,
+      "score": 441,
+      "comments": 192,
       "author": "attels33",
       "published": "2026-12-17T16:45:43Z"
     },
@@ -148,8 +148,8 @@
       "title": "I don't want your Claude output",
       "url": "https://news.ycombinator.com/item?id=50927814",
       "discuss_url": "https://news.ycombinator.com/item?id=50927814",
-      "score": 1814,
-      "comments": 803,
+      "score": 1844,
+      "comments": 817,
       "author": "pupppet",
       "published": "2026-12-16T23:28:40Z"
     },
@@ -160,8 +160,8 @@
       "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
       "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
       "discuss_url": "https://news.ycombinator.com/item?id=50930674",
-      "score": 317,
-      "comments": 337,
+      "score": 323,
+      "comments": 348,
       "author": "sega_sai",
       "published": "2026-12-17T04:20:49Z"
     },
@@ -172,7 +172,7 @@
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "discuss_url": "https://news.ycombinator.com/item?id=50921547",
-      "score": 738,
+      "score": 741,
       "comments": 340,
       "author": "acossta",
       "published": "2026-12-16T16:03:28Z"
@@ -184,8 +184,8 @@
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "discuss_url": "https://news.ycombinator.com/item?id=50925298",
-      "score": 358,
-      "comments": 141,
+      "score": 359,
+      "comments": 142,
       "author": "acossta",
       "published": "2026-12-16T20:07:25Z"
     },
@@ -196,22 +196,10 @@
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
       "discuss_url": "https://news.ycombinator.com/item?id=50920909",
-      "score": 597,
-      "comments": 154,
+      "score": 600,
+      "comments": 156,
       "author": "alfanick",
       "published": "2026-12-16T15:19:06Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "discuss_url": "https://news.ycombinator.com/item?id=50917761",
-      "score": 576,
-      "comments": 348,
-      "author": "mbekhit",
-      "published": "2026-12-16T11:02:32Z"
     },
     {
       "source": "hackernews",
@@ -220,7 +208,7 @@
       "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
       "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "discuss_url": "https://news.ycombinator.com/item?id=50922254",
-      "score": 234,
+      "score": 236,
       "comments": 99,
       "author": "danvdb",
       "published": "2026-12-16T16:53:55Z"
@@ -241,25 +229,37 @@
       "source": "lobsters",
       "subsource": "lobste.rs/ai",
       "category": "ai",
-      "title": "A Language For Nobody",
-      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-      "discuss_url": "https://lobste.rs/s/byrvks",
-      "score": 76,
-      "comments": 19,
-      "author": "arcatan",
-      "published": "2026-12-14T06:21:04Z"
+      "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+      "url": "https://www.namtao.com/it-s-not-wasted-data",
+      "discuss_url": "https://lobste.rs/s/wpcr2x",
+      "score": 5,
+      "comments": 0,
+      "author": "florianhartung",
+      "published": "2026-12-15T22:02:29Z"
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/ai",
       "category": "ai",
-      "title": "horb of the mivvel",
-      "url": "https://dn42.burble.com/additional/horb/",
-      "discuss_url": "https://lobste.rs/s/bbxemn",
-      "score": 55,
-      "comments": 7,
-      "author": "henkjan",
-      "published": "2026-12-14T09:48:46Z"
+      "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+      "url": "https://modus-lisp.github.io/",
+      "discuss_url": "https://lobste.rs/s/nzfy9w",
+      "score": 1,
+      "comments": 1,
+      "author": "r31r06",
+      "published": "2026-12-15T22:52:29Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "huggingface.co",
+      "category": "ai",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "discuss_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published": "2026-12-18T05:00:13Z"
     },
     {
       "source": "lobsters",
@@ -268,8 +268,8 @@
       "title": "Advent of Kludge",
       "url": "https://aoeu.us/advent-of-kludge/",
       "discuss_url": "https://lobste.rs/s/exmgsj",
-      "score": 5,
-      "comments": 2,
+      "score": 11,
+      "comments": 4,
       "author": "aoeu",
       "published": "2026-12-17T21:36:31Z"
     },
@@ -280,8 +280,8 @@
       "title": "Mojo v1.3.0",
       "url": "https://mojolang.org/releases/v1.3.0/",
       "discuss_url": "https://lobste.rs/s/kzymf0",
-      "score": 5,
-      "comments": 1,
+      "score": 6,
+      "comments": 2,
       "author": "melodyogonna",
       "published": "2026-12-17T19:00:41Z"
     },
@@ -292,7 +292,7 @@
       "title": "Termina: a lightweight Warp-style terminal",
       "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
       "discuss_url": "https://lobste.rs/s/nn74rz",
-      "score": 10,
+      "score": 11,
       "comments": 4,
       "author": "avi_e",
       "published": "2026-12-16T20:35:15Z"
@@ -305,7 +305,7 @@
       "url": "https://www.youtube.com/watch?v=rsmju4w0nPw",
       "discuss_url": "https://lobste.rs/s/mlz7yc",
       "score": 5,
-      "comments": 8,
+      "comments": 9,
       "author": "rrampage",
       "published": "2026-12-16T17:44:30Z"
     },
@@ -373,6 +373,18 @@
       "source": "rss",
       "subsource": "stackoverflow.blog",
       "category": "engineering",
+      "title": "Harnessing the cache to make your favorite AI faster",
+      "url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
+      "discuss_url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
+      "score": null,
+      "comments": null,
+      "author": "Phoebe Sajor",
+      "published": "2026-12-18T08:40:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "stackoverflow.blog",
+      "category": "engineering",
       "title": "Data is a civil liberties issue",
       "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
       "discuss_url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
@@ -394,26 +406,14 @@
       "published": "2026-12-14T16:04:08Z"
     },
     {
-      "source": "rss",
-      "subsource": "stackoverflow.blog",
-      "category": "engineering",
-      "title": "Dispatches from O'Reilly: The interfaces are arriving",
-      "url": "https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/",
-      "discuss_url": "https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/",
-      "score": null,
-      "comments": null,
-      "author": "Tommy Tran",
-      "published": "2026-12-11T16:26:38Z"
-    },
-    {
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "security",
       "title": "Keycloak authentication bypass/account takeover vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "discuss_url": "https://news.ycombinator.com/item?id=50942394",
-      "score": 312,
-      "comments": 88,
+      "score": 394,
+      "comments": 122,
       "author": "mahmoudimus",
       "published": "2026-12-17T20:44:55Z"
     },
@@ -424,8 +424,8 @@
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
       "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
       "discuss_url": "https://news.ycombinator.com/item?id=50936130",
-      "score": 230,
-      "comments": 94,
+      "score": 247,
+      "comments": 108,
       "author": "petecooper",
       "published": "2026-12-17T14:22:02Z"
     },
@@ -436,10 +436,34 @@
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
       "discuss_url": "https://news.ycombinator.com/item?id=50923985",
-      "score": 424,
+      "score": 425,
       "comments": 104,
       "author": "wondersky",
       "published": "2026-12-16T18:45:47Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "discuss_url": "https://lobste.rs/s/oqgcfc",
+      "score": 2,
+      "comments": 0,
+      "author": "jaguar",
+      "published": "2026-12-18T10:58:13Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "macOS securityd hands the System keychain master key to any process",
+      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "discuss_url": "https://lobste.rs/s/qfliod",
+      "score": 22,
+      "comments": 2,
+      "author": "videah",
+      "published": "2026-12-17T22:02:08Z"
     },
     {
       "source": "lobsters",
@@ -449,7 +473,7 @@
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
       "discuss_url": "https://lobste.rs/s/vimp76",
       "score": 48,
-      "comments": 20,
+      "comments": 24,
       "author": "DeepLogin",
       "published": "2026-12-16T22:54:22Z"
     },
@@ -460,7 +484,7 @@
       "title": "Own Your Phone initiative",
       "url": "https://www.ownyourphone.org/",
       "discuss_url": "https://lobste.rs/s/m1joiz",
-      "score": 115,
+      "score": 119,
       "comments": 10,
       "author": "orion_moonclaw",
       "published": "2026-12-16T19:08:26Z"
@@ -472,22 +496,10 @@
       "title": "Technical analysis of the November 2026 security incident",
       "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
       "discuss_url": "https://lobste.rs/s/ww4um6",
-      "score": 12,
+      "score": 14,
       "comments": 0,
       "author": "whymarrh",
       "published": "2026-12-17T17:29:52Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "macOS securityd hands the System keychain master key to any process",
-      "url": "https://seriot.ch/security/macos_securityd_system.html",
-      "discuss_url": "https://lobste.rs/s/qfliod",
-      "score": 4,
-      "comments": 0,
-      "author": "videah",
-      "published": "2026-12-17T22:02:08Z"
     },
     {
       "source": "lobsters",
@@ -505,37 +517,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "Engineering for Continuity in RPKI Certification",
-      "url": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/",
-      "discuss_url": "https://lobste.rs/s/lvriaw",
+      "title": "ObfusCache: Fast and Secure LLC Caches via Spatial Windows",
+      "url": "https://gruss.cc/files/obfuscache.pdf",
+      "discuss_url": "https://lobste.rs/s/5sd25a",
       "score": 1,
-      "comments": 1,
+      "comments": 0,
       "author": "fanf",
-      "published": "2026-12-17T20:54:21Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "Oracle24Shell",
-      "url": "https://oracle24shell.com/",
-      "discuss_url": "https://lobste.rs/s/fqsjuw",
-      "score": 2,
-      "comments": 2,
-      "author": "franta",
-      "published": "2026-12-17T10:21:53Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "MariaDB Post-Auth RCE",
-      "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
-      "discuss_url": "https://lobste.rs/s/j1j1k4",
-      "score": 6,
-      "comments": 1,
-      "author": "Helithumper",
-      "published": "2026-12-16T23:22:38Z"
+      "published": "2026-12-18T08:01:08Z"
     },
     {
       "source": "lobsters",
@@ -548,6 +536,18 @@
       "comments": 4,
       "author": "rcalixte",
       "published": "2026-12-15T13:58:30Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "MariaDB Post-Auth RCE",
+      "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
+      "discuss_url": "https://lobste.rs/s/j1j1k4",
+      "score": 6,
+      "comments": 1,
+      "author": "Helithumper",
+      "published": "2026-12-16T23:22:38Z"
     },
     {
       "source": "lobsters",
