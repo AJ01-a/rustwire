@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:51:26Z",
+  "updated_at": "2026-12-19T21:04:06Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -34,17 +34,17 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "discuss_url": "https://news.ycombinator.com/item?id=50965083",
-      "score": 519,
-      "comments": 189,
-      "author": "fauigerzigerk",
-      "published": "2026-12-19T14:06:24Z",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "discuss_url": "https://news.ycombinator.com/item?id=50966598",
+      "score": 1283,
+      "comments": 348,
+      "author": "grej",
+      "published": "2026-12-19T16:14:51Z",
       "bullets": [
-        "Anthropic faces growing community pushback over regulatory lobbying and safety policies perceived as undermining open-weights AI and academic model access.",
-        "Critics argue frontier lab safety restrictions and centralized compliance regimes risk gatekeeping independent AI reproducibility and scientific peer review.",
-        "The controversy underscores escalating tension between commercial AI safety guardrails, such as CBRN mitigations, and unrestricted open-source research methodologies."
+        "Modified MIT terms specifically restrict Anthropic's Claude, turning standard permissive code into non-OSI-compliant, source-available software.",
+        "Emerges from developer backlash against aggressive ClaudeBot scraping and unauthorized ingestion of open-source repositories for frontier LLM training.",
+        "Underscores a growing movement toward anti-AI software licensing, though legal enforceability against model training and fair use remains untested."
       ]
     },
     {
@@ -54,14 +54,14 @@
       "title": "Semantic Versioning is Dead",
       "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
       "discuss_url": "https://lobste.rs/s/rzpbu5",
-      "score": 1,
-      "comments": 2,
+      "score": 7,
+      "comments": 8,
       "author": "andreynering",
       "published": "2026-12-19T15:55:05Z",
       "bullets": [
-        "Hyrum's Law undermines SemVer guarantees: observable internal changes inevitably break downstream consumers regardless of major, minor, or patch designations.",
-        "Continuous delivery and CalVer increasingly replace SemVer for platforms where rapid, trunk-based releases make manual semantic tracking obsolete.",
-        "Automated API contract testing and continuous integration guard against regressions far more reliably than trusting author-assigned version numbers."
+        "Hyrum's Law fundamentally undermines SemVer, as undocumented internal behaviors inevitably become breaking dependencies for downstream consumers.",
+        "Teams increasingly shift toward Calendar Versioning (CalVer) or continuous deployment tracking via automated compatibility tests instead of semantic bumps.",
+        "Package ecosystems like Cargo, npm, and Go modules still suffer transitive breakages due to inconsistent human adherence to versioning contracts."
       ]
     },
     {
@@ -71,14 +71,14 @@
       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "discuss_url": "https://news.ycombinator.com/item?id=50957204",
-      "score": 331,
+      "score": 348,
       "comments": 127,
       "author": "MadrasThorn",
       "published": "2026-12-18T20:56:56Z",
       "bullets": [
-        "Compromised GitHub maintainer accounts allowed threat actors to access or target Redis release signing infrastructure and cryptographic keys.",
-        "Downstream DevOps and security teams should verify release artifact hashes and prepare to rotate trusted Redis verification keys.",
-        "The breach exposes critical supply-chain risks, emphasizing the necessity of isolated code-signing pipelines, hardware MFA, and strict access controls."
+        "Attackers leveraged compromised Redis GitHub accounts to gain unauthorized access directly targeting the organization's package and binary signing keys.",
+        "Compromise of release signing infrastructure creates severe supply-chain risks, potentially enabling attackers to sign and distribute malicious Redis builds.",
+        "Security teams should verify downstream artifact hashes, watch for key revocation notices, and mandate FIDO2/WebAuthn for repository maintainers."
       ]
     },
     {
@@ -93,9 +93,9 @@
       "author": "aws@amazon.com",
       "published": "2026-12-18T22:43:00Z",
       "bullets": [
-        "AFT 1.25.0 automates VPC creation during account vending, configuring custom CIDR ranges, availability zones, and subnets out of the box.",
-        "Enhances supply-chain security with opt-in Terraform dependency lock file enforcement and CLI verification via SHA256 or SHA512 checksums.",
-        "Expands deployment to the AWS European Sovereign Cloud and supports vending directly into controls-only organizational units."
+        "AFT 1.25.0 automates default VPC provisioning during account vending, enabling custom CIDRs, subnets, and Availability Zone configurations.",
+        "New opt-in supply-chain controls verify Terraform CLI binaries via SHA256/SHA512 checksums and enforce Terraform dependency lock files across builds.",
+        "Supports account vending directly into controls-only OUs and expands AFT availability to the AWS European Sovereign Cloud."
       ]
     },
     {
@@ -110,9 +110,9 @@
       "author": "Dylan Baddour, Inside Climate News",
       "published": "2026-12-19T12:15:32Z",
       "bullets": [
-        "Ars Technica reports the Trump administration aims to finalize relaxed EPA methane emission standards for oil and gas infrastructure.",
-        "The policy curbs mandatory leak detection and repair schedules, easing hardware upgrade requirements for pneumatic controllers and wellhead compressors.",
-        "Shifting compliance rules directly affect enterprise demand for continuous emissions telemetry, optical gas imaging, and satellite-based methane monitoring platforms."
+        "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+        "Trump aims to cement lax methane rules for oil and gas",
+        "Submitted by Dylan Baddour, Inside Climate News on arstechnica.com."
       ]
     }
   ],
@@ -121,13 +121,37 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "discuss_url": "https://news.ycombinator.com/item?id=50966598",
+      "score": 1283,
+      "comments": 348,
+      "author": "grej",
+      "published": "2026-12-19T16:14:51Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "discuss_url": "https://news.ycombinator.com/item?id=50965083",
-      "score": 519,
-      "comments": 189,
+      "score": 1481,
+      "comments": 579,
       "author": "fauigerzigerk",
       "published": "2026-12-19T14:06:24Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "discuss_url": "https://news.ycombinator.com/item?id=50964854",
+      "score": 308,
+      "comments": 199,
+      "author": "pseudolus",
+      "published": "2026-12-19T13:39:22Z"
     },
     {
       "source": "hackernews",
@@ -136,8 +160,8 @@
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "discuss_url": "https://news.ycombinator.com/item?id=50958822",
-      "score": 535,
-      "comments": 139,
+      "score": 550,
+      "comments": 145,
       "author": "modulovalue",
       "published": "2026-12-18T23:17:24Z"
     },
@@ -148,8 +172,8 @@
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "discuss_url": "https://news.ycombinator.com/item?id=50953587",
-      "score": 775,
-      "comments": 629,
+      "score": 802,
+      "comments": 652,
       "author": "_hmj",
       "published": "2026-12-18T16:33:12Z"
     },
@@ -160,8 +184,8 @@
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "discuss_url": "https://news.ycombinator.com/item?id=50953345",
-      "score": 753,
-      "comments": 414,
+      "score": 789,
+      "comments": 435,
       "author": "guybedo",
       "published": "2026-12-18T16:15:01Z"
     },
@@ -172,7 +196,7 @@
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "discuss_url": "https://news.ycombinator.com/item?id=50953208",
-      "score": 462,
+      "score": 468,
       "comments": 204,
       "author": "ilkkao",
       "published": "2026-12-18T16:04:39Z"
@@ -184,46 +208,10 @@
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "url": "https://github.com/web-casa/divemakeup",
       "discuss_url": "https://news.ycombinator.com/item?id=50947359",
-      "score": 292,
-      "comments": 123,
+      "score": 293,
+      "comments": 124,
       "author": "bigwhite",
       "published": "2026-12-18T05:30:04Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "discuss_url": "https://news.ycombinator.com/item?id=50938868",
-      "score": 671,
-      "comments": 405,
-      "author": "acossta",
-      "published": "2026-12-17T17:05:34Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "discuss_url": "https://news.ycombinator.com/item?id=50938539",
-      "score": 459,
-      "comments": 199,
-      "author": "attels33",
-      "published": "2026-12-17T16:45:43Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "La Faute à L'Algo",
-      "url": "https://vimeo.com/showcase/10072326",
-      "discuss_url": "https://lobste.rs/s/ch8s9i",
-      "score": 1,
-      "comments": 0,
-      "author": "LucidLynx",
-      "published": "2026-12-19T16:34:31Z"
     },
     {
       "source": "lobsters",
@@ -236,6 +224,18 @@
       "comments": 2,
       "author": "FedericoSchonborn",
       "published": "2026-12-19T02:15:37Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/ai",
+      "category": "ai",
+      "title": "La Faute à L'Algo",
+      "url": "https://vimeo.com/showcase/10072326",
+      "discuss_url": "https://lobste.rs/s/ch8s9i",
+      "score": 1,
+      "comments": 0,
+      "author": "LucidLynx",
+      "published": "2026-12-19T16:34:31Z"
     },
     {
       "source": "lobsters",
@@ -268,8 +268,8 @@
       "title": "Semantic Versioning is Dead",
       "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
       "discuss_url": "https://lobste.rs/s/rzpbu5",
-      "score": 1,
-      "comments": 2,
+      "score": 7,
+      "comments": 8,
       "author": "andreynering",
       "published": "2026-12-19T15:55:05Z"
     },
@@ -328,7 +328,7 @@
       "title": "Execution in the Kingdom of Agents - Bryan Cantrill",
       "url": "https://www.youtube.com/watch?v=rsmju4w0nPw",
       "discuss_url": "https://lobste.rs/s/mlz7yc",
-      "score": 4,
+      "score": 5,
       "comments": 9,
       "author": "rrampage",
       "published": "2026-12-16T17:44:30Z"
@@ -412,7 +412,7 @@
       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "discuss_url": "https://news.ycombinator.com/item?id=50957204",
-      "score": 331,
+      "score": 348,
       "comments": 127,
       "author": "MadrasThorn",
       "published": "2026-12-18T20:56:56Z"
@@ -424,22 +424,10 @@
       "title": "XMPP Channel Binding",
       "url": "https://blog.prosody.im/channel-binding/",
       "discuss_url": "https://lobste.rs/s/vvvp9q",
-      "score": 8,
+      "score": 15,
       "comments": 2,
       "author": "raven",
       "published": "2026-12-19T10:50:04Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "security",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "discuss_url": "https://news.ycombinator.com/item?id=50942394",
-      "score": 473,
-      "comments": 150,
-      "author": "mahmoudimus",
-      "published": "2026-12-17T20:44:55Z"
     },
     {
       "source": "lobsters",
@@ -448,7 +436,7 @@
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
       "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
       "discuss_url": "https://lobste.rs/s/iz3or3",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "author": "fanf",
       "published": "2026-12-19T11:09:47Z"
@@ -460,7 +448,7 @@
       "title": "OpenWrt: Changes to the Security Support Policy",
       "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
       "discuss_url": "https://lobste.rs/s/okzh0p",
-      "score": 9,
+      "score": 11,
       "comments": 0,
       "author": "ahobson",
       "published": "2026-12-19T02:05:49Z"
@@ -548,6 +536,18 @@
       "comments": 2,
       "author": "franta",
       "published": "2026-12-17T10:21:53Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "MariaDB Post-Auth RCE",
+      "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
+      "discuss_url": "https://lobste.rs/s/j1j1k4",
+      "score": 6,
+      "comments": 1,
+      "author": "Helithumper",
+      "published": "2026-12-16T23:22:38Z"
     },
     {
       "source": "rss",
@@ -661,18 +661,6 @@
       "source": "rss",
       "subsource": "aws.amazon.com",
       "category": "devops",
-      "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-      "score": null,
-      "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
       "title": "Amazon VPC IPAM policies now support Network Load Balancers",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
       "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
@@ -688,6 +676,18 @@
       "title": "AWS Interconnect - last mile launches partner discovery service",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
       "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
       "score": null,
       "comments": null,
       "author": "aws@amazon.com",
