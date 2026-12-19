@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:40:35Z",
+  "updated_at": "2026-12-19T11:49:30Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -37,14 +37,14 @@
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "discuss_url": "https://news.ycombinator.com/item?id=50958822",
-      "score": 363,
-      "comments": 88,
+      "score": 484,
+      "comments": 119,
       "author": "modulovalue",
       "published": "2026-12-18T23:17:24Z",
       "bullets": [
-        "Three bugs in Anthropic's verified Rattle parser",
-        "Trending on news.ycombinator.com — 363 points, 88 comments.",
-        "Submitted by modulovalue on news.ycombinator.com."
+        "Formal verification in Anthropic's Rattle parser proves specs correct, but bugs persist across specification mismatches and unverified edge cases.",
+        "Vulnerabilities in structured output parsers can compromise LLM prompt boundaries, tool-use validation, and system safety guardrails.",
+        "AI safety scaffolding requires pairing formal verification with rigorous differential fuzzing, as mathematical proofs cannot catch flawed specifications."
       ]
     },
     {
@@ -54,14 +54,14 @@
       "title": "What are you doing this weekend?",
       "url": "https://lobste.rs/s/rdx7ps",
       "discuss_url": "https://lobste.rs/s/rdx7ps",
-      "score": 17,
-      "comments": 26,
+      "score": 19,
+      "comments": 29,
       "author": "caius",
       "published": "2026-12-18T13:14:33Z",
       "bullets": [
-        "Community threads highlight engineers testing emerging languages like Rust or Zig and hacking on personal tooling or self-hosted stacks.",
-        "Weekend sprints frequently focus on unblocking open-source issues, exploring niche compilers, or building lightweight proof-of-concept architectures.",
-        "Lobsters contributors emphasize deliberate technical downtime and unplugging alongside active hacking to prevent long-term developer burnout."
+        "Lobsters thread tracking developer weekend projects, focusing on systems programming in Rust, Zig, compiler design, and experimental tooling.",
+        "Discussions center on homelab orchestration, self-hosted infrastructure, and collaborative code reviews for early-stage open-source utilities.",
+        "Community members emphasize technical work-life balance, balancing hobbyist development against deliberate downtime to counter software engineering burnout."
       ]
     },
     {
@@ -71,31 +71,31 @@
       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "discuss_url": "https://news.ycombinator.com/item?id=50957204",
-      "score": 214,
-      "comments": 82,
+      "score": 287,
+      "comments": 115,
       "author": "MadrasThorn",
       "published": "2026-12-18T20:56:56Z",
       "bullets": [
-        "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-        "Trending on news.ycombinator.com — 214 points, 82 comments.",
-        "Submitted by MadrasThorn on news.ycombinator.com."
+        "Compromised GitHub accounts enabled unauthorized access to Redis repository infrastructure, exposing critical software release signing keys.",
+        "The breach introduces supply chain risks, requiring verification of official binary hashes and immediate revocation of affected signing certificates.",
+        "Organizations must enforce hardware-backed MFA on source control and isolate signing keys within HSMs away from developer account access."
       ]
     },
     {
-      "source": "lobsters",
-      "subsource": "lobste.rs/devops",
+      "source": "rss",
+      "subsource": "aws.amazon.com",
       "category": "devops",
-      "title": "I Already Had OpenSSH",
-      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
-      "discuss_url": "https://lobste.rs/s/ag8brs",
-      "score": 48,
-      "comments": 9,
-      "author": "diktomat",
-      "published": "2026-12-15T09:23:00Z",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-18T22:43:00Z",
       "bullets": [
-        "I Already Had OpenSSH",
-        "Trending on lobste.rs/devops — 48 points, 9 comments.",
-        "Submitted by diktomat on lobste.rs/devops."
+        "AFT 1.25.0 automates VPC provisioning across configurable CIDRs and subnets, and supports vending accounts into controls-only OUs.",
+        "Opt-in supply-chain controls verify Terraform CLI binaries against SHA256/SHA512 checksums and enforce dependency lock files across pipeline builds.",
+        "The release expands Account Factory for Terraform support to the AWS European Sovereign Cloud."
       ]
     },
     {
@@ -110,9 +110,9 @@
       "author": "Jacek Krywko",
       "published": "2026-12-18T23:23:02Z",
       "bullets": [
-        "During recycling, the carbon dioxide gets captured into a mineral.",
-        "Chemists turn carbon dioxide from the air into recyclable plastic",
-        "Submitted by Jacek Krywko on arstechnica.com."
+        "Researchers synthesized recyclable polymers directly from captured atmospheric CO2, bypassing traditional petrochemical feedstocks.",
+        "Closed-loop recycling chemically traps degraded CO2 into stable solid carbonate minerals, preventing atmospheric re-emission at end-of-life.",
+        "The process combines direct-air capture utilization with permanent carbon mineralization, advancing carbon-negative materials for industrial manufacturing."
       ]
     }
   ],
@@ -124,8 +124,8 @@
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "discuss_url": "https://news.ycombinator.com/item?id=50958822",
-      "score": 363,
-      "comments": 88,
+      "score": 484,
+      "comments": 119,
       "author": "modulovalue",
       "published": "2026-12-18T23:17:24Z"
     },
@@ -136,8 +136,8 @@
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "discuss_url": "https://news.ycombinator.com/item?id=50953587",
-      "score": 639,
-      "comments": 529,
+      "score": 721,
+      "comments": 585,
       "author": "_hmj",
       "published": "2026-12-18T16:33:12Z"
     },
@@ -148,8 +148,8 @@
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "discuss_url": "https://news.ycombinator.com/item?id=50953345",
-      "score": 605,
-      "comments": 369,
+      "score": 687,
+      "comments": 397,
       "author": "guybedo",
       "published": "2026-12-18T16:15:01Z"
     },
@@ -160,8 +160,8 @@
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "discuss_url": "https://news.ycombinator.com/item?id=50953208",
-      "score": 417,
-      "comments": 190,
+      "score": 443,
+      "comments": 201,
       "author": "ilkkao",
       "published": "2026-12-18T16:04:39Z"
     },
@@ -172,22 +172,10 @@
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "url": "https://github.com/web-casa/divemakeup",
       "discuss_url": "https://news.ycombinator.com/item?id=50947359",
-      "score": 279,
+      "score": 289,
       "comments": 122,
       "author": "bigwhite",
       "published": "2026-12-18T05:30:04Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "discuss_url": "https://lobste.rs/s/l5k7yc",
-      "score": 4,
-      "comments": 1,
-      "author": "martinald",
-      "published": "2026-12-19T02:07:26Z"
     },
     {
       "source": "hackernews",
@@ -196,8 +184,8 @@
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
       "discuss_url": "https://news.ycombinator.com/item?id=50938868",
-      "score": 665,
-      "comments": 403,
+      "score": 670,
+      "comments": 404,
       "author": "acossta",
       "published": "2026-12-17T17:05:34Z"
     },
@@ -208,7 +196,7 @@
       "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
       "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "discuss_url": "https://news.ycombinator.com/item?id=50938539",
-      "score": 456,
+      "score": 458,
       "comments": 199,
       "author": "attels33",
       "published": "2026-12-17T16:45:43Z"
@@ -217,25 +205,25 @@
       "source": "lobsters",
       "subsource": "lobste.rs/ai",
       "category": "ai",
-      "title": "What Was AlphaFold?",
-      "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
-      "discuss_url": "https://lobste.rs/s/rwmfbm",
-      "score": 2,
-      "comments": 0,
-      "author": "FedericoSchonborn",
-      "published": "2026-12-19T02:15:37Z"
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "discuss_url": "https://lobste.rs/s/l5k7yc",
+      "score": 6,
+      "comments": 3,
+      "author": "martinald",
+      "published": "2026-12-19T02:07:26Z"
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/ai",
       "category": "ai",
-      "title": "A Cascaded Approach to Duplex Problems",
-      "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
-      "discuss_url": "https://lobste.rs/s/lyxdyo",
-      "score": 1,
-      "comments": 0,
-      "author": "1ntEgr8",
-      "published": "2026-12-18T23:29:52Z"
+      "title": "What Was AlphaFold?",
+      "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+      "discuss_url": "https://lobste.rs/s/rwmfbm",
+      "score": 3,
+      "comments": 2,
+      "author": "FedericoSchonborn",
+      "published": "2026-12-19T02:15:37Z"
     },
     {
       "source": "lobsters",
@@ -248,6 +236,18 @@
       "comments": 5,
       "author": "nk_kolja",
       "published": "2026-12-16T12:11:31Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/ai",
+      "category": "ai",
+      "title": "A Cascaded Approach to Duplex Problems",
+      "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+      "discuss_url": "https://lobste.rs/s/lyxdyo",
+      "score": 1,
+      "comments": 0,
+      "author": "1ntEgr8",
+      "published": "2026-12-18T23:29:52Z"
     },
     {
       "source": "lobsters",
@@ -268,8 +268,8 @@
       "title": "What are you doing this weekend?",
       "url": "https://lobste.rs/s/rdx7ps",
       "discuss_url": "https://lobste.rs/s/rdx7ps",
-      "score": 17,
-      "comments": 26,
+      "score": 19,
+      "comments": 29,
       "author": "caius",
       "published": "2026-12-18T13:14:33Z"
     },
@@ -281,7 +281,7 @@
       "url": "https://aoeu.us/advent-of-kludge/",
       "discuss_url": "https://lobste.rs/s/exmgsj",
       "score": 12,
-      "comments": 4,
+      "comments": 7,
       "author": "aoeu",
       "published": "2026-12-17T21:36:31Z"
     },
@@ -412,10 +412,22 @@
       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "discuss_url": "https://news.ycombinator.com/item?id=50957204",
-      "score": 214,
-      "comments": 82,
+      "score": 287,
+      "comments": 115,
       "author": "MadrasThorn",
       "published": "2026-12-18T20:56:56Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "XMPP Channel Binding",
+      "url": "https://blog.prosody.im/channel-binding/",
+      "discuss_url": "https://lobste.rs/s/vvvp9q",
+      "score": 2,
+      "comments": 1,
+      "author": "raven",
+      "published": "2026-12-19T10:50:04Z"
     },
     {
       "source": "hackernews",
@@ -425,7 +437,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "discuss_url": "https://news.ycombinator.com/item?id=50942394",
       "score": 471,
-      "comments": 148,
+      "comments": 149,
       "author": "mahmoudimus",
       "published": "2026-12-17T20:44:55Z"
     },
@@ -437,9 +449,21 @@
       "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
       "discuss_url": "https://news.ycombinator.com/item?id=50936130",
       "score": 256,
-      "comments": 114,
+      "comments": 115,
       "author": "petecooper",
       "published": "2026-12-17T14:22:02Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "discuss_url": "https://lobste.rs/s/iz3or3",
+      "score": 1,
+      "comments": 0,
+      "author": "fanf",
+      "published": "2026-12-19T11:09:47Z"
     },
     {
       "source": "lobsters",
@@ -448,7 +472,7 @@
       "title": "OpenWrt: Changes to the Security Support Policy",
       "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
       "discuss_url": "https://lobste.rs/s/okzh0p",
-      "score": 3,
+      "score": 6,
       "comments": 0,
       "author": "ahobson",
       "published": "2026-12-19T02:05:49Z"
@@ -496,22 +520,10 @@
       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
       "url": "https://arxiv.org/abs/2612.26424",
       "discuss_url": "https://lobste.rs/s/oqgcfc",
-      "score": 5,
+      "score": 6,
       "comments": 0,
       "author": "jaguar",
       "published": "2026-12-18T10:58:13Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "Technical analysis of the November 2026 security incident",
-      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-      "discuss_url": "https://lobste.rs/s/ww4um6",
-      "score": 16,
-      "comments": 0,
-      "author": "whymarrh",
-      "published": "2026-12-17T17:29:52Z"
     },
     {
       "source": "lobsters",
@@ -529,37 +541,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "Oracle24Shell",
-      "url": "https://oracle24shell.com/",
-      "discuss_url": "https://lobste.rs/s/fqsjuw",
-      "score": 5,
-      "comments": 2,
-      "author": "franta",
-      "published": "2026-12-17T10:21:53Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "PSA: Upcoming changes to default text format in Qt",
-      "url": "https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt",
-      "discuss_url": "https://lobste.rs/s/esouei",
-      "score": 21,
-      "comments": 4,
-      "author": "rcalixte",
-      "published": "2026-12-15T13:58:30Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/devops",
-      "category": "devops",
-      "title": "I Already Had OpenSSH",
-      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
-      "discuss_url": "https://lobste.rs/s/ag8brs",
-      "score": 48,
-      "comments": 9,
-      "author": "diktomat",
-      "published": "2026-12-15T09:23:00Z"
+      "title": "Technical analysis of the November 2026 security incident",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "discuss_url": "https://lobste.rs/s/ww4um6",
+      "score": 16,
+      "comments": 0,
+      "author": "whymarrh",
+      "published": "2026-12-17T17:29:52Z"
     },
     {
       "source": "rss",
@@ -673,9 +661,9 @@
       "source": "rss",
       "subsource": "aws.amazon.com",
       "category": "devops",
-      "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
       "score": null,
       "comments": null,
       "author": "aws@amazon.com",
@@ -685,9 +673,21 @@
       "source": "rss",
       "subsource": "aws.amazon.com",
       "category": "devops",
-      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+      "title": "AWS Interconnect - last mile launches partner discovery service",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-18T08:00:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
       "score": null,
       "comments": null,
       "author": "aws@amazon.com",
