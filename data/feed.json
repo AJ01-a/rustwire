@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:04:06Z",
+  "updated_at": "2026-12-20T04:18:31Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -34,17 +34,17 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "discuss_url": "https://news.ycombinator.com/item?id=50966598",
-      "score": 1283,
-      "comments": 348,
-      "author": "grej",
-      "published": "2026-12-19T16:14:51Z",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "discuss_url": "https://news.ycombinator.com/item?id=50971112",
+      "score": 552,
+      "comments": 258,
+      "author": "lukasschwab",
+      "published": "2026-12-19T22:47:07Z",
       "bullets": [
-        "Modified MIT terms specifically restrict Anthropic's Claude, turning standard permissive code into non-OSI-compliant, source-available software.",
-        "Emerges from developer backlash against aggressive ClaudeBot scraping and unauthorized ingestion of open-source repositories for frontier LLM training.",
-        "Underscores a growing movement toward anti-AI software licensing, though legal enforceability against model training and fair use remains untested."
+        "Enable Anthropic prompt caching to cut input token costs by up to 90% on repetitive system prompts and long context windows.",
+        "Leverage the Anthropic Message Batches API for asynchronous workloads, securing an immediate 50% discount on Claude 3.5 Sonnet inference.",
+        "Deploy dynamic routers like LiteLLM to offload non-complex queries to cheaper alternatives like DeepSeek-V3, Qwen 2.5, or Llama 3.3."
       ]
     },
     {
@@ -54,31 +54,31 @@
       "title": "Semantic Versioning is Dead",
       "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
       "discuss_url": "https://lobste.rs/s/rzpbu5",
-      "score": 7,
-      "comments": 8,
+      "score": 9,
+      "comments": 17,
       "author": "andreynering",
       "published": "2026-12-19T15:55:05Z",
       "bullets": [
-        "Hyrum's Law fundamentally undermines SemVer, as undocumented internal behaviors inevitably become breaking dependencies for downstream consumers.",
-        "Teams increasingly shift toward Calendar Versioning (CalVer) or continuous deployment tracking via automated compatibility tests instead of semantic bumps.",
-        "Package ecosystems like Cargo, npm, and Go modules still suffer transitive breakages due to inconsistent human adherence to versioning contracts."
+        "Semantic Versioning is Dead",
+        "Trending on lobste.rs/programming — 9 points, 17 comments.",
+        "Submitted by andreynering on lobste.rs/programming."
       ]
     },
     {
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "security",
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "discuss_url": "https://news.ycombinator.com/item?id=50957204",
-      "score": 348,
-      "comments": 127,
-      "author": "MadrasThorn",
-      "published": "2026-12-18T20:56:56Z",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "discuss_url": "https://news.ycombinator.com/item?id=50965782",
+      "score": 305,
+      "comments": 276,
+      "author": "taubek",
+      "published": "2026-12-19T15:15:45Z",
       "bullets": [
-        "Attackers leveraged compromised Redis GitHub accounts to gain unauthorized access directly targeting the organization's package and binary signing keys.",
-        "Compromise of release signing infrastructure creates severe supply-chain risks, potentially enabling attackers to sign and distribute malicious Redis builds.",
-        "Security teams should verify downstream artifact hashes, watch for key revocation notices, and mandate FIDO2/WebAuthn for repository maintainers."
+        "Fake interview lures execute malicious code via trojanized dependencies, increasingly targeting developer workstations and technical staff.",
+        "1Password is deprecating employee Linux workstations due to MDM and EDR parity gaps compared to macOS and Windows.",
+        "Defend against interview-based social engineering using strict conditional access policies, application allowlisting, and isolated sandbox execution environments."
       ]
     },
     {
@@ -93,26 +93,26 @@
       "author": "aws@amazon.com",
       "published": "2026-12-18T22:43:00Z",
       "bullets": [
-        "AFT 1.25.0 automates default VPC provisioning during account vending, enabling custom CIDRs, subnets, and Availability Zone configurations.",
-        "New opt-in supply-chain controls verify Terraform CLI binaries via SHA256/SHA512 checksums and enforce Terraform dependency lock files across builds.",
-        "Supports account vending directly into controls-only OUs and expands AFT availability to the AWS European Sovereign Cloud."
+        "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud.",
+        "AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform.",
+        "Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations."
       ]
     },
     {
       "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "discuss_url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "discuss_url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
       "score": null,
       "comments": null,
-      "author": "Dylan Baddour, Inside Climate News",
-      "published": "2026-12-19T12:15:32Z",
+      "author": "Jennifer Ouellette",
+      "published": "2026-12-19T21:46:30Z",
       "bullets": [
-        "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-        "Trump aims to cement lax methane rules for oil and gas",
-        "Submitted by Dylan Baddour, Inside Climate News on arstechnica.com."
+        "The vibes are great.",
+        "Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+        "Review: With Dune Part III, we have a sci-fi trilogy for the ages"
       ]
     }
   ],
@@ -121,11 +121,35 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "discuss_url": "https://news.ycombinator.com/item?id=50971112",
+      "score": 552,
+      "comments": 258,
+      "author": "lukasschwab",
+      "published": "2026-12-19T22:47:07Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50970379",
+      "score": 240,
+      "comments": 57,
+      "author": "xains",
+      "published": "2026-12-19T21:29:21Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
       "discuss_url": "https://news.ycombinator.com/item?id=50966598",
-      "score": 1283,
-      "comments": 348,
+      "score": 1760,
+      "comments": 419,
       "author": "grej",
       "published": "2026-12-19T16:14:51Z"
     },
@@ -136,8 +160,8 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "discuss_url": "https://news.ycombinator.com/item?id=50965083",
-      "score": 1481,
-      "comments": 579,
+      "score": 2160,
+      "comments": 751,
       "author": "fauigerzigerk",
       "published": "2026-12-19T14:06:24Z"
     },
@@ -148,8 +172,8 @@
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "discuss_url": "https://news.ycombinator.com/item?id=50964854",
-      "score": 308,
-      "comments": 199,
+      "score": 325,
+      "comments": 208,
       "author": "pseudolus",
       "published": "2026-12-19T13:39:22Z"
     },
@@ -160,8 +184,8 @@
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "discuss_url": "https://news.ycombinator.com/item?id=50958822",
-      "score": 550,
-      "comments": 145,
+      "score": 565,
+      "comments": 148,
       "author": "modulovalue",
       "published": "2026-12-18T23:17:24Z"
     },
@@ -172,8 +196,8 @@
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "discuss_url": "https://news.ycombinator.com/item?id=50953587",
-      "score": 802,
-      "comments": 652,
+      "score": 813,
+      "comments": 662,
       "author": "_hmj",
       "published": "2026-12-18T16:33:12Z"
     },
@@ -184,10 +208,22 @@
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "discuss_url": "https://news.ycombinator.com/item?id=50953345",
-      "score": 789,
-      "comments": 435,
+      "score": 799,
+      "comments": 447,
       "author": "guybedo",
       "published": "2026-12-18T16:15:01Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/ai",
+      "category": "ai",
+      "title": "Is this a pigeon? (×300)",
+      "url": "https://johnlian.net/posts/wingdex/",
+      "discuss_url": "https://lobste.rs/s/4ipnyn",
+      "score": 4,
+      "comments": 0,
+      "author": "w0nder1ng",
+      "published": "2026-12-20T02:30:47Z"
     },
     {
       "source": "hackernews",
@@ -196,8 +232,8 @@
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "discuss_url": "https://news.ycombinator.com/item?id=50953208",
-      "score": 468,
-      "comments": 204,
+      "score": 474,
+      "comments": 208,
       "author": "ilkkao",
       "published": "2026-12-18T16:04:39Z"
     },
@@ -208,7 +244,7 @@
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "url": "https://github.com/web-casa/divemakeup",
       "discuss_url": "https://news.ycombinator.com/item?id=50947359",
-      "score": 293,
+      "score": 296,
       "comments": 124,
       "author": "bigwhite",
       "published": "2026-12-18T05:30:04Z"
@@ -220,46 +256,10 @@
       "title": "What Was AlphaFold?",
       "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
       "discuss_url": "https://lobste.rs/s/rwmfbm",
-      "score": 3,
+      "score": 4,
       "comments": 2,
       "author": "FedericoSchonborn",
       "published": "2026-12-19T02:15:37Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "La Faute à L'Algo",
-      "url": "https://vimeo.com/showcase/10072326",
-      "discuss_url": "https://lobste.rs/s/ch8s9i",
-      "score": 1,
-      "comments": 0,
-      "author": "LucidLynx",
-      "published": "2026-12-19T16:34:31Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
-      "url": "https://hexagonmath.org/pdf/2612.02490v1",
-      "discuss_url": "https://lobste.rs/s/e4plbx",
-      "score": 15,
-      "comments": 5,
-      "author": "nk_kolja",
-      "published": "2026-12-16T12:11:31Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "A Cascaded Approach to Duplex Problems",
-      "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
-      "discuss_url": "https://lobste.rs/s/lyxdyo",
-      "score": 2,
-      "comments": 0,
-      "author": "1ntEgr8",
-      "published": "2026-12-18T23:29:52Z"
     },
     {
       "source": "lobsters",
@@ -268,8 +268,8 @@
       "title": "Semantic Versioning is Dead",
       "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
       "discuss_url": "https://lobste.rs/s/rzpbu5",
-      "score": 7,
-      "comments": 8,
+      "score": 9,
+      "comments": 17,
       "author": "andreynering",
       "published": "2026-12-19T15:55:05Z"
     },
@@ -280,8 +280,8 @@
       "title": "What are you doing this weekend?",
       "url": "https://lobste.rs/s/rdx7ps",
       "discuss_url": "https://lobste.rs/s/rdx7ps",
-      "score": 20,
-      "comments": 34,
+      "score": 21,
+      "comments": 35,
       "author": "caius",
       "published": "2026-12-18T13:14:33Z"
     },
@@ -301,18 +301,6 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "Mojo v1.3.0",
-      "url": "https://mojolang.org/releases/v1.3.0/",
-      "discuss_url": "https://lobste.rs/s/kzymf0",
-      "score": 6,
-      "comments": 2,
-      "author": "melodyogonna",
-      "published": "2026-12-17T19:00:41Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
       "title": "Termina: a lightweight Warp-style terminal",
       "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
       "discuss_url": "https://lobste.rs/s/nn74rz",
@@ -320,6 +308,18 @@
       "comments": 4,
       "author": "avi_e",
       "published": "2026-12-16T20:35:15Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/programming",
+      "category": "engineering",
+      "title": "Mojo v1.3.0",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "discuss_url": "https://lobste.rs/s/kzymf0",
+      "score": 6,
+      "comments": 2,
+      "author": "melodyogonna",
+      "published": "2026-12-17T19:00:41Z"
     },
     {
       "source": "lobsters",
@@ -409,13 +409,37 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "security",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "discuss_url": "https://news.ycombinator.com/item?id=50965782",
+      "score": 305,
+      "comments": 276,
+      "author": "taubek",
+      "published": "2026-12-19T15:15:45Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "security",
       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "discuss_url": "https://news.ycombinator.com/item?id=50957204",
-      "score": 348,
-      "comments": 127,
+      "score": 350,
+      "comments": 132,
       "author": "MadrasThorn",
       "published": "2026-12-18T20:56:56Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "Nitrokey is now  FIDO Level 2 certified",
+      "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+      "discuss_url": "https://lobste.rs/s/3miz8j",
+      "score": 12,
+      "comments": 1,
+      "author": "taal",
+      "published": "2026-12-19T21:14:39Z"
     },
     {
       "source": "lobsters",
@@ -424,34 +448,10 @@
       "title": "XMPP Channel Binding",
       "url": "https://blog.prosody.im/channel-binding/",
       "discuss_url": "https://lobste.rs/s/vvvp9q",
-      "score": 15,
+      "score": 18,
       "comments": 2,
       "author": "raven",
       "published": "2026-12-19T10:50:04Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-      "discuss_url": "https://lobste.rs/s/iz3or3",
-      "score": 4,
-      "comments": 0,
-      "author": "fanf",
-      "published": "2026-12-19T11:09:47Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "OpenWrt: Changes to the Security Support Policy",
-      "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
-      "discuss_url": "https://lobste.rs/s/okzh0p",
-      "score": 11,
-      "comments": 0,
-      "author": "ahobson",
-      "published": "2026-12-19T02:05:49Z"
     },
     {
       "source": "lobsters",
@@ -481,6 +481,18 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
+      "title": "OpenWrt: Changes to the Security Support Policy",
+      "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
+      "discuss_url": "https://lobste.rs/s/okzh0p",
+      "score": 13,
+      "comments": 0,
+      "author": "ahobson",
+      "published": "2026-12-19T02:05:49Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
       "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
       "discuss_url": "https://lobste.rs/s/vimp76",
@@ -488,6 +500,18 @@
       "comments": 24,
       "author": "DeepLogin",
       "published": "2026-12-16T22:54:22Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "discuss_url": "https://lobste.rs/s/iz3or3",
+      "score": 5,
+      "comments": 0,
+      "author": "fanf",
+      "published": "2026-12-19T11:09:47Z"
     },
     {
       "source": "lobsters",
@@ -524,30 +548,6 @@
       "comments": 0,
       "author": "jaguar",
       "published": "2026-12-18T10:58:13Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "Oracle24Shell",
-      "url": "https://oracle24shell.com/",
-      "discuss_url": "https://lobste.rs/s/fqsjuw",
-      "score": 5,
-      "comments": 2,
-      "author": "franta",
-      "published": "2026-12-17T10:21:53Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "MariaDB Post-Auth RCE",
-      "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
-      "discuss_url": "https://lobste.rs/s/j1j1k4",
-      "score": 6,
-      "comments": 1,
-      "author": "Helithumper",
-      "published": "2026-12-16T23:22:38Z"
     },
     {
       "source": "rss",
@@ -697,6 +697,18 @@
       "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "discuss_url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "score": null,
+      "comments": null,
+      "author": "Jennifer Ouellette",
+      "published": "2026-12-19T21:46:30Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
+      "category": "industry",
       "title": "Trump aims to cement lax methane rules for oil and gas",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "discuss_url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
@@ -824,18 +836,6 @@
       "comments": null,
       "author": "Dan Goodin",
       "published": "2026-12-18T17:23:52Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "discuss_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "score": null,
-      "comments": null,
-      "author": "Emily Mullin, Wired.com",
-      "published": "2026-12-18T17:00:22Z"
     }
   ]
 }
