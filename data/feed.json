@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:42:33Z",
+  "updated_at": "2026-12-24T22:41:27Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -34,17 +34,17 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "discuss_url": "https://news.ycombinator.com/item?id=51036170",
-      "score": 264,
-      "comments": 174,
-      "author": "theanonymousone",
-      "published": "2026-12-24T11:33:09Z",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "discuss_url": "https://news.ycombinator.com/item?id=51042083",
+      "score": 344,
+      "comments": 129,
+      "author": "zacalot",
+      "published": "2026-12-24T20:02:13Z",
       "bullets": [
-        "Jensen Huang says Nvidia will now be a frontier AI model company",
-        "Trending on news.ycombinator.com — 264 points, 174 comments.",
-        "Submitted by theanonymousone on news.ycombinator.com."
+        "OpenAI updated system guardrails to block prompts outputting ABC notation, LilyPond syntax, and Python scripts targeting MIDI generation libraries.",
+        "The restrictions reflect heightened intellectual property liability concerns, preempting legal exposure over algorithmic melody generation and copyright infringement.",
+        "Procedural audio pipelines and game developers must shift toward open-weights models like DeepSeek-Coder or StarCoder to bypass platform-level refusals."
       ]
     },
     {
@@ -54,31 +54,31 @@
       "title": "Futhark 1.0 released",
       "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
       "discuss_url": "https://lobste.rs/s/s0q0jc",
-      "score": 15,
-      "comments": 0,
+      "score": 64,
+      "comments": 11,
       "author": "athas",
       "published": "2026-12-24T11:49:05Z",
       "bullets": [
-        "Purely functional data-parallel language Futhark hits 1.0, stabilizing its compiler targeting high-performance OpenCL, CUDA, and C backends.",
-        "Optimizes nested array parallelism via aggressive fusion and deterministic memory allocation without garbage collection pauses.",
-        "Facilitates C ABI-compatible library generation, allowing seamless interop with existing Python, Rust, or C/C++ numerical computing pipelines."
+        "Futhark reaches 1.0, establishing language and API stability for purely functional, data-parallel array programming targeting high-performance GPUs.",
+        "Compiles nested parallelism into heavily optimized OpenCL, CUDA, ISPC, and C code via aggressive fusion, flattening, and memory allocation analysis.",
+        "Native C, Python, and Rust interop allows seamless integration as high-performance accelerator modules within existing numerical or ML codebases."
       ]
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "Please just email me security reports",
-      "url": "https://lobste.rs/s/u6lrzv",
-      "discuss_url": "https://lobste.rs/s/u6lrzv",
-      "score": 155,
-      "comments": 28,
-      "author": "pushcx",
-      "published": "2026-12-23T14:38:59Z",
+      "title": "backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "discuss_url": "https://lobste.rs/s/4fbd1w",
+      "score": 45,
+      "comments": 5,
+      "author": "dzwdz",
+      "published": "2026-12-24T20:11:52Z",
       "bullets": [
-        "Predatory triage platforms like Kohi Vulnerability Coordination withhold vulnerability reports to coerce open-source maintainers into onboarding onto commercial services.",
-        "KVC claimed 55 validated findings in Lobsters, providing only one report while gatekeeping the remaining 54 behind mandatory platform registration.",
-        "Security researchers should follow repository SECURITY.txt direct email instructions rather than routing findings through coercive, automated third-party disclosure brokers."
+        "backdoor in upstream anacron since Dec 2025",
+        "Trending on lobste.rs/security — 45 points, 5 comments.",
+        "Submitted by dzwdz on lobste.rs/security."
       ]
     },
     {
@@ -93,26 +93,26 @@
       "author": "caius",
       "published": "2026-12-21T09:56:42Z",
       "bullets": [
-        "State and HCL compatibility enables a near drop-in replacement, though state schemas beyond Terraform 1.5 require careful validation.",
-        "Replacing HCP Terraform execution requires self-hosted CI/CD workflows (GitHub Actions, GitLab) or dedicated orchestration platforms like Spacelift and Scalr.",
-        "Migration eliminates HashiCorp BSL licensing risks and redirects provider downloads through OpenTofu's independent, community-maintained registry."
+        "Migrating from HCP Terraform to OpenTofu: What We Learned",
+        "Trending on lobste.rs/devops — 24 points, 6 comments.",
+        "Submitted by caius on lobste.rs/devops."
       ]
     },
     {
       "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "discuss_url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "discuss_url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
       "score": null,
       "comments": null,
-      "author": "Nick Indge",
-      "published": "2026-12-24T13:00:41Z",
+      "author": "Jennifer Ouellette",
+      "published": "2026-12-24T18:44:38Z",
       "bullets": [
-        "Engineers prioritize low-cost, local-first hardware like ESP32 and SBCs over closed, subscription-gated commercial IoT ecosystems.",
-        "Custom open-source firmware like OpenWrt and ESPHome provides device longevity, eliminating vendor lock-in and arbitrary cloud deprecations.",
-        "DIY hardware workflows highlight growing tech industry resistance against corporate lock-in, favoring repairability, offline-first reliability, and total stack control."
+        "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+        "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+        "Submitted by Jennifer Ouellette on arstechnica.com."
       ]
     }
   ],
@@ -121,13 +121,49 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "discuss_url": "https://news.ycombinator.com/item?id=51042083",
+      "score": 344,
+      "comments": 129,
+      "author": "zacalot",
+      "published": "2026-12-24T20:02:13Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "discuss_url": "https://news.ycombinator.com/item?id=51036170",
-      "score": 264,
-      "comments": 174,
+      "score": 1015,
+      "comments": 622,
       "author": "theanonymousone",
       "published": "2026-12-24T11:33:09Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "discuss_url": "https://news.ycombinator.com/item?id=51036911",
+      "score": 337,
+      "comments": 209,
+      "author": "calebj0seph",
+      "published": "2026-12-24T12:47:51Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51033607",
+      "score": 198,
+      "comments": 74,
+      "author": "yawnxyz",
+      "published": "2026-12-24T05:23:39Z"
     },
     {
       "source": "hackernews",
@@ -136,8 +172,8 @@
       "title": "Tell HN: Claude is stopping my everything",
       "url": "https://news.ycombinator.com/item?id=51019938",
       "discuss_url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 1613,
-      "comments": 729,
+      "score": 1629,
+      "comments": 734,
       "author": "cik",
       "published": "2026-12-23T08:07:08Z"
     },
@@ -148,8 +184,8 @@
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "discuss_url": "https://news.ycombinator.com/item?id=51022703",
-      "score": 587,
-      "comments": 186,
+      "score": 593,
+      "comments": 187,
       "author": "cromka",
       "published": "2026-12-23T13:19:20Z"
     },
@@ -160,8 +196,8 @@
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "url": "https://github.com/erfanzar/inferrex",
       "discuss_url": "https://news.ycombinator.com/item?id=51022963",
-      "score": 323,
-      "comments": 98,
+      "score": 330,
+      "comments": 107,
       "author": "erfanzar",
       "published": "2026-12-23T13:43:24Z"
     },
@@ -172,58 +208,10 @@
       "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "discuss_url": "https://news.ycombinator.com/item?id=51019266",
-      "score": 226,
-      "comments": 198,
+      "score": 228,
+      "comments": 201,
       "author": "myhandleisbest",
       "published": "2026-12-23T06:40:37Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51012173",
-      "score": 486,
-      "comments": 255,
-      "author": "xnx",
-      "published": "2026-12-22T19:47:35Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "discuss_url": "https://news.ycombinator.com/item?id=51009951",
-      "score": 667,
-      "comments": 282,
-      "author": "borisjabes",
-      "published": "2026-12-22T17:21:32Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Anthropic's Crypto-Notes",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "discuss_url": "https://news.ycombinator.com/item?id=51012335",
-      "score": 225,
-      "comments": 87,
-      "author": "madars",
-      "published": "2026-12-22T19:56:29Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "discuss_url": "https://news.ycombinator.com/item?id=51010508",
-      "score": 238,
-      "comments": 102,
-      "author": "garygitton",
-      "published": "2026-12-22T17:56:45Z"
     },
     {
       "source": "lobsters",
@@ -232,8 +220,8 @@
       "title": "AI in programming languages theory: a position paper",
       "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
       "discuss_url": "https://lobste.rs/s/azcrgi",
-      "score": 57,
-      "comments": 34,
+      "score": 59,
+      "comments": 35,
       "author": "gasche",
       "published": "2026-12-22T10:59:44Z"
     },
@@ -256,10 +244,22 @@
       "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
       "url": "https://tufalabs.ai/research/tufazip/",
       "discuss_url": "https://lobste.rs/s/vvmqgf",
-      "score": 3,
+      "score": 4,
       "comments": 2,
       "author": "kerollmops",
       "published": "2026-12-22T22:25:31Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/ai",
+      "category": "ai",
+      "title": "Proofs and Prompts",
+      "url": "https://proofsandprompts.com/",
+      "discuss_url": "https://lobste.rs/s/7ueqq7",
+      "score": 5,
+      "comments": 1,
+      "author": "evmar",
+      "published": "2026-12-22T16:44:21Z"
     },
     {
       "source": "lobsters",
@@ -268,8 +268,8 @@
       "title": "Futhark 1.0 released",
       "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
       "discuss_url": "https://lobste.rs/s/s0q0jc",
-      "score": 15,
-      "comments": 0,
+      "score": 64,
+      "comments": 11,
       "author": "athas",
       "published": "2026-12-24T11:49:05Z"
     },
@@ -280,7 +280,7 @@
       "title": "The Shellvetica Font Operating System",
       "url": "https://eieio.games/shellvetica/",
       "discuss_url": "https://lobste.rs/s/s1pwtn",
-      "score": 92,
+      "score": 114,
       "comments": 7,
       "author": "gavinmorrow",
       "published": "2026-12-23T20:00:34Z"
@@ -292,22 +292,10 @@
       "title": "Curl 2026 unwrapped with graphs",
       "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
       "discuss_url": "https://lobste.rs/s/xplxoo",
-      "score": 42,
+      "score": 44,
       "comments": 3,
       "author": "dhruvp",
       "published": "2026-12-22T04:35:02Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
-      "title": "We have protobuf at home",
-      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
-      "discuss_url": "https://lobste.rs/s/ahbqfs",
-      "score": 67,
-      "comments": 17,
-      "author": "linkdd",
-      "published": "2026-12-20T21:15:44Z"
     },
     {
       "source": "lobsters",
@@ -406,16 +394,28 @@
       "published": "2026-12-17T23:34:10Z"
     },
     {
+      "source": "rss",
+      "subsource": "stackoverflow.blog",
+      "category": "engineering",
+      "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+      "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "discuss_url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "score": null,
+      "comments": null,
+      "author": "Erin Yepis",
+      "published": "2026-12-24T16:20:18Z"
+    },
+    {
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "Please just email me security reports",
-      "url": "https://lobste.rs/s/u6lrzv",
-      "discuss_url": "https://lobste.rs/s/u6lrzv",
-      "score": 155,
-      "comments": 28,
-      "author": "pushcx",
-      "published": "2026-12-23T14:38:59Z"
+      "title": "backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "discuss_url": "https://lobste.rs/s/4fbd1w",
+      "score": 45,
+      "comments": 5,
+      "author": "dzwdz",
+      "published": "2026-12-24T20:11:52Z"
     },
     {
       "source": "lobsters",
@@ -424,10 +424,22 @@
       "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
       "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
       "discuss_url": "https://lobste.rs/s/wtxxgm",
-      "score": 7,
-      "comments": 0,
+      "score": 24,
+      "comments": 12,
       "author": "Guinness",
       "published": "2026-12-24T08:18:22Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "Please just email me security reports",
+      "url": "https://lobste.rs/s/u6lrzv",
+      "discuss_url": "https://lobste.rs/s/u6lrzv",
+      "score": 168,
+      "comments": 30,
+      "author": "pushcx",
+      "published": "2026-12-23T14:38:59Z"
     },
     {
       "source": "lobsters",
@@ -436,8 +448,8 @@
       "title": "Paged Out! Issue #10",
       "url": "https://pagedout.institute/download/PagedOut_010.pdf",
       "discuss_url": "https://lobste.rs/s/e22jbw",
-      "score": 25,
-      "comments": 6,
+      "score": 39,
+      "comments": 7,
       "author": "freddyb",
       "published": "2026-12-23T19:59:45Z"
     },
@@ -448,8 +460,8 @@
       "title": "The Rising Cost of Securing hyper",
       "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
       "discuss_url": "https://lobste.rs/s/pejtxv",
-      "score": 117,
-      "comments": 53,
+      "score": 121,
+      "comments": 54,
       "author": "dureuill",
       "published": "2026-12-22T18:05:54Z"
     },
@@ -457,13 +469,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "discuss_url": "https://lobste.rs/s/v6qqea",
-      "score": 4,
-      "comments": 1,
-      "author": "dmc",
-      "published": "2026-12-23T21:50:56Z"
+      "title": "AirDrop Me If You Can",
+      "url": "https://calif.io/research/airdrop",
+      "discuss_url": "https://lobste.rs/s/vzghrd",
+      "score": 1,
+      "comments": 0,
+      "author": "vaguelytagged",
+      "published": "2026-12-24T22:22:00Z"
     },
     {
       "source": "lobsters",
@@ -481,13 +493,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
-      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-      "discuss_url": "https://lobste.rs/s/bqr7fk",
-      "score": 55,
-      "comments": 5,
-      "author": "scanner_brightly",
-      "published": "2026-12-20T15:41:11Z"
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "discuss_url": "https://lobste.rs/s/v6qqea",
+      "score": 2,
+      "comments": 1,
+      "author": "dmc",
+      "published": "2026-12-23T21:50:56Z"
     },
     {
       "source": "lobsters",
@@ -529,25 +541,13 @@
       "source": "rss",
       "subsource": "thehackernews.com",
       "category": "security",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "discuss_url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "discuss_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "score": null,
       "comments": null,
       "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-24T09:24:19Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "thehackernews.com",
-      "category": "security",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "discuss_url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "score": null,
-      "comments": null,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "published": "2026-12-24T09:24:16Z"
+      "published": "2026-12-24T16:02:30Z"
     },
     {
       "source": "lobsters",
@@ -560,6 +560,30 @@
       "comments": 6,
       "author": "caius",
       "published": "2026-12-21T09:56:42Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-24T18:09:00Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "aws.amazon.com",
+      "category": "devops",
+      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "score": null,
+      "comments": null,
+      "author": "aws@amazon.com",
+      "published": "2026-12-24T08:30:00Z"
     },
     {
       "source": "rss",
@@ -671,27 +695,27 @@
     },
     {
       "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "discuss_url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
       "score": null,
       "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-22T20:00:00Z"
+      "author": "Jennifer Ouellette",
+      "published": "2026-12-24T18:44:38Z"
     },
     {
       "source": "rss",
-      "subsource": "aws.amazon.com",
-      "category": "devops",
-      "title": "Amazon Cognito now supports shared managed login branding",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
-      "discuss_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "discuss_url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
       "score": null,
       "comments": null,
-      "author": "aws@amazon.com",
-      "published": "2026-12-22T19:00:00Z"
+      "author": "Jacek Krywko",
+      "published": "2026-12-24T15:00:23Z"
     },
     {
       "source": "rss",
@@ -812,30 +836,6 @@
       "comments": null,
       "author": "John Timmer",
       "published": "2026-12-23T16:01:07Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "discuss_url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "score": null,
-      "comments": null,
-      "author": "Eric Berger",
-      "published": "2026-12-23T15:34:47Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "discuss_url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "score": null,
-      "comments": null,
-      "author": "Robert Faturechi, Brandon Roberts, Ben Foldy, Lucas Waldron",
-      "published": "2026-12-23T15:30:14Z"
     }
   ]
 }
