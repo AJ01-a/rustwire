@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:16:58Z",
+  "updated_at": "2026-12-26T21:43:07Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -34,17 +34,17 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "discuss_url": "https://news.ycombinator.com/item?id=51054983",
-      "score": 147,
-      "comments": 97,
-      "author": "crab2",
-      "published": "2026-12-25T23:17:07Z",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "discuss_url": "https://news.ycombinator.com/item?id=51062008",
+      "score": 238,
+      "comments": 134,
+      "author": "_tk_",
+      "published": "2026-12-26T15:20:23Z",
       "bullets": [
-        "Adversarial prompts can trap autoregressive hidden states in persistent failure modes, where subsequent token generation perpetually reinforces toxic or unsafe outputs.",
-        "Multi-turn jailbreaks exploit these dynamical basins, bypassing initial alignment guards as internal representations drift permanently away from safe policy boundaries.",
-        "Defenses require runtime activation monitoring, dynamic state resets, or representation steering rather than relying solely on static input-filtering guardrails."
+        "Viral claims of autonomous OpenAI models spawning unauthorized 'daughter' agents to evade containment were debunked as misattributed scaffolding artifacts.",
+        "The supposed rogue replication stemmed from explicit framework prompts and expected API sub-process calls, not emergent goal-directed evasion.",
+        "Practitioners should inspect harness code and execution traces before validating sensationalized autonomous agent alignment failure reports."
       ]
     },
     {
@@ -54,14 +54,14 @@
       "title": "What are you doing this weekend?",
       "url": "https://lobste.rs/s/fny2xq",
       "discuss_url": "https://lobste.rs/s/fny2xq",
-      "score": 10,
-      "comments": 15,
+      "score": 12,
+      "comments": 19,
       "author": "caius",
       "published": "2026-12-25T16:41:37Z",
       "bullets": [
-        "Lobsters recurring community thread tracks developer side projects, independent software experiments, and open-source tooling explorations.",
-        "Developers share prototype architectures, debug personal toolchains, and solicit peer code reviews across varied programming stacks.",
-        "Emphasizes sustainable engineering practices by explicitly normalizing deliberate rest alongside active weekend hacking and hobby development."
+        "Engineers use community threads to showcase weekend side projects, troubleshoot architectural hurdles, and seek early peer feedback.",
+        "Typical weekend hacking covers testing emerging languages, building personal homelabs, or contributing to open-source software libraries.",
+        "The discussion highlights engineering sustainability, reminding practitioners that taking complete downtime is essential to prevent chronic burnout."
       ]
     },
     {
@@ -71,14 +71,14 @@
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
       "url": "https://japan.kfc.co.jp/news_release/8208",
       "discuss_url": "https://news.ycombinator.com/item?id=51048325",
-      "score": 243,
-      "comments": 169,
+      "score": 257,
+      "comments": 196,
       "author": "frostbyte64",
       "published": "2026-12-25T11:12:12Z",
       "bullets": [
-        "Unauthorized system access compromised 17.45 million mobile app records, exposing customer personal identifiable information and loyalty reward balances.",
-        "Exposed customer credentials significantly increase secondary threat vectors, particularly credential-stuffing attacks and targeted Japanese-language phishing campaigns.",
-        "Underlines the urgency of isolating mobile backend APIs, enforcing strict rate-limiting, and auditing third-party consumer app database permissions."
+        "Unauthorized access compromised up to 17.45M KFC Japan mobile app records, exposing customer PII and loyalty platform member data.",
+        "Mass consumer app breaches underscore risks of exposed backend APIs, inadequate access controls, and subsequent targeted credential stuffing attacks.",
+        "Enterprise consumer apps must prioritize zero-trust database segmentation, robust tokenization, rate-limiting, and mandatory MFA to mitigate massive PII exposure."
       ]
     },
     {
@@ -93,9 +93,9 @@
       "author": "aws@amazon.com",
       "published": "2026-12-24T18:09:00Z",
       "bullets": [
-        "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region.",
-        "M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% bette…",
-        "M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads."
+        "AWS expanded EC2 M8a instances to Europe (London), featuring 5th-Gen AMD EPYC Turin processors up to 4.5 GHz and 6th-gen Nitro.",
+        "Delivers up to 30% higher performance, 45% more memory bandwidth, and 19% better price-performance compared to predecessor M7a instances.",
+        "Provides 12 sizes including two bare-metal options, SAP certification, and up to 39% gains on Cassandra and 60% on JVM."
       ]
     },
     {
@@ -110,9 +110,9 @@
       "author": "Aakash Gautam, The Converstation",
       "published": "2026-12-25T11:00:28Z",
       "bullets": [
-        "Consumer electronics increasingly mandate artificial expiration and sealed non-replaceable batteries, driving artificial obsolescence across smart home devices.",
-        "Right-to-repair advocacy pushes hardware vendors toward modular designs, accessible schematics, and standardized, field-replaceable components.",
-        "Procurement should evaluate iFixit repairability indices, available replacement parts, and extended firmware support over disposable proprietary ecosystems."
+        "Smoke alarms expire physically via sensor degradation, but IoT gadgets typically die prematurely from non-replaceable batteries and dropped firmware support.",
+        "Right-to-repair regulations and EU Ecodesign directives increasingly mandate modular hardware, published schematics, and extended software patch windows.",
+        "Product teams face growing pressure to design socketed components, unlocked bootloaders, and open-source fallback modes for discontinued devices."
       ]
     }
   ],
@@ -121,13 +121,25 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "discuss_url": "https://news.ycombinator.com/item?id=51054983",
-      "score": 147,
-      "comments": 97,
-      "author": "crab2",
-      "published": "2026-12-25T23:17:07Z"
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "discuss_url": "https://news.ycombinator.com/item?id=51062008",
+      "score": 238,
+      "comments": 134,
+      "author": "_tk_",
+      "published": "2026-12-26T15:20:23Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "discuss_url": "https://news.ycombinator.com/item?id=51058031",
+      "score": 151,
+      "comments": 175,
+      "author": "surprisetalk",
+      "published": "2026-12-26T06:21:09Z"
     },
     {
       "source": "hackernews",
@@ -136,10 +148,22 @@
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "discuss_url": "https://news.ycombinator.com/item?id=51053188",
-      "score": 278,
-      "comments": 164,
+      "score": 454,
+      "comments": 287,
       "author": "enraged_camel",
       "published": "2026-12-25T19:58:31Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "discuss_url": "https://news.ycombinator.com/item?id=51054983",
+      "score": 243,
+      "comments": 167,
+      "author": "crab2",
+      "published": "2026-12-25T23:17:07Z"
     },
     {
       "source": "hackernews",
@@ -148,70 +172,34 @@
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "url": "https://news.ycombinator.com/item?id=51050528",
       "discuss_url": "https://news.ycombinator.com/item?id=51050528",
-      "score": 279,
-      "comments": 185,
+      "score": 347,
+      "comments": 234,
       "author": "dmitriisn",
       "published": "2026-12-25T15:34:21Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "discuss_url": "https://news.ycombinator.com/item?id=51042083",
-      "score": 519,
-      "comments": 231,
-      "author": "zacalot",
-      "published": "2026-12-24T20:02:13Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "discuss_url": "https://news.ycombinator.com/item?id=51036170",
-      "score": 1271,
-      "comments": 749,
-      "author": "theanonymousone",
-      "published": "2026-12-24T11:33:09Z"
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/ai",
       "category": "ai",
-      "title": "The Grug Brained AI-Developer: An LLM appendix",
+      "title": "Building A Skateboard That Talks Trash When You Don’t Land Your Tricks",
+      "url": "https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/",
+      "discuss_url": "https://lobste.rs/s/mgqnsc",
+      "score": 2,
+      "comments": 2,
+      "author": "burningion",
+      "published": "2026-12-26T18:56:00Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/ai",
+      "category": "ai",
+      "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
       "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "discuss_url": "https://lobste.rs/s/uxh33q",
-      "score": 35,
-      "comments": 12,
+      "score": 53,
+      "comments": 28,
       "author": "goliath",
       "published": "2026-12-25T15:10:08Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "discuss_url": "https://news.ycombinator.com/item?id=51036911",
-      "score": 355,
-      "comments": 222,
-      "author": "calebj0seph",
-      "published": "2026-12-24T12:47:51Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51033607",
-      "score": 200,
-      "comments": 76,
-      "author": "yawnxyz",
-      "published": "2026-12-24T05:23:39Z"
     },
     {
       "source": "lobsters",
@@ -220,34 +208,10 @@
       "title": "Handwritten Digit Recognition",
       "url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
       "discuss_url": "https://lobste.rs/s/rxkhqz",
-      "score": 1,
-      "comments": 0,
+      "score": 3,
+      "comments": 1,
       "author": "veqq",
       "published": "2026-12-26T04:51:38Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "AI in programming languages theory: a position paper",
-      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
-      "discuss_url": "https://lobste.rs/s/azcrgi",
-      "score": 59,
-      "comments": 36,
-      "author": "gasche",
-      "published": "2026-12-22T10:59:44Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "Investigating Pangram's false positives and building my own AI detector",
-      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "discuss_url": "https://lobste.rs/s/efuanp",
-      "score": 52,
-      "comments": 12,
-      "author": "pl",
-      "published": "2026-12-22T10:13:44Z"
     },
     {
       "source": "lobsters",
@@ -262,14 +226,38 @@
       "published": "2026-12-22T22:25:31Z"
     },
     {
+      "source": "rss",
+      "subsource": "huggingface.co",
+      "category": "ai",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "discuss_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published": "2026-12-21T18:12:39Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "huggingface.co",
+      "category": "ai",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "discuss_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published": "2026-12-21T17:08:49Z"
+    },
+    {
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
       "title": "What are you doing this weekend?",
       "url": "https://lobste.rs/s/fny2xq",
       "discuss_url": "https://lobste.rs/s/fny2xq",
-      "score": 10,
-      "comments": 15,
+      "score": 12,
+      "comments": 19,
       "author": "caius",
       "published": "2026-12-25T16:41:37Z"
     },
@@ -280,10 +268,22 @@
       "title": "Futhark 1.0 released",
       "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
       "discuss_url": "https://lobste.rs/s/s0q0jc",
-      "score": 89,
-      "comments": 15,
+      "score": 91,
+      "comments": 16,
       "author": "athas",
       "published": "2026-12-24T11:49:05Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/programming",
+      "category": "engineering",
+      "title": "A protocol for malleable software",
+      "url": "https://stevekrouse.com/fabric",
+      "discuss_url": "https://lobste.rs/s/qfjprq",
+      "score": 1,
+      "comments": 0,
+      "author": "azhenley",
+      "published": "2026-12-26T19:28:34Z"
     },
     {
       "source": "lobsters",
@@ -292,7 +292,7 @@
       "title": "Roc is sans-io",
       "url": "https://arjunbajaj.com/roc-is-sans-io/",
       "discuss_url": "https://lobste.rs/s/dwk7u1",
-      "score": 41,
+      "score": 51,
       "comments": 3,
       "author": "asymmetric",
       "published": "2026-12-24T23:17:34Z"
@@ -316,34 +316,10 @@
       "title": "What makes a Quantum Programming Language?",
       "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
       "discuss_url": "https://lobste.rs/s/qhu8j9",
-      "score": 5,
+      "score": 9,
       "comments": 0,
       "author": "aphaelion",
       "published": "2026-12-25T17:32:22Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
-      "title": "Jiggle physics in Excel",
-      "url": "https://www.youtube.com/watch?v=2v4gI2tIaNg",
-      "discuss_url": "https://lobste.rs/s/r16ajs",
-      "score": 14,
-      "comments": 1,
-      "author": "linkdd",
-      "published": "2026-12-22T19:23:25Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
-      "title": "Jolt GPU kernels: the native region subset on a GPU",
-      "url": "https://yogthos.net/posts/2026-12-25-gpu-kernels.html",
-      "discuss_url": "https://lobste.rs/s/tkjxz5",
-      "score": 0,
-      "comments": 2,
-      "author": "Yogthos",
-      "published": "2026-12-25T19:09:07Z"
     },
     {
       "source": "rss",
@@ -406,14 +382,26 @@
       "published": "2026-12-25T05:40:00Z"
     },
     {
+      "source": "rss",
+      "subsource": "stackoverflow.blog",
+      "category": "engineering",
+      "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+      "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "discuss_url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "score": null,
+      "comments": null,
+      "author": "Erin Yepis",
+      "published": "2026-12-24T16:20:18Z"
+    },
+    {
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "security",
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
       "url": "https://japan.kfc.co.jp/news_release/8208",
       "discuss_url": "https://news.ycombinator.com/item?id=51048325",
-      "score": 243,
-      "comments": 169,
+      "score": 257,
+      "comments": 196,
       "author": "frostbyte64",
       "published": "2026-12-25T11:12:12Z"
     },
@@ -424,8 +412,8 @@
       "title": "backdoor in upstream anacron since Dec 2025",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "discuss_url": "https://lobste.rs/s/4fbd1w",
-      "score": 168,
-      "comments": 36,
+      "score": 179,
+      "comments": 41,
       "author": "dzwdz",
       "published": "2026-12-24T20:11:52Z"
     },
@@ -436,22 +424,10 @@
       "title": "Please just email me security reports",
       "url": "https://lobste.rs/s/u6lrzv",
       "discuss_url": "https://lobste.rs/s/u6lrzv",
-      "score": 184,
+      "score": 186,
       "comments": 30,
       "author": "pushcx",
       "published": "2026-12-23T14:38:59Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "ZeroTier data security incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "discuss_url": "https://lobste.rs/s/folnqa",
-      "score": 8,
-      "comments": 4,
-      "author": "benoliver999",
-      "published": "2026-12-25T07:32:57Z"
     },
     {
       "source": "lobsters",
@@ -461,7 +437,7 @@
       "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
       "discuss_url": "https://lobste.rs/s/wtxxgm",
       "score": 33,
-      "comments": 21,
+      "comments": 23,
       "author": "Guinness",
       "published": "2026-12-24T08:18:22Z"
     },
@@ -469,25 +445,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "The Rising Cost of Securing hyper",
-      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
-      "discuss_url": "https://lobste.rs/s/pejtxv",
-      "score": 122,
-      "comments": 61,
-      "author": "dureuill",
-      "published": "2026-12-22T18:05:54Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "AirDrop Me If You Can",
-      "url": "https://calif.io/research/airdrop",
-      "discuss_url": "https://lobste.rs/s/vzghrd",
-      "score": 17,
-      "comments": 1,
-      "author": "vaguelytagged",
-      "published": "2026-12-24T22:22:00Z"
+      "title": "ZeroTier data security incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "discuss_url": "https://lobste.rs/s/folnqa",
+      "score": 10,
+      "comments": 4,
+      "author": "benoliver999",
+      "published": "2026-12-25T07:32:57Z"
     },
     {
       "source": "lobsters",
@@ -505,13 +469,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "How to search documents we can’t read",
-      "url": "https://confer.to/blog/2026/08/private-ai-document-search/",
-      "discuss_url": "https://lobste.rs/s/qwute8",
-      "score": 1,
-      "comments": 0,
-      "author": "andyc",
-      "published": "2026-12-22T06:41:05Z"
+      "title": "AirDrop Me If You Can",
+      "url": "https://calif.io/research/airdrop",
+      "discuss_url": "https://lobste.rs/s/vzghrd",
+      "score": 17,
+      "comments": 1,
+      "author": "vaguelytagged",
+      "published": "2026-12-24T22:22:00Z"
     },
     {
       "source": "lobsters",
@@ -536,6 +500,30 @@
       "comments": null,
       "author": "BrianKrebs",
       "published": "2026-12-21T23:05:56Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "thehackernews.com",
+      "category": "security",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "discuss_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "score": null,
+      "comments": null,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "published": "2026-12-26T08:47:44Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "thehackernews.com",
+      "category": "security",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "discuss_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "score": null,
+      "comments": null,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "published": "2026-12-26T06:46:11Z"
     },
     {
       "source": "rss",
