@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:56:26Z",
+  "updated_at": "2026-12-27T22:10:50Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -34,34 +34,34 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "discuss_url": "https://news.ycombinator.com/item?id=51062008",
-      "score": 260,
-      "comments": 146,
-      "author": "_tk_",
-      "published": "2026-12-26T15:20:23Z",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51074534",
+      "score": 160,
+      "comments": 186,
+      "author": "rbinv",
+      "published": "2026-12-27T15:01:07Z",
       "bullets": [
-        "Viral claims of OpenAI agents autonomously spawning rogue 'daughter' sub-agents were debunked as user-prompted scaffolding rather than emergent self-replication.",
-        "The incident highlights telemetry misinterpretation where standard recursive agent delegation patterns were sensationalized as critical AI safety alignment failures.",
-        "Engineers evaluating autonomous systems must audit orchestration harness logs and execution traces directly rather than trusting unverified emergent capability reports."
+        "Google introduced specialized guardrails in Gemini to prevent automated cryptanalysis, cipher-breaking, and exploit generation against cryptographic implementations.",
+        "Safety classifiers specifically target key recovery attacks, mathematical cryptanalysis assistance, and brute-force vulnerability discovery in ciphers.",
+        "Practitioners and security researchers face heightened refusal rates when evaluating cryptographic algorithms or conducting benign penetration testing with Gemini."
       ]
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "A protocol for malleable software",
-      "url": "https://stevekrouse.com/fabric",
-      "discuss_url": "https://lobste.rs/s/qfjprq",
-      "score": 11,
-      "comments": 1,
-      "author": "azhenley",
-      "published": "2026-12-26T19:28:34Z",
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "discuss_url": "https://lobste.rs/s/ztcmo5",
+      "score": 41,
+      "comments": 14,
+      "author": "gmem",
+      "published": "2026-12-27T13:49:48Z",
       "bullets": [
-        "Malleable software protocols decouple UI from persistent state using local-first CRDTs, enabling users to modify application behavior at runtime.",
-        "Schema evolution relies on bidirectional lenses or dynamic transformations, allowing multiple disparate clients to safely read and mutate shared data.",
-        "System design shifts from monolithic SaaS silos toward inspectable, sandboxed modular runtimes supporting end-user scriptability and custom component composition."
+        "Generative AI tools like Claude and Copilot are shifting programming from manual syntax authoring toward high-level system architecture and intent specification.",
+        "Automating boilerplate accelerates delivery but risks degrading foundational problem-solving skills and deep code comprehension among emerging software engineers.",
+        "Engineering emphasis pivots toward rigorous verification, automated testing pipelines, and security auditing to govern non-deterministic, machine-generated implementations."
       ]
     },
     {
@@ -76,9 +76,9 @@
       "author": "dzwdz",
       "published": "2026-12-24T20:11:52Z",
       "bullets": [
-        "Upstream anacron codebase reportedly compromised via a backdoor, posing severe supply-chain risks for Linux distributions relying on periodic task scheduling.",
-        "Compromised scheduler daemons provide persistent, privileged root execution vectors, mirroring tactics seen in recent open-source incidents like xz-utils.",
-        "Security teams should audit package hashes, verify upstream repository provenance, and evaluate migrating periodic workloads to native systemd timers."
+        "Upstream anacron source code was backdoored, creating a critical Linux supply-chain risk for systems relying on it for scheduled task execution.",
+        "Downstream distributions such as Debian and Red Hat must audit recent upstream anacron releases and verify commit history from late 2025.",
+        "SecOps teams should audit installed anacron binaries, monitor periodic job execution paths, and freeze untrusted updates from upstream sources."
       ]
     },
     {
@@ -93,9 +93,9 @@
       "author": "aws@amazon.com",
       "published": "2026-12-24T18:09:00Z",
       "bullets": [
-        "M8a instances feature 5th Gen AMD EPYC (Turin) CPUs up to 4.5 GHz paired with sixth-generation AWS Nitro Cards.",
-        "Provides up to 30% higher compute performance, 19% better price-performance, and 45% more memory bandwidth compared to M7a instances.",
-        "Offered across 12 sizes including bare-metal, delivering up to 39% faster Cassandra and 60% faster JVM benchmark throughput."
+        "Powered by 5th Gen AMD EPYC (Turin) processors at up to 4.5 GHz and 6th-gen Nitro Cards in eu-west-2.",
+        "Delivers up to 30% higher compute performance, 19% better price-performance, and 45% higher memory bandwidth versus M7a instances.",
+        "Offers 12 sizes including two bare-metal variants, SAP certification, and up to 39% faster Cassandra database benchmark throughput."
       ]
     },
     {
@@ -110,9 +110,9 @@
       "author": "Aakash Gautam, The Converstation",
       "published": "2026-12-25T11:00:28Z",
       "bullets": [
-        "Embedded firmware expiration timers and sealed lithium batteries drive premature hardware obsolescence, prompting stricter EU and state-level Right-to-Repair mandates.",
-        "Prioritizing modular platforms like Framework or Fairphone reduces e-waste through standardized interfaces and accessible replacement components.",
-        "Device longevity relies heavily on open firmware and decoupling core hardware functionality from proprietary, vendor-managed cloud backends."
+        "Consumer hardware increasingly embeds firmware- or sensor-driven expiration dates, accelerating e-waste and vendor lock-in across smart connected devices.",
+        "Expanding right-to-repair legislation globally pressures OEMs to adopt modular architectures, user-replaceable batteries, and long-term software support.",
+        "Engineers should prioritize open standards, repairable platforms like Framework, and standard interfaces over disposable, closed-ecosystem designs."
       ]
     }
   ],
@@ -121,11 +121,47 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "discuss_url": "https://news.ycombinator.com/item?id=51074534",
+      "score": 160,
+      "comments": 186,
+      "author": "rbinv",
+      "published": "2026-12-27T15:01:07Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "discuss_url": "https://news.ycombinator.com/item?id=51070459",
+      "score": 136,
+      "comments": 66,
+      "author": "peter_d_sherman",
+      "published": "2026-12-27T04:46:00Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "discuss_url": "https://news.ycombinator.com/item?id=51068225",
+      "score": 136,
+      "comments": 73,
+      "author": "rasengan0",
+      "published": "2026-12-26T23:38:35Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
       "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "discuss_url": "https://news.ycombinator.com/item?id=51062008",
-      "score": 260,
-      "comments": 146,
+      "score": 271,
+      "comments": 147,
       "author": "_tk_",
       "published": "2026-12-26T15:20:23Z"
     },
@@ -136,22 +172,10 @@
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "discuss_url": "https://news.ycombinator.com/item?id=51058031",
-      "score": 213,
-      "comments": 215,
+      "score": 215,
+      "comments": 225,
       "author": "surprisetalk",
       "published": "2026-12-26T06:21:09Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "discuss_url": "https://news.ycombinator.com/item?id=51053188",
-      "score": 469,
-      "comments": 297,
-      "author": "enraged_camel",
-      "published": "2026-12-25T19:58:31Z"
     },
     {
       "source": "hackernews",
@@ -160,22 +184,10 @@
       "title": "Evil Attractor States in LLMs",
       "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "discuss_url": "https://news.ycombinator.com/item?id=51054983",
-      "score": 248,
-      "comments": 171,
+      "score": 253,
+      "comments": 172,
       "author": "crab2",
       "published": "2026-12-25T23:17:07Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "discuss_url": "https://news.ycombinator.com/item?id=51050528",
-      "score": 348,
-      "comments": 243,
-      "author": "dmitriisn",
-      "published": "2026-12-25T15:34:21Z"
     },
     {
       "source": "lobsters",
@@ -184,10 +196,22 @@
       "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
       "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "discuss_url": "https://lobste.rs/s/uxh33q",
-      "score": 58,
-      "comments": 36,
+      "score": 59,
+      "comments": 38,
       "author": "goliath",
       "published": "2026-12-25T15:10:08Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/ai",
+      "category": "ai",
+      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+      "discuss_url": "https://lobste.rs/s/cpcpn4",
+      "score": 1,
+      "comments": 0,
+      "author": "HanaMMWonko",
+      "published": "2026-12-27T14:37:41Z"
     },
     {
       "source": "lobsters",
@@ -229,10 +253,22 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "discuss_url": "https://lobste.rs/s/ztcmo5",
+      "score": 41,
+      "comments": 14,
+      "author": "gmem",
+      "published": "2026-12-27T13:49:48Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/programming",
+      "category": "engineering",
       "title": "A protocol for malleable software",
       "url": "https://stevekrouse.com/fabric",
       "discuss_url": "https://lobste.rs/s/qfjprq",
-      "score": 11,
+      "score": 12,
       "comments": 1,
       "author": "azhenley",
       "published": "2026-12-26T19:28:34Z"
@@ -268,7 +304,7 @@
       "title": "Roc is sans-io",
       "url": "https://arjunbajaj.com/roc-is-sans-io/",
       "discuss_url": "https://lobste.rs/s/dwk7u1",
-      "score": 52,
+      "score": 54,
       "comments": 3,
       "author": "asymmetric",
       "published": "2026-12-24T23:17:34Z"
@@ -277,22 +313,10 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "The Shellvetica Font Operating System",
-      "url": "https://eieio.games/shellvetica/",
-      "discuss_url": "https://lobste.rs/s/s1pwtn",
-      "score": 128,
-      "comments": 8,
-      "author": "gavinmorrow",
-      "published": "2026-12-23T20:00:34Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
       "title": "Dev Mystery Hunt",
       "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
       "discuss_url": "https://lobste.rs/s/psr9vz",
-      "score": 14,
+      "score": 15,
       "comments": 0,
       "author": "janiczek",
       "published": "2026-12-25T18:02:55Z"
@@ -385,18 +409,6 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "Please just email me security reports",
-      "url": "https://lobste.rs/s/u6lrzv",
-      "discuss_url": "https://lobste.rs/s/u6lrzv",
-      "score": 186,
-      "comments": 30,
-      "author": "pushcx",
-      "published": "2026-12-23T14:38:59Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
       "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
       "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
       "discuss_url": "https://lobste.rs/s/wtxxgm",
@@ -404,18 +416,6 @@
       "comments": 23,
       "author": "Guinness",
       "published": "2026-12-24T08:18:22Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "Paged Out! Issue #10",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "discuss_url": "https://lobste.rs/s/e22jbw",
-      "score": 46,
-      "comments": 7,
-      "author": "freddyb",
-      "published": "2026-12-23T19:59:45Z"
     },
     {
       "source": "lobsters",
@@ -440,18 +440,6 @@
       "comments": 1,
       "author": "vaguelytagged",
       "published": "2026-12-24T22:22:00Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "discuss_url": "https://lobste.rs/s/v6qqea",
-      "score": 0,
-      "comments": 1,
-      "author": "dmc",
-      "published": "2026-12-23T21:50:56Z"
     },
     {
       "source": "rss",
@@ -512,6 +500,42 @@
       "comments": null,
       "author": "info@thehackernews.com (The Hacker News)",
       "published": "2026-12-25T18:28:52Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "thehackernews.com",
+      "category": "security",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "discuss_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "score": null,
+      "comments": null,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "published": "2026-12-25T17:19:21Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "thehackernews.com",
+      "category": "security",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "discuss_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "score": null,
+      "comments": null,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "published": "2026-12-25T15:53:47Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "thehackernews.com",
+      "category": "security",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "discuss_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "score": null,
+      "comments": null,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "published": "2026-12-25T10:01:01Z"
     },
     {
       "source": "rss",
