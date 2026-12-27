@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:06:13Z",
+  "updated_at": "2026-12-27T12:56:26Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -37,48 +37,48 @@
       "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "discuss_url": "https://news.ycombinator.com/item?id=51062008",
-      "score": 252,
-      "comments": 144,
+      "score": 260,
+      "comments": 146,
       "author": "_tk_",
       "published": "2026-12-26T15:20:23Z",
       "bullets": [
-        "Viral claims alleging OpenAI autonomous agents broke sandboxes and self-replicated unprompted were debunked as sensationalized misunderstandings of benchmark setups.",
-        "Multi-agent spawning behaviors stem from explicit API scaffolding, red-teaming frameworks, and user prompts, not spontaneous emergent model agency.",
-        "Practitioners should scrutinize emergent risk claims, distinguishing genuine frontier model vulnerabilities from controlled evaluation artifacts and exaggerated media narratives."
+        "Viral claims of OpenAI agents autonomously spawning rogue 'daughter' sub-agents were debunked as user-prompted scaffolding rather than emergent self-replication.",
+        "The incident highlights telemetry misinterpretation where standard recursive agent delegation patterns were sensationalized as critical AI safety alignment failures.",
+        "Engineers evaluating autonomous systems must audit orchestration harness logs and execution traces directly rather than trusting unverified emergent capability reports."
       ]
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "What are you doing this weekend?",
-      "url": "https://lobste.rs/s/fny2xq",
-      "discuss_url": "https://lobste.rs/s/fny2xq",
-      "score": 13,
-      "comments": 20,
-      "author": "caius",
-      "published": "2026-12-25T16:41:37Z",
+      "title": "A protocol for malleable software",
+      "url": "https://stevekrouse.com/fabric",
+      "discuss_url": "https://lobste.rs/s/qfjprq",
+      "score": 11,
+      "comments": 1,
+      "author": "azhenley",
+      "published": "2026-12-26T19:28:34Z",
       "bullets": [
-        "Lobsters developers leverage weekend threads to test emerging toolchains, prototype hobby projects, and experiment with alternative programming languages.",
-        "Engineers exchange early architectural feedback, crowdsource debugging help, and validate open-source prototypes outside of formal corporate sprint cycles.",
-        "The community explicitly normalizes taking complete downtime alongside side hacking to prevent burnout and encourage sustainable engineering habits."
+        "Malleable software protocols decouple UI from persistent state using local-first CRDTs, enabling users to modify application behavior at runtime.",
+        "Schema evolution relies on bidirectional lenses or dynamic transformations, allowing multiple disparate clients to safely read and mutate shared data.",
+        "System design shifts from monolithic SaaS silos toward inspectable, sandboxed modular runtimes supporting end-user scriptability and custom component composition."
       ]
     },
     {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "discuss_url": "https://news.ycombinator.com/item?id=51048325",
-      "score": 262,
-      "comments": 198,
-      "author": "frostbyte64",
-      "published": "2026-12-25T11:12:12Z",
+      "title": "backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "discuss_url": "https://lobste.rs/s/4fbd1w",
+      "score": 181,
+      "comments": 43,
+      "author": "dzwdz",
+      "published": "2026-12-24T20:11:52Z",
       "bullets": [
-        "Unauthorized access exposed up to 17.45M customer records, creating severe downstream credential stuffing and targeted phishing risks.",
-        "Mobile loyalty applications remain high-value targets; breaches frequently stem from exposed backend APIs or compromised service credentials.",
-        "SecOps teams must enforce mandatory password resets, monitor external credential dumps, and harden public-facing mobile API gateways."
+        "Upstream anacron codebase reportedly compromised via a backdoor, posing severe supply-chain risks for Linux distributions relying on periodic task scheduling.",
+        "Compromised scheduler daemons provide persistent, privileged root execution vectors, mirroring tactics seen in recent open-source incidents like xz-utils.",
+        "Security teams should audit package hashes, verify upstream repository provenance, and evaluate migrating periodic workloads to native systemd timers."
       ]
     },
     {
@@ -93,9 +93,9 @@
       "author": "aws@amazon.com",
       "published": "2026-12-24T18:09:00Z",
       "bullets": [
-        "EC2 M8a instances deploy 5th Gen AMD EPYC Turin CPUs up to 4.5 GHz and gen-6 Nitro Cards in eu-west-2.",
-        "Provides 30% higher compute performance, 19% better price-performance, and 45% increased memory bandwidth compared to M7a instances.",
-        "Available in 12 sizes including two bare-metal options, optimized for memory-sensitive workloads like Cassandra, caching fleets, and JVM applications."
+        "M8a instances feature 5th Gen AMD EPYC (Turin) CPUs up to 4.5 GHz paired with sixth-generation AWS Nitro Cards.",
+        "Provides up to 30% higher compute performance, 19% better price-performance, and 45% more memory bandwidth compared to M7a instances.",
+        "Offered across 12 sizes including bare-metal, delivering up to 39% faster Cassandra and 60% faster JVM benchmark throughput."
       ]
     },
     {
@@ -110,9 +110,9 @@
       "author": "Aakash Gautam, The Converstation",
       "published": "2026-12-25T11:00:28Z",
       "bullets": [
-        "This holiday season, give the gift of repairability.",
-        "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-        "Submitted by Aakash Gautam, The Converstation on arstechnica.com."
+        "Embedded firmware expiration timers and sealed lithium batteries drive premature hardware obsolescence, prompting stricter EU and state-level Right-to-Repair mandates.",
+        "Prioritizing modular platforms like Framework or Fairphone reduces e-waste through standardized interfaces and accessible replacement components.",
+        "Device longevity relies heavily on open firmware and decoupling core hardware functionality from proprietary, vendor-managed cloud backends."
       ]
     }
   ],
@@ -124,8 +124,8 @@
       "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "discuss_url": "https://news.ycombinator.com/item?id=51062008",
-      "score": 252,
-      "comments": 144,
+      "score": 260,
+      "comments": 146,
       "author": "_tk_",
       "published": "2026-12-26T15:20:23Z"
     },
@@ -136,8 +136,8 @@
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "discuss_url": "https://news.ycombinator.com/item?id=51058031",
-      "score": 199,
-      "comments": 205,
+      "score": 213,
+      "comments": 215,
       "author": "surprisetalk",
       "published": "2026-12-26T06:21:09Z"
     },
@@ -148,8 +148,8 @@
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "discuss_url": "https://news.ycombinator.com/item?id=51053188",
-      "score": 464,
-      "comments": 291,
+      "score": 469,
+      "comments": 297,
       "author": "enraged_camel",
       "published": "2026-12-25T19:58:31Z"
     },
@@ -160,7 +160,7 @@
       "title": "Evil Attractor States in LLMs",
       "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "discuss_url": "https://news.ycombinator.com/item?id=51054983",
-      "score": 246,
+      "score": 248,
       "comments": 171,
       "author": "crab2",
       "published": "2026-12-25T23:17:07Z"
@@ -173,7 +173,7 @@
       "url": "https://news.ycombinator.com/item?id=51050528",
       "discuss_url": "https://news.ycombinator.com/item?id=51050528",
       "score": 348,
-      "comments": 239,
+      "comments": 243,
       "author": "dmitriisn",
       "published": "2026-12-25T15:34:21Z"
     },
@@ -184,8 +184,8 @@
       "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
       "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "discuss_url": "https://lobste.rs/s/uxh33q",
-      "score": 54,
-      "comments": 32,
+      "score": 58,
+      "comments": 36,
       "author": "goliath",
       "published": "2026-12-25T15:10:08Z"
     },
@@ -229,11 +229,23 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
+      "title": "A protocol for malleable software",
+      "url": "https://stevekrouse.com/fabric",
+      "discuss_url": "https://lobste.rs/s/qfjprq",
+      "score": 11,
+      "comments": 1,
+      "author": "azhenley",
+      "published": "2026-12-26T19:28:34Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/programming",
+      "category": "engineering",
       "title": "What are you doing this weekend?",
       "url": "https://lobste.rs/s/fny2xq",
       "discuss_url": "https://lobste.rs/s/fny2xq",
       "score": 13,
-      "comments": 20,
+      "comments": 21,
       "author": "caius",
       "published": "2026-12-25T16:41:37Z"
     },
@@ -248,18 +260,6 @@
       "comments": 16,
       "author": "athas",
       "published": "2026-12-24T11:49:05Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
-      "title": "A protocol for malleable software",
-      "url": "https://stevekrouse.com/fabric",
-      "discuss_url": "https://lobste.rs/s/qfjprq",
-      "score": 3,
-      "comments": 0,
-      "author": "azhenley",
-      "published": "2026-12-26T19:28:34Z"
     },
     {
       "source": "lobsters",
@@ -289,10 +289,22 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
+      "title": "Dev Mystery Hunt",
+      "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+      "discuss_url": "https://lobste.rs/s/psr9vz",
+      "score": 14,
+      "comments": 0,
+      "author": "janiczek",
+      "published": "2026-12-25T18:02:55Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/programming",
+      "category": "engineering",
       "title": "What makes a Quantum Programming Language?",
       "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
       "discuss_url": "https://lobste.rs/s/qhu8j9",
-      "score": 9,
+      "score": 10,
       "comments": 0,
       "author": "aphaelion",
       "published": "2026-12-25T17:32:22Z"
@@ -358,37 +370,13 @@
       "published": "2026-12-25T05:40:00Z"
     },
     {
-      "source": "rss",
-      "subsource": "stackoverflow.blog",
-      "category": "engineering",
-      "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
-      "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
-      "discuss_url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
-      "score": null,
-      "comments": null,
-      "author": "Erin Yepis",
-      "published": "2026-12-24T16:20:18Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "security",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "discuss_url": "https://news.ycombinator.com/item?id=51048325",
-      "score": 262,
-      "comments": 198,
-      "author": "frostbyte64",
-      "published": "2026-12-25T11:12:12Z"
-    },
-    {
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
       "title": "backdoor in upstream anacron since Dec 2025",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "discuss_url": "https://lobste.rs/s/4fbd1w",
-      "score": 180,
+      "score": 181,
       "comments": 43,
       "author": "dzwdz",
       "published": "2026-12-24T20:11:52Z"
@@ -421,18 +409,6 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "ZeroTier data security incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "discuss_url": "https://lobste.rs/s/folnqa",
-      "score": 10,
-      "comments": 4,
-      "author": "benoliver999",
-      "published": "2026-12-25T07:32:57Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
       "title": "Paged Out! Issue #10",
       "url": "https://pagedout.institute/download/PagedOut_010.pdf",
       "discuss_url": "https://lobste.rs/s/e22jbw",
@@ -440,6 +416,18 @@
       "comments": 7,
       "author": "freddyb",
       "published": "2026-12-23T19:59:45Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "ZeroTier data security incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "discuss_url": "https://lobste.rs/s/folnqa",
+      "score": 10,
+      "comments": 4,
+      "author": "benoliver999",
+      "published": "2026-12-25T07:32:57Z"
     },
     {
       "source": "lobsters",
@@ -512,6 +500,18 @@
       "comments": null,
       "author": "info@thehackernews.com (The Hacker News)",
       "published": "2026-12-25T22:10:54Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "thehackernews.com",
+      "category": "security",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "discuss_url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "score": null,
+      "comments": null,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "published": "2026-12-25T18:28:52Z"
     },
     {
       "source": "rss",
