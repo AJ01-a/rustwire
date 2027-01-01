@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:55:23Z",
+  "updated_at": "2027-01-01T23:34:10Z",
   "generator": "techpulse-pipeline/1.0",
   "niche": "Tech professionals",
   "categories": [
@@ -34,17 +34,17 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "discuss_url": "https://news.ycombinator.com/item?id=51139409",
-      "score": 454,
-      "comments": 281,
-      "author": "Michelangelo11",
-      "published": "2026-12-31T22:05:00Z",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "discuss_url": "https://news.ycombinator.com/item?id=51148557",
+      "score": 233,
+      "comments": 80,
+      "author": "ModelForge",
+      "published": "2027-01-01T16:38:30Z",
       "bullets": [
-        "Practitioners report increasing friction with Claude models over silent code modifications, aggressive safety steering, and uncommunicated behavioral drift.",
-        "Developers are actively evaluating alternative frontier APIs and open-weight models to regain determinism and mitigate privacy concerns.",
-        "Unannounced alignment shifts emphasize the necessity of rigorous continuous evaluation benchmarks and multi-provider fallback pipelines in production AI."
+        "Anthropic’s updated Claude models show relaxed safety guardrails around generating user surveillance, telemetry, and browser fingerprinting code.",
+        "Earlier alignment tuning routinely rejected analytics and tracking scripts, but recent RLHF iterations noticeably reduce these refusal false positives.",
+        "Practitioners report lower friction when building legitimate product analytics, though privacy risks increase without explicit ethical safeguards in prompts."
       ]
     },
     {
@@ -54,31 +54,31 @@
       "title": "What are you doing this weekend?",
       "url": "https://lobste.rs/s/zremyf",
       "discuss_url": "https://lobste.rs/s/zremyf",
-      "score": 6,
-      "comments": 7,
+      "score": 13,
+      "comments": 17,
       "author": "caius",
       "published": "2027-01-01T11:16:13Z",
       "bullets": [
-        "Engineers leverage recurring community threads to showcase side-project architectures, experimental tooling, and open-source contributions.",
-        "Informal developer forums offer rapid peer feedback for debugging novel software stacks, personal infrastructure, and pet projects.",
-        "Engineering communities increasingly emphasize deliberate downtime alongside technical exploration to mitigate developer burnout."
+        "Engineers use recurring community threads to workshop side projects, explore emerging toolchains, and test niche programming languages.",
+        "Peer check-ins facilitate informal architecture feedback, code reviews, and debugging assistance for independent open-source repositories.",
+        "Discussion norms explicitly validate downtime alongside hobby hacking, helping developers mitigate burnout from continuous extracurricular upskilling."
       ]
     },
     {
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "discuss_url": "https://lobste.rs/s/qythxe",
-      "score": 7,
-      "comments": 8,
-      "author": "ndr",
-      "published": "2027-01-01T08:25:07Z",
+      "title": "Sysadmins: Just use RSA-4096 and stop caring",
+      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+      "discuss_url": "https://lobste.rs/s/qudndk",
+      "score": 50,
+      "comments": 33,
+      "author": "FedericoSchonborn",
+      "published": "2026-12-31T16:04:45Z",
       "bullets": [
-        "Use FIDO2 security keys (`ed25519-sk`) or YubiKey PIV modules to ensure private keys remain non-extractable on hardware tokens.",
-        "Adopt short-lived SSH certificates issued via OpenSSH CAs like Smallstep, Teleport, or Vault to eliminate persistent local keys entirely.",
-        "Leverage hardware security modules or agents like 1Password and Apple Secure Enclave to prevent raw key exposure on disk."
+        "Universal compatibility across legacy systems, TLS, and OpenSSH makes RSA-4096 a pragmatic default over Ed25519 or ECDSA edge cases.",
+        "Upgrading past RSA-2048 hedges against NIST 2030 deprecations, delivering ~140 bits of classical security without elliptic-curve implementation pitfalls.",
+        "Modern CPU performance renders RSA-4096 handshake and decryption latency negligible for standard server workloads, defeating premature optimization."
       ]
     },
     {
@@ -93,26 +93,26 @@
       "author": "cadey",
       "published": "2026-12-30T23:09:34Z",
       "bullets": [
-        "SteamOS features an immutable root filesystem, requiring 'steamos-readonly disable' or rootless containerization via Distrobox and Podman for persistent tool installations.",
-        "Deploying custom background services like Anubis requires systemd unit configurations anchored in user space to survive atomic A/B OS updates.",
-        "Package management demands re-initializing Pacman keyrings or using systemd-sysext overlays to inject dependencies without corrupting the underlying Arch Linux image."
+        "Deploying custom software to SteamOS requires toggling 'steamos-readonly disable' or using containers like Distrobox to persist across atomic OS updates.",
+        "Native Arch Linux pacman packages on SteamOS are wiped during A/B OS upgrades unless encapsulated in Flatpaks or persistent storage.",
+        "Running background services like Anubis reliably on SteamOS necessitates systemd user units or rootless Podman containers instead of modifying root filesystems."
       ]
     },
     {
       "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
-      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-      "discuss_url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "discuss_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
       "score": null,
       "comments": null,
-      "author": "Jennifer Ouellette",
-      "published": "2027-01-01T14:11:07Z",
+      "author": "Jacek Krywko",
+      "published": "2027-01-01T19:01:50Z",
       "bullets": [
-        "Disney debuted the trailer for Ahsoka Season 2, underscoring ongoing high-budget franchise investment for the Disney+ streaming platform.",
-        "The series continues leveraging Industrial Light & Magic's StageCraft LED volume and Unreal Engine pipelines for virtual production.",
-        "Disney prioritizes established Lucasfilm intellectual property to drive Disney+ subscriber retention amid ongoing streaming media market contraction."
+        "Hydrodynamic mathematics of 2D soap films flowing past obstacles map directly to quantum vortex behaviors and superfluid dynamics.",
+        "Classical fluid mechanics provide low-cost analog platforms to study exotic quantum turbulence without complex cryogenic or BEC setups.",
+        "The shared non-linear fluid equations enable physical simulation of topological quantum defects using standard laboratory materials."
       ]
     }
   ],
@@ -121,13 +121,37 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "discuss_url": "https://news.ycombinator.com/item?id=51148557",
+      "score": 233,
+      "comments": 80,
+      "author": "ModelForge",
+      "published": "2027-01-01T16:38:30Z"
+    },
+    {
+      "source": "hackernews",
+      "subsource": "news.ycombinator.com",
+      "category": "ai",
       "title": "Ask HN: Good alternatives to Claude?",
       "url": "https://news.ycombinator.com/item?id=51139409",
       "discuss_url": "https://news.ycombinator.com/item?id=51139409",
-      "score": 454,
-      "comments": 281,
+      "score": 533,
+      "comments": 345,
       "author": "Michelangelo11",
       "published": "2026-12-31T22:05:00Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/ai",
+      "category": "ai",
+      "title": "Agents Don’t Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "discuss_url": "https://lobste.rs/s/y8xygr",
+      "score": 19,
+      "comments": 12,
+      "author": "mitsuhiko",
+      "published": "2027-01-01T15:22:21Z"
     },
     {
       "source": "hackernews",
@@ -136,8 +160,8 @@
       "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
       "url": "https://twitter.com/thdxr/status/2138493207973376212",
       "discuss_url": "https://news.ycombinator.com/item?id=51138850",
-      "score": 401,
-      "comments": 158,
+      "score": 410,
+      "comments": 163,
       "author": "babelfish",
       "published": "2026-12-31T21:12:35Z"
     },
@@ -148,10 +172,22 @@
       "title": "Every new Democrat in the House has campaign money from people at Anthropic",
       "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
       "discuss_url": "https://news.ycombinator.com/item?id=51137223",
-      "score": 329,
-      "comments": 176,
+      "score": 336,
+      "comments": 177,
       "author": "miohtama",
       "published": "2026-12-31T19:00:34Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/ai",
+      "category": "ai",
+      "title": "Doing more with less in the age of AI",
+      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+      "discuss_url": "https://lobste.rs/s/uhjlwk",
+      "score": 8,
+      "comments": 2,
+      "author": "pauloxnet",
+      "published": "2027-01-01T18:20:05Z"
     },
     {
       "source": "hackernews",
@@ -160,8 +196,8 @@
       "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
       "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
       "discuss_url": "https://news.ycombinator.com/item?id=51133791",
-      "score": 263,
-      "comments": 266,
+      "score": 265,
+      "comments": 273,
       "author": "saltysalt",
       "published": "2026-12-31T15:09:24Z"
     },
@@ -172,8 +208,8 @@
       "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
       "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "discuss_url": "https://news.ycombinator.com/item?id=51127182",
-      "score": 615,
-      "comments": 159,
+      "score": 620,
+      "comments": 162,
       "author": "devy",
       "published": "2026-12-31T01:14:32Z"
     },
@@ -184,7 +220,7 @@
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "discuss_url": "https://news.ycombinator.com/item?id=51130170",
-      "score": 1358,
+      "score": 1363,
       "comments": 2,
       "author": "jacquesm",
       "published": "2026-12-31T08:50:46Z"
@@ -193,34 +229,10 @@
       "source": "hackernews",
       "subsource": "news.ycombinator.com",
       "category": "ai",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "discuss_url": "https://news.ycombinator.com/item?id=51120884",
-      "score": 1138,
-      "comments": 244,
-      "author": "jonathanhuang",
-      "published": "2026-12-30T16:38:29Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "discuss_url": "https://news.ycombinator.com/item?id=51121955",
-      "score": 567,
-      "comments": 447,
-      "author": "mraniki",
-      "published": "2026-12-30T18:09:34Z"
-    },
-    {
-      "source": "hackernews",
-      "subsource": "news.ycombinator.com",
-      "category": "ai",
       "title": "Request Your Claude Data",
       "url": "https://declauding.org/",
       "discuss_url": "https://news.ycombinator.com/item?id=51128612",
-      "score": 286,
+      "score": 288,
       "comments": 45,
       "author": "leventhorizon",
       "published": "2026-12-31T04:22:03Z"
@@ -232,7 +244,7 @@
       "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
       "url": "https://www.hallattorneys.com/dockets/anthropic",
       "discuss_url": "https://news.ycombinator.com/item?id=51129158",
-      "score": 206,
+      "score": 208,
       "comments": 48,
       "author": "sdko",
       "published": "2026-12-31T05:56:02Z"
@@ -241,25 +253,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/ai",
       "category": "ai",
-      "title": "Anthropic's hidden tracking tool in Claude",
-      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
-      "discuss_url": "https://lobste.rs/s/qxr6vd",
-      "score": 4,
-      "comments": 0,
-      "author": "alemi",
-      "published": "2026-12-30T08:09:29Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/ai",
-      "category": "ai",
-      "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "discuss_url": "https://lobste.rs/s/edkzvc",
-      "score": 5,
-      "comments": 0,
-      "author": "c-cube",
-      "published": "2026-12-29T18:32:36Z"
+      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "discuss_url": "https://lobste.rs/s/dfykch",
+      "score": 17,
+      "comments": 4,
+      "author": "vu3rdd",
+      "published": "2026-12-31T16:59:06Z"
     },
     {
       "source": "lobsters",
@@ -268,8 +268,8 @@
       "title": "What are you doing this weekend?",
       "url": "https://lobste.rs/s/zremyf",
       "discuss_url": "https://lobste.rs/s/zremyf",
-      "score": 6,
-      "comments": 7,
+      "score": 13,
+      "comments": 17,
       "author": "caius",
       "published": "2027-01-01T11:16:13Z"
     },
@@ -280,8 +280,8 @@
       "title": "How software development lost its way, and how we can continue to make serious software",
       "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
       "discuss_url": "https://lobste.rs/s/wptag8",
-      "score": 8,
-      "comments": 8,
+      "score": 20,
+      "comments": 25,
       "author": "radex",
       "published": "2027-01-01T08:33:43Z"
     },
@@ -301,23 +301,11 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "Why I love Julia",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "discuss_url": "https://lobste.rs/s/hmqabp",
-      "score": 32,
-      "comments": 22,
-      "author": "crmsnbleyd",
-      "published": "2026-12-30T08:26:57Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
       "title": "String operations are evil (2025)",
       "url": "https://boppreh.com/strings",
       "discuss_url": "https://lobste.rs/s/jyoe2x",
       "score": 37,
-      "comments": 31,
+      "comments": 38,
       "author": "seb",
       "published": "2026-12-30T03:20:37Z"
     },
@@ -325,25 +313,13 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "Solving Advent of Code “Amplification Circuit” in Co",
-      "url": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
-      "discuss_url": "https://lobste.rs/s/hfeqfj",
-      "score": 1,
-      "comments": 0,
-      "author": "abhin4v",
-      "published": "2027-01-01T11:47:46Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
-      "title": "What's under VLC's Santa Hat?",
-      "url": "https://priyavr.at/blog/vlc-santa-hat/",
-      "discuss_url": "https://lobste.rs/s/i7fvar",
-      "score": 17,
-      "comments": 2,
-      "author": "raoulmillais",
-      "published": "2026-12-31T01:31:20Z"
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "discuss_url": "https://lobste.rs/s/hmqabp",
+      "score": 33,
+      "comments": 22,
+      "author": "crmsnbleyd",
+      "published": "2026-12-30T08:26:57Z"
     },
     {
       "source": "lobsters",
@@ -361,6 +337,18 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
+      "title": "What's under VLC's Santa Hat?",
+      "url": "https://priyavr.at/blog/vlc-santa-hat/",
+      "discuss_url": "https://lobste.rs/s/i7fvar",
+      "score": 17,
+      "comments": 2,
+      "author": "raoulmillais",
+      "published": "2026-12-31T01:31:20Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/programming",
+      "category": "engineering",
       "title": "Nice Plaintext Formats",
       "url": "https://aartaka.me/plaintext-formats.html",
       "discuss_url": "https://lobste.rs/s/c8ufwt",
@@ -368,6 +356,30 @@
       "comments": 24,
       "author": "vamolessa",
       "published": "2026-12-29T17:08:16Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/programming",
+      "category": "engineering",
+      "title": "Solving Advent of Code “Amplification Circuit” in Co",
+      "url": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
+      "discuss_url": "https://lobste.rs/s/hfeqfj",
+      "score": 2,
+      "comments": 0,
+      "author": "abhin4v",
+      "published": "2027-01-01T11:47:46Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/programming",
+      "category": "engineering",
+      "title": "File descriptors with strings attached",
+      "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
+      "discuss_url": "https://lobste.rs/s/e7iwsj",
+      "score": 18,
+      "comments": 5,
+      "author": "vinipsmaker",
+      "published": "2026-12-30T02:08:21Z"
     },
     {
       "source": "lobsters",
@@ -385,18 +397,6 @@
       "source": "lobsters",
       "subsource": "lobste.rs/programming",
       "category": "engineering",
-      "title": "File descriptors with strings attached",
-      "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
-      "discuss_url": "https://lobste.rs/s/e7iwsj",
-      "score": 18,
-      "comments": 4,
-      "author": "vinipsmaker",
-      "published": "2026-12-30T02:08:21Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/programming",
-      "category": "engineering",
       "title": "Tips for git e-mail patch workflows in meli",
       "url": "https://meli-email.org/posts/2026-12-28-Patch-workflow.html",
       "discuss_url": "https://lobste.rs/s/m2bjb4",
@@ -409,23 +409,11 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "discuss_url": "https://lobste.rs/s/qythxe",
-      "score": 7,
-      "comments": 8,
-      "author": "ndr",
-      "published": "2027-01-01T08:25:07Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
       "title": "Sysadmins: Just use RSA-4096 and stop caring",
       "url": "https://just-use-rsa-4096-and-stop-caring.com/",
       "discuss_url": "https://lobste.rs/s/qudndk",
-      "score": 43,
-      "comments": 24,
+      "score": 50,
+      "comments": 33,
       "author": "FedericoSchonborn",
       "published": "2026-12-31T16:04:45Z"
     },
@@ -436,8 +424,8 @@
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "discuss_url": "https://lobste.rs/s/wmwpyr",
-      "score": 28,
-      "comments": 10,
+      "score": 30,
+      "comments": 12,
       "author": "dhruvp",
       "published": "2026-12-31T16:52:31Z"
     },
@@ -448,7 +436,7 @@
       "title": "Maybe We're All A Bit Liable?",
       "url": "https://leejo.github.io/2026/12/31/liability/",
       "discuss_url": "https://lobste.rs/s/0sdx8h",
-      "score": 30,
+      "score": 37,
       "comments": 6,
       "author": "LolPython",
       "published": "2026-12-31T14:24:59Z"
@@ -460,7 +448,7 @@
       "title": "I just stole $960 from the lemmy.1095.me spambots",
       "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
       "discuss_url": "https://lobste.rs/s/qx84tq",
-      "score": 113,
+      "score": 117,
       "comments": 7,
       "author": "FedericoSchonborn",
       "published": "2026-12-31T00:07:36Z"
@@ -473,7 +461,7 @@
       "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
       "discuss_url": "https://lobste.rs/s/cyikc0",
       "score": 40,
-      "comments": 32,
+      "comments": 33,
       "author": "ndr",
       "published": "2026-12-30T12:03:40Z"
     },
@@ -496,22 +484,10 @@
       "title": "glibc local privilege escalation bug",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "discuss_url": "https://lobste.rs/s/ldpnxo",
-      "score": 50,
+      "score": 51,
       "comments": 21,
       "author": "radex",
       "published": "2026-12-29T20:41:35Z"
-    },
-    {
-      "source": "lobsters",
-      "subsource": "lobste.rs/security",
-      "category": "security",
-      "title": "Fonts can do WHAT?",
-      "url": "https://techiavellian.com/fonts-can-do-what/",
-      "discuss_url": "https://lobste.rs/s/fzmi8w",
-      "score": 15,
-      "comments": 3,
-      "author": "atmosx",
-      "published": "2026-12-30T17:38:27Z"
     },
     {
       "source": "lobsters",
@@ -529,11 +505,23 @@
       "source": "lobsters",
       "subsource": "lobste.rs/security",
       "category": "security",
+      "title": "Fonts can do WHAT?",
+      "url": "https://techiavellian.com/fonts-can-do-what/",
+      "discuss_url": "https://lobste.rs/s/fzmi8w",
+      "score": 15,
+      "comments": 3,
+      "author": "atmosx",
+      "published": "2026-12-30T17:38:27Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
       "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
       "discuss_url": "https://lobste.rs/s/0jq2xi",
       "score": 26,
-      "comments": 4,
+      "comments": 5,
       "author": "ndr",
       "published": "2026-12-29T22:02:02Z"
     },
@@ -548,6 +536,18 @@
       "comments": 6,
       "author": "dhruvp",
       "published": "2026-12-29T15:03:43Z"
+    },
+    {
+      "source": "lobsters",
+      "subsource": "lobste.rs/security",
+      "category": "security",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "discuss_url": "https://lobste.rs/s/gjg1w9",
+      "score": 46,
+      "comments": 5,
+      "author": "fanf",
+      "published": "2026-12-29T02:54:04Z"
     },
     {
       "source": "lobsters",
@@ -685,6 +685,42 @@
       "source": "rss",
       "subsource": "arstechnica.com",
       "category": "industry",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "discuss_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "score": null,
+      "comments": null,
+      "author": "Jacek Krywko",
+      "published": "2027-01-01T19:01:50Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "discuss_url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "score": null,
+      "comments": null,
+      "author": "Jacek Krywko",
+      "published": "2027-01-01T17:01:02Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
+      "category": "industry",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "discuss_url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "score": null,
+      "comments": null,
+      "author": "Jennifer Ouellette",
+      "published": "2027-01-01T16:21:15Z"
+    },
+    {
+      "source": "rss",
+      "subsource": "arstechnica.com",
+      "category": "industry",
       "title": "Disney rings in the new year with full trailer for Ahsoka S2",
       "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
       "discuss_url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
@@ -788,42 +824,6 @@
       "comments": null,
       "author": "Jon Brodkin",
       "published": "2026-12-30T12:00:04Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-      "discuss_url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-      "score": null,
-      "comments": null,
-      "author": "John Timmer",
-      "published": "2026-12-29T20:41:40Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "discuss_url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "score": null,
-      "comments": null,
-      "author": "Jennifer Ouellette",
-      "published": "2026-12-29T18:10:01Z"
-    },
-    {
-      "source": "rss",
-      "subsource": "arstechnica.com",
-      "category": "industry",
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "discuss_url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "score": null,
-      "comments": null,
-      "author": "Beth Mole",
-      "published": "2026-12-29T13:00:18Z"
     }
   ]
 }
